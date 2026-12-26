@@ -1,0 +1,7 @@
+# Oyuna ait dosyalar depoya girmez
+*.pak
+*.locres
+*.dll
+*.utoc
+*.ucas
+__pycache__/
