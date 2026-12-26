@@ -1,0 +1,1140 @@
+	Dialogue_Response_PrideExplanation	<tag>Kibirli</> yanıt. Yalnızca Kibir Kusurunun seviyesinden güç almakla kalmaz, onu daha da besler.
+	Dialogue_ResponseManipulationLocked	Boyut gücün ya da salutorun yetersiz.
+	Dialogue_ResponseLockedReason	Gözünden hâlâ bir şey kaçıyor. Aramaya devam et.
+	Interaction_ReduceStress_Poetry	Şiir oku
+	QuestTracker_Additional	Ayrıca:
+	Dialogue_Event_ThoughtsTrailSeen	Konuştuğun kişinin düşüncelerindeki ince ipucunu fark ettin. Nereye çıktığına bakmaya değer.
+	UnitData_Child	Çocuk
+	InputAction_Click	Oraya git
+	InputAction_MoveBackward	Aşağı git
+	InputAction_MoveForward	Yukarı git
+	InputAction_MoveLeft	Sola git
+	InputAction_MoveRight	Sağa git
+	InputAction_Interaction	Etkileşim
+	Interaction_Travel	Yolculuk et
+	Interaction_TravelVillage	At arabasına bin
+	Dialogue_ResponseLocked	Bunu henüz söyleyemezsin. Aramaya devam et.
+	UnitData_Woman	Kadın
+	Interaction_ReduceStress_Challah	Halla al
+	Interaction_ReduceStress_Cigar	Puro al
+	Interaction_ReduceStress_Fruit	Egzotik meyve al
+	Interaction_ReduceStress_Candy	Akide şekeri al
+	Interaction_ReduceStress_IceCream	Dondurma al
+	Interaction_ReduceStress_Bread	Ekmek al
+	Interaction_ReduceStress_Dumplings	Pierogi al
+	Interaction_ReduceStress_Donuts	Çörek al
+	Interaction_Manipulate	Manipüle et
+	Dialogue_ResponseUnlockedReason	Yanıt vermek için gereken bilgiye ya da bağlama sahipsin.
+	Perception_Conclusion_DescriptionBlocked	Çıkarım yapabilmek için bütün Gözlemleri toplamalı ve eşyalarda saklı sırları ortaya çıkarmalısın.
+	UnitData_Man	Adam
+	Interaction_ReduceStress_Chocolate	Sıcak çikolata iç
+	Interaction_ReduceStress_Cognac	Konyak iç
+	Interaction_ReduceStress_Tincture	Likör iç
+	Interaction_ReduceStress_Orangeade	Gazoz iç
+	TimeOfDay_Night	Gece
+	Interaction_ReduceStress_Birds	Kuşları izle
+	Interaction_AnswerPhone	Telefonu aç
+	Interaction_Unlock	Kilidi aç
+	InputAction_ZoomOut	Uzaklaştır
+	Interaction_ReduceStress	Rahatla
+	Interaction_KeysBack	Anahtarları bırak
+	Interaction_Donuts	Çörekleri bırak
+	Interaction_Barber	Saçını kestir
+	Interaction_Open	Aç
+	InputAction_OpenLogEntry	Son kaydı aç
+	Thauma_Vision	Sezgi
+	Interaction_PickUp	Al
+	Interaction_Eavesdrop	Kulak misafiri ol
+	Interaction_AdmireView	Manzarayı seyret
+	Interaction_Pet	Sev
+	InputAction_Movement	Hareket
+	Interaction_Listen	Dinle
+	Interaction_ReduceStress_Accordion	Akordeon dinle
+	Interaction_ReduceStress_Balalaika	Balalayka dinle
+	Interaction_ReduceStress_BarrelOrgan	Laterna dinle
+	Interaction_ReduceStress_Lyre	Lir dinle
+	Interaction_ReduceStress_Fiddle	Keman dinle
+	TimeOfDay_Noon	Öğle
+	Interaction_UseWardrobe	Üstünü değiştir
+	Interaction_Read	Oku
+	Interaction_ReduceStress_Bed	Biraz uyu
+	InputAction_ZoomIn	Yakınlaştır
+	TimeOfDay_LateAfternoon	Akşamüstü
+	Interaction_ReduceStress_Spyglass	Dürbünle bak
+	InputAction_QuickSave	Hızlı kaydet
+	Interaction_PerceptionPending	Zayıf Sezgi
+	Dialogue_Response_PrideNotEnough	Kibrin çok düşük olduğu için bunu söyleyemezsin.
+	Dialogue_Response_PrideTooMuch	Kibrin çok yüksek olduğu için bunu söyleyemezsin.
+	Dialogue_Response_PrideTookControl	Kibrin ağır bastı ve seçimi senin yerine yaptı.
+	Dialogue_Response_PrideUsed	Böylece Kibir Kusurunu besliyorsun.
+	Interaction_SitDown	Otur
+	Interaction_Use	Kullan
+	InputAction_Perception	Sezgiyi kullan
+	Dialogue_ResponseLockedForGood	Kararların yüzünden bu yol kapandı.
+	TimeOfDay_EarlyMorning	Sabahın erken saatleri
+	InputAction_QuickLoad	Hızlı yükle
+	Interaction_Enter	Gir
+	Interaction_TravelByCarriage	Faytona bin
+	Interaction_GoBack	Geri dön
+	Interaction_Select	Seç
+	Dialogue_SelectChoice01	1. seçeneği seç
+	Dialogue_SelectChoice02	2. seçeneği seç
+	Dialogue_SelectChoice03	3. seçeneği seç
+	Dialogue_SelectChoice04	4. seçeneği seç
+	Dialogue_SelectChoice05	5. seçeneği seç
+	Perception_Possible	Boyut gücü yeterli: {dim}
+	Perception_Insufficient_DimensionValue	Boyut gücü çok düşük: {dim} ({value})
+	Interaction_ManipulationLocked	Engellendi
+	Interaction_SkipTime	Bekle
+	Interaction_Call	Ara
+	Interaction_Talk	Konuş
+	Interaction_ReduceStress_Chess	Satranç oyna
+	Interaction_Close	Kapat
+	Interaction_Locked	Kilitli
+	Interaction_ReduceStress_Absinthe	Absent ısmarla
+	Interaction_ReduceStress_Coffee	Kahve ısmarla
+	Interaction_ReduceStress_Beer	Bira ısmarla
+	Interaction_ReduceStress_Wine	Şarap ısmarla
+	Interaction_knock	Kapıyı çal
+	Interaction_Inspect	İncele
+	Interaction_PerceptionAwaiting	İncele
+	Interaction_Remove	Çıkar
+	Interaction_Influence	Manipüle et
+	QuestTracker_ChangeTracking	Takip edilen kaydı değiştir
+	Interaction_TravelByTrain	Tramvaya bin
+	Dialogue_Consequence	{name} bunu unutmayacak.
+	Interaction_ReduceStress_Fishing	Balık tut
+	InputAction_SelectNextObjective	Sonraki kaydı takip et
+	InputAction_SelectPreviousObjective	Önceki kaydı takip et
+Achievements_ST	ACH_q401_secret_ending	Her Şeyi Bırakıp Gitsem mi…
+Achievements_ST	ACH_all_clothes	Züppe
+Achievements_ST	ACH_q001_got_bukavac	Transkafkasya Canavarı
+Achievements_ST	ACH_saddle_ordered_desc	Bukefalos gerçekten lüks bir eyeri hak ediyor. Ismarla gitsin!
+Achievements_ST	ACH_q401_committee_pps_dead	Zaferin Bedeli
+Achievements_ST	ACH_q401_rasputin_friend	Selam Ortak
+Achievements_ST	ACH_full_dim_deed	Eylem Adamı
+Achievements_ST	ACH_pw02_nobody_moves_desc	Çatışmayı kan dökülmeden çöz.
+Achievements_ST	ACH_lw_smc_done_desc	Petya'nın, işçilerin ve Lehitlerin meselelerini sonuca bağla.
+Achievements_ST	ACH_uni_saved_desc	Uçan Üniversite'nin yasallaşmasını sağla.
+Achievements_ST	ACH_q401_rasputin_friend_desc	Çar'ın sarayına Rasputin'in dostu olarak gir.
+Achievements_ST	ACH_q401_ending_desc	Bu maceranın sonuna ulaş.
+Achievements_ST	ACH_q201b_gave_away_golem_desc	Ariel Rofe'ye verdiğin sözü tut ve Golem'i ona geri ver.
+Achievements_ST	ACH_A2_started_desc	Saraya ait bir sırrı öğren.
+Achievements_ST	ACH_all_upyr_visions_desc	Upyr'ın sana göstermek istediği bütün vizyonları yaşa.
+Achievements_ST	ACH_full_dim_word	Söz Ustası
+Achievements_ST	ACH_full_dim_mind	Dâhi!
+Achievements_ST	ACH_full_pride_desc	Kibrinin sana yol göstermesine ve Kusurunun olgunlaşmasına izin ver.
+Achievements_ST	ACH_pp01_got_krampus	Birileri Sopa Yiyecek…
+Achievements_ST	ACH_smg01_liar_liar	Yalancı, Yalancı
+Achievements_ST	ACH_q103_got_weles	Eldeki Yılan…
+Achievements_ST	ACH_pw01_i_know_abaurycy	Yüksek Yerlerde Dostlar
+Achievements_ST	ACH_combat_deal_1001_dmg	Acı Fabrikası
+Achievements_ST	ACH_combat_win_low_health	Kıl Payı
+Achievements_ST	ACH_all_records	Müziksever
+Achievements_ST	ACH_full_pride	Kibrin Kanatlarında
+Achievements_ST	ACH_all_sketches_desc	Çevredeki bütün görülesi yerlerin eskizini çiz.
+Achievements_ST	ACH_pw02_nobody_moves	Arabulucu
+Achievements_ST	ACH_q201b_gave_away_golem	Çamur Benim Değil, Dert Benim Değil
+Achievements_ST	ACH_pp01_got_krampus_desc	Krampus'un kaçmasına izin verme. Yakala onu!
+Achievements_ST	ACH_combat_never_attacked_desc	Bir dövüş boyunca düşmanların saldırmasına izin verme.
+Achievements_ST	ACH_q201b_got_golem_desc	Golem'in elinden kaçmasına izin verme.
+Achievements_ST	ACH_combat_break_action	O Kadar Acele Etme
+Achievements_ST	ACH_q401_rasputin_dead	Benim İradem Olsun
+Achievements_ST	ACH_combat_no_salutor_lost	Hiçbirinizi Vermem
+Achievements_ST	ACH_q401_committee_peace	Yeni Zümre
+Achievements_ST	ACH_all_photos_desc	Bütün stereograf fotoğraflarına bak.
+Achievements_ST	ACH_full_dim_deed_desc	Eyleme geç ve Eylem Boyutunu tamamen geliştir.
+Achievements_ST	ACH_full_dim_heart_desc	Biraz kalbini göster. Bu Boyutu tamamen geliştir.
+Achievements_ST	ACH_smg02_long_lecture_desc	Bütün malzemeleri öğrencilerle tartış.
+Achievements_ST	ACH_A3_started_desc	Klinikten çık ve Varşova'daki sıkıyönetimi selamla.
+Achievements_ST	ACH_combat_break_action_desc	50 düşmanın hamlesini geciktir ya da kes.
+Achievements_ST	ACH_q401_committee_pps_dead_desc	Zümreyle birlikte kanla ödenmiş bir zafer kazan.
+Achievements_ST	ACH_grz01_got_djinn	Son Dilek
+Achievements_ST	ACH_combat_full_health	Tam Hâkimiyet
+Achievements_ST	ACH_combat_let_them_suffer_desc	Düşmanlarına 100 kez Istırap durumu uygula.
+Achievements_ST	ACH_q103_got_weles_desc	İmparatorluk Oteli'ne çekilen salutor Veles'i yakala.
+Achievements_ST	ACH_q102_got_lelek_desc	Güney Śródmieście sokaklarında kol gezen Lelek'i yakala.
+Achievements_ST	ACH_grz01_gave_away_djinn_desc	Cin'i Leila'ya ver.
+Achievements_ST	ACH_combat_champion_of_ring	Dövüş Kulübü
+Achievements_ST	ACH_combat_states	Barışçıl Çözüm
+Achievements_ST	ACH_combat_no_salutor_lost_desc	Rasputin'i, salutorlarından hiçbiriyle bağını feda etmeden yen
+Achievements_ST	ACH_lw_smc_done	Siyasete Bulaşmış
+Achievements_ST	ACH_bzr01_kafar_saved_desc	Eski güzel günlerdeki gibi Abaurycy'ye kan davasında yardım et.
+Achievements_ST	ACH_q201b_got_golem	Çamuru Ehlileştirmek
+Achievements_ST	ACH_q001_healed	Hayata Dönüş
+Achievements_ST	ACH_cm01_papa_home	Babanın Dönüşü
+Achievements_ST	ACH_smg01_liar_liar_desc	Petya hakkındaki gerçeği öğren ama yine de Sasha Dayı'ya karşı onu koru.
+Achievements_ST	ACH_cm01_papa_home_desc	Babanın küllerinin eve dönmesine izin ver.
+Achievements_ST	ACH_grz01_gave_away_djinn	İsteğe Özel Hediye
+Achievements_ST	ACH_smc03_love_finds_way_desc	Regina Wiśniewska'ya kocasının son düşüncelerini aktar.
+Achievements_ST	ACH_smg01_donuts	Tatlı Düşkünü
+Achievements_ST	ACH_smg01_donuts_desc	Sahaftaki derse çörek götür.
+Achievements_ST	ACH_joined_committee	Ne Kadar Kalabalık, O Kadar İyi
+Achievements_ST	ACH_combat_30_enemies_stunned_desc	25 düşmanın Odağını kır.
+Achievements_ST	ACH_A1_started	Bölüm I. Ne İşim Var Burada?
+Achievements_ST	ACH_A2_started	Bölüm II. Kazançlar ve Bedeller
+Achievements_ST	ACH_A3_started	Bölüm III. Şaka Bitti
+Achievements_ST	ACH_all_sketches	Ressam
+Achievements_ST	ACH_q401_secret_ending_desc	Her şeyi bırak ve Varşova'dan sonsuza dek ayrıl.
+Achievements_ST	ACH_combat_never_attacked	Çek Ellerini
+Achievements_ST	ACH_full_dim_heart	Kalbi Avucunda
+Achievements_ST	ACH_combat_30_enemies_stunned	Odaklan!
+Achievements_ST	ACH_pw01_i_know_abaurycy_desc	Abaurycy'nin adını vererek beladan sıyrılmayı dene.
+Achievements_ST	ACH_bzr01_kafar_saved	Anlaştık!
+Achievements_ST	ACH_combat_6_rounds	Hızlı ve Sinirli
+Achievements_ST	ACH_full_dim_word_desc	Söz ağızdan çıktı bir kere. Söz Boyutunu tamamen geliştir.
+Achievements_ST	ACH_wanted_letters	Bu Resim Beni Şişman Göstermiş
+Achievements_ST	ACH_all_upyr_visions	Şimdi Anlıyorum
+Achievements_ST	ACH_all	Taumaturg
+Achievements_ST	ACH_q102_got_lelek	Şakıyan Bela
+Achievements_ST	ACH_q401_ending	Buradaki İşim Bitti
+Achievements_ST	ACH_all_photos	Turist
+Achievements_ST	ACH_joined_committee_desc	Birlikten kuvvet doğar. Zümreye katıl.
+Achievements_ST	ACH_q401_rasputin_servant	Otur Yerine!
+Achievements_ST	ACH_combat_let_them_suffer	Ebedî Istırap
+Achievements_ST	ACH_lw_smg_done	Ebedî Öğrenci
+Achievements_ST	ACH_grz01_well_fight	Arabistanlı Wiktor
+Achievements_ST	ACH_q001_healed_desc	Bir mucizecinin yardımıyla sağlığına tamamen kavuş.
+Achievements_ST	ACH_combat_6_rounds_desc	Bir çatışmayı en fazla 6 turda kazan.
+Achievements_ST	ACH_combat_states_desc	Bir dövüşü yalnızca düşmanlara Istırap durumu uygulayarak kazan.
+Achievements_ST	ACH_combat_win_low_health_desc	Bir dövüşü altıdan az Can Puanıyla kazan.
+Achievements_ST	ACH_grz01_well_fight_desc	Su başında Ali'yle dövüşü kazan.
+Achievements_ST	ACH_combat_full_health_desc	Bir dövüşü Can Puanın tam doluyken kazan.
+Achievements_ST	ACH_combat_champion_of_ring_desc	Powiśle'deki ringde bütün dövüşleri kazan.
+Achievements_ST	ACH_q401_rasputin_servant_desc	Çar'ın sarayına girmek için Rasputin'i kullan.
+Achievements_ST	ACH_smg02_long_lecture	Zor Beğenen Profesör
+Achievements_ST	ACH_joined_rasputin	Şeytanla Kol Kola
+Achievements_ST	ACH_lw_smg_done_desc	Uçan Üniversite'nin işlerine karış ve sonunu gör.
+Achievements_ST	ACH_combat_deal_1001_dmg_desc	Düşmanlarına toplam 1.001 hasar ver.
+Achievements_ST	ACH_A1_started_desc	Köydeki işlerini bitir ve Varşova'ya git.
+Achievements_ST	ACH_uni_saved	Bilime Katkı
+Achievements_ST	ACH_joined_rasputin_desc	Rasputin'in planına güven ve ona katıl.
+Achievements_ST	ACH_all_records_desc	Bütün gramofon plaklarını topla.
+Achievements_ST	ACH_all_clothes_desc	Bütün kıyafet takımlarını topla.
+Achievements_ST	ACH_q401_committee_peace_desc	Zümreyle birlikte Çar'ın gönlünü kazan.
+Achievements_ST	ACH_all_desc	Bütün kupaları kazan.
+Achievements_ST	ACH_wanted_letters_desc	Üzerinde resmin olan bütün arama ilanlarını yırt.
+Achievements_ST	ACH_q401_rasputin_dead_desc	Çar II. Nikolai'ın Kanlı Taumaturgu ol.
+Achievements_ST	ACH_full_dim_mind_desc	Aklını kullan: Zihin Boyutunu tamamen geliştir.
+Achievements_ST	ACH_grz01_got_djinn_desc	Mirów'da yolcuları yoldan çıkaran Cin'i yakala.
+Achievements_ST	ACH_pw02_got_morana_desc	Powiśle'nin salutoru Morana'yı yakala.
+Achievements_ST	ACH_q001_got_bukavac_desc	Köy halkına musallat olan salutoru yakala.
+Achievements_ST	ACH_pw02_got_morana	Kaygan Zemin
+Achievements_ST	ACH_smc03_love_finds_way	Sarı Kadife Çiçekleri ve O
+Combat_ST	EffectSumUp	 Etki birikir 
+Combat_ST	StatusDescription_Max	 En fazla 
+Combat_ST	CanBeAppliedXtimes	 Uygulanabilir:
+Combat_ST	AbilityDescription_ApplyStatuses_2	 ve uygular:
+Combat_ST	StatusDescription_Thaumaturge	(sana)
+Combat_ST	StatusDescription_Self	(kendine)
+Combat_ST	Salutor_Dimension2	, belirtilen düşmanın Özelliğini devre dışı bırakabilir.
+Combat_ST	AbilityDescription_Round1_2	1 tur
+Combat_ST	AbilityDescription_Round2_2	2 tur
+Combat_ST	ChainDescription_Deed	<i>Eylem Boyutunun yetenekleri, beden gücüne dayanan isabetli ve talimli hareketleri yansıtır.</>
+Combat_ST	ChainDescription_Heart	<i>Kalp Boyutunun yetenekleri, tutkuyla beslenen fevri ve şiddetli hareketleri yansıtır.</>
+Combat_ST	ChainDescription_Word	<i>Söz Boyutunun yetenekleri, hitabet ve karizmaya dayanan ince ama kararlı telkinleri yansıtır.</>
+Combat_ST	ChainDescription_Mind	<i>Zihin Boyutunun yetenekleri, mantık ve bilgiye dayanan analitik yaklaşımı ve düşünülmüş kararları yansıtır.</>
+Combat_ST	InputAction_CancelAction	Hamleyi iptal et
+Combat_ST	Suggestion_ReasonEnemyHPVulnerable	Bu düşmana karşı hasara dayalı saldırılar daha etkili olur.
+Combat_ST	Attributes	Nitelik
+Combat_ST	UseBukavac	Bukavac ile
+Combat_ST	NotActive_Permanently2	Özellik
+Combat_ST	Trait_Deactivate	Özellik Devre Dışı
+Combat_ST	Dimension_Deed	Eylem
+Combat_ST	NeedRasputinActivationProgression	Salutor, Rasputin'in yanında ehlileştirilene kadar bu Boyut daha fazla geliştirilemez.
+Combat_ST	UseDjinn	Cin ile
+Combat_ST	UpgradeType_AdditionalSkill	Ek Yetenek
+Combat_ST	InputAction_OpenUpgrades	Geliştirmeleri düzenle
+Combat_ST	AbilityDescription_Hidden	Bu hamlenin etkileri senden gizlendi.
+Combat_ST	Emotion	Duygu
+Combat_ST	UseGolem	Golem ile
+Combat_ST	SalutorDescription_Bukavac	Durumlara dayalı saldırı yetenekleri kullanır; ağır yaralı düşmanların işini bitirmek için birebirdir.
+Combat_ST	Stun_ActionCancel	Sersemledin.\r\nHamle yarıda kesildi.
+Combat_ST	HealingDrawback	[HP] yenileyen her yeni hamle, bir öncekinden daha azını yeniler.
+Combat_ST	TutorialUnderstood	Devam
+Combat_ST	Cost	Bedel
+Combat_ST	UseKrampus	Krampus ile
+Combat_ST	SalutorDescription_Djin	Durumların hokkabazıdır ama gücünün bir kısmı sana da zarar verebilir.
+Combat_ST	UseLelek	Lelek ile
+Combat_ST	UpgradeType_Manipulation	Manipülasyon
+Combat_ST	UseMorana	Morana ile
+Combat_ST	Permanently	Kalıcı olarak
+Combat_ST	InputAction_NextEnemy	Sonraki rakip
+Combat_ST	NotHaveRequiredSalutor	Bunu devre dışı bırakacak doğru salutora sahip değilsin.
+Combat_ST	NoEffect	Hedefe etkisi yok.
+Combat_ST	NoActive	Devre dışı
+Combat_ST	AbilityDescription_ApplySTR	[FOCUS] değerini azaltır
+Combat_ST	AbilityDescription_STRIncrease	Düşmandan eksilen [FOCUS] artışı:  
+Combat_ST	ChainType_Deed	Zamanla Hasar
+Combat_ST	NeedRasputinActivation	Ustalaşmak için Rasputin'in yardımı gerekiyor.
+Combat_ST	AbilityWeak	Hedefin durumları yüzünden zayıfladı.
+Combat_ST	UpgradeType_Perception	Sezgi
+Combat_ST	ChainType_Mind	Planlı Saldırılar
+Combat_ST	Interaction_TakeAction	Harekete Geç
+Combat_ST	InputAction_Timeline	Hamle sırasına bak
+Combat_ST	ShowLog	Dövüş kaydını göster
+Combat_ST	InputAction_ShowEnemyStatus	Düşmanın durumunu göster
+Combat_ST	InputAction_ShowWiktorsStatus	Kendi durumunu göster
+Combat_ST	SkipCombat_Description	Dövüşü geçersen kazanmış sayılırsın ama biraz daha az deneyim alırsın.
+Combat_ST	InputAction_SkipCombat	Dövüşü geç
+Combat_ST	InputAction_PreviousEnemy	Önceki rakip
+Combat_ST	Suggestion_RestoreHP_Bukavac	Hasar veren durumlar uygulayabilir, sık iyileşen düşmanlara karşı etkilidir.
+Combat_ST	SalutorDescription_Krampus	Odakla ilgili saldırı, savunma ve iyileştirme yetenekleri vardır.
+Combat_ST	ReinforcementsArrive_NextRound	Takviye bir sonraki turda gelecek.
+Combat_ST	SalutorDescription_Upyr	İyileştirebilir. Saldırı yeteneklerinin gücü senin Can Puanına bağlıdır.
+Combat_ST	Suggestion_LowFocus_Krampus	Odak yenileyebilir, bu da seni Çöküş durumundan kurtarabilir.
+Combat_ST	Suggestion_ReasonLowHP_Upyr	Can Puanını yenileyerek seni yenilgiden kurtarabilir.
+Combat_ST	Suggestion_DangerousAttack_Morana	Düşmanın hamlelerini kesip yavaşlatarak seni yenilgiden kurtarabilir.
+Combat_ST	Suggestion_RestoreHP_Lelek	Çöküş durumundaki düşmanın işini, iyileşmesine fırsat vermeden Güçlü Saldırısıyla çabucak bitirebilir.
+Combat_ST	Suggestion_IgnoreTempStatus_Lelek	Düşmanı hızla Odaktan yoksun bırakıp Çöküş durumuna sokabilir. Durumlara bağışıklığı da kaldırabilir.
+Combat_ST	Suggestion_BlockedFocus_Djin	Odak kaybına, yavaşlatmaya ve hamle kesmeye bağışık düşmanın işini bitirebilir.
+Combat_ST	Suggestion_BlockedFocus_Golem	Odak kaybına, yavaşlatmaya ve hamle kesmeye bağışık düşmanın işini bitirebilir.
+Combat_ST	Suggestion_BlockedFocus_Upyr	Odak kaybına, yavaşlatmaya ve hamle kesmeye bağışık düşmanın işini bitirebilir.
+Combat_ST	Suggestion_BlockedFocus_Weles	Odak kaybına, yavaşlatmaya ve hamle kesmeye bağışık düşmanın işini bitirebilir.
+Combat_ST	Suggestion_IgnoreTempStatus_Upyr	Durumlara bağışık düşmanların işini bitirebilir.
+Combat_ST	Suggestion_IgnoreTempStatus_Weles	Durumlara bağışık düşmanların işini bitirebilir.
+Combat_ST	Suggestion_RestoreHP_Weles	Şans senden yanaysa ağır hasar verebilir.
+Combat_ST	Suggestion_RestoreHP_Golem	Ağır hasar verebilir, böylece düşmanın iyileşmesine fırsat kalmadan işi biter.
+Combat_ST	Suggestion_IgnoreTempStatus_Golem	Durumlara bağışık olanlar dahil her düşmanın işini bitirebilecek ağır hasar verebilir.
+Combat_ST	InputAction_SkipCombat_Confirm	Onayla
+Combat_ST	SalutorDescription_Weles	Etkisi… şansa bağlı olan güçlü bir salutordur.
+Combat_ST	Suggestion_EnemyFocusVulnerable	Bu düşmana karşı Odak düşürmek daha etkili olur.
+Combat_ST	Sugestion_ResistDmg_Lelek	Düşmanı Odaktan yoksun bırakıp Çöküş durumuna sokmak, doğrudan hasara direncini yok sayar.
+Combat_ST	Sugestion_ResistDmg_Morana	Düşmanı Odaktan yoksun bırakmak ve eksik Odağı hasara çevirmek, doğrudan hasara direncini yok sayar.
+Combat_ST	SalutorDescription_Morana	Düşmanın hamlelerini kesip yavaşlatabilir. Eksik Odağını hasara çevirir.
+Combat_ST	InputAction_ChangeActiveUnit	Kendinle salutor arasında geçiş yap
+Combat_ST	Progression_Points	Taumaturji Puanı
+Combat_ST	HP	Can Puanı
+Combat_ST	InputAction_OpenThaumaturgy	Taumaturjiyi geliştir
+Combat_ST	Salutor	Salutorlar
+Combat_ST	ActivatedByRasputin	Salutor, Rasputin'in yardımıyla ehlileştirildi.
+Combat_ST	Salutor_Dimension1	Salutorun Boyutu: 
+Combat_ST	ChainType_Counter	Karşı Hamle Dizisi
+Combat_ST	Dimension_Heart	Kalp
+Combat_ST	UpgradeType_DimensionPoint	Boyut Gücü
+Combat_ST	Flaw	Kusur
+Combat_ST	Focus	Odak
+Combat_ST	SalutorDescription_Lelek	Düşmanları Odaktan yoksun bırakmakta ustadır ve senin durumlarını onlara aktarabilir.
+Combat_ST	AbilityDescription_SlowsDown	Yeteneğindeki yavaşlama: 
+Combat_ST	Status	Durum
+Combat_ST	Statuses	Durumlar
+Combat_ST	InputAction_CombatBegin	Dövüşü başlat
+Combat_ST	Suggested	Önerilen
+Combat_ST	ChainType_Heart	Hızlı Saldırılar
+Combat_ST	Dimension_Word	Söz
+Combat_ST	AbilityDisablesTargetTrait	Bu yetenek bir düşman Özelliğini devre dışı bırakır.
+Combat_ST	ProgressionStep_Manipulation	Bu geliştirme şu Boyutla manipülasyon yapmanı sağlar: 
+Combat_ST	ProgressionStep_DimensionPoints	Bu geliştirme şu Boyuta bir puan ekler: 
+Combat_ST	Attributes_Foc	Bu geliştirme [Focus] değerini kalıcı olarak artırır: 
+Combat_ST	Attributes_HP	Bu geliştirme [HP] değerini kalıcı olarak artırır: 
+Combat_ST	ProgressionStep_PerceptionTests	Bu geliştirme şu Boyutta Sezgi kullanmanı sağlar: 
+Combat_ST	NeedRasputinActivation_Upyr	Bağınız zayıfladı ve kopma tehlikesi altında.
+Combat_ST	UpgradeType_Combat	Dövüş Dizisi Geliştirmesi
+Combat_ST	UpgradeType_SkillUpgrade	Yetenek Geliştirmesi
+Combat_ST	UpgradeType.CombatSkillEnhancement	Dövüş Yeteneği Geliştirmesi
+Combat_ST	PowerUp	Geliştirildi
+Combat_ST	UpgradeType_CombatAbility	Dövüş Yeteneği
+Combat_ST	Dimension_Mind	Zihin
+Combat_ST	UseUpyr	Upyr ile
+Combat_ST	NotActive_Temporary	Geçici olarak devre dışı.
+Combat_ST	NotActive_Permanently	Kalıcı olarak devre dışı.
+Combat_ST	VulnerableState	Çöküş durumundaki düşmana bu salutorun Güçlü Saldırısını kullan. En iyi seçim budur.
+Combat_ST	ActivatedByRasputin_Upyr	Bağınız Rasputin'in yardımıyla yeniden güçlendi.
+Combat_ST	UseWeles	Veles ile
+Combat_ST	Interaction_Support	Destekle
+Combat_ST	ChainType_Word	Etkiler
+Combat_ST	NoMaxStress	Düşman Çöküş durumunda değil.
+Combat_ST	SalutorLostForever	Bağınız koptuğu için bu salutor artık yanında değil.
+Combat_ST	Interaction_Select	Seç
+Combat_ST	InteractionChoose_Target	Hedef Seç
+Combat_ST	InputAction_SalutorSelection	Salutor seç
+Combat_ST	SelectSalutor	Salutor seç:
+Combat_ST	InputAction_AbillitySelection	Yetenek seç
+Combat_ST	InteractionChoose_Ability	Yetenek seç
+Combat_ST	Interaction_GiveOrder	Emir Ver
+Combat_ST	RequiredDimensionStrength	Gereken Boyut gücü: 
+Combat_ST	Dimension	Boyut:
+Combat_ST	DimensionCurrentPower	Değeri: 
+Combat_ST	AbilityDescription_ApplyStatus_3	Uygular: 
+Combat_ST	AbilityDescription_ApplyStatus_1	Kendine uygular: 
+Combat_ST	AbilityDescription_ApplyStatuses_1	Uygular: 
+Combat_ST	DimensionCurrentPowerFlaws	Güçlendiren Kusurlar:
+Combat_ST	Flaw_DimensionPoints	Edinilen Kusurlarla güçlendi.
+Combat_ST	Interaction_Attack	Saldır
+Combat_ST	AbilityDescription_ApplyDMG	[DAMAGE] verir
+Combat_ST	AbilityDescription_ApplySTRAnyone	[DAMAGE] verir ve [FOCUS] değerini azaltır
+Combat_ST	AbilityDescription_ApplyPlayerDMG	Sana [DAMAGE] verir
+Combat_ST	AbilityDescription_ApplyPlayerDMGandSTR	Sana [DAMAGE] verir ve senin [FOCUS] değerini azaltır
+Combat_ST	SalutorDescription_Golem	Muazzam hasar verir ama bazı yetenekleri düşmanın belirli koşullarda olmasını gerektirir.
+Combat_ST	AbilityDescription_ApplyDMGAndSTR	Düşmanlara [DAMAGE] verir ve onların [FOCUS] değerini azaltır
+Combat_ST	Sugestion_ResistDmg_Bukavac	Durum yoluyla verilen hasar, düşmanın doğrudan hasara direncini yok sayar.
+Combat_ST	Sugestion_ResistDmg_Djin	Durum yoluyla verilen hasar, düşmanın doğrudan hasara direncini yok sayar.
+Combat_ST	AbilityName_Hidden	Gizlenmiş hamle
+Combat_ST	InputAction_Confirm	Onayla
+Combat_ST	Interaction_ChangeSalutor	Salutor Değiştir
+Combat_ST	AbilityDescription_STRReducePlayer	Sendeki [FOCUS] artışı: 
+Combat_ST	AbilityDescription_DMGIncrease_2	Verilen [DAMAGE] artışı: 
+Combat_ST	VerySlowAttack	çok yavaş
+Combat_ST	ToDeactivate	devre dışı bırakmak için
+Combat_ST	Undo	kararını geri al
+Combat_ST	Or	veya
+Combat_ST	AbilityDescription_Round2	2 tur boyunca 
+Combat_ST	AbilityDescription_Round3	3 tur boyunca 
+Combat_ST	AbilityDescription_Round4	4 tur boyunca 
+Combat_ST	AbilityDescription_Round5	5 tur boyunca 
+Combat_ST	CurrentResistances	şu an
+Combat_ST	Damage	hasar
+Combat_ST	AbilityDescription_ApplyStatus_4	ve uygular: 
+Combat_ST	AbilityDescription_ApplyStatus_2	ve kendine uygular: 
+Combat_ST	Round	tur
+Combat_ST	Rounds	tur
+Combat_ST	ThisRound	bu tur
+Combat_ST	AbilityDescription_Round1	bu tur boyunca 
+Combat_ST	SlowAttack	yavaş
+Combat_ST	UpgradeType_NoPoints	× Puan Yok
+CombatLog_ST	CombatLog_Inborn_Vulnerable	Özelliği Geçici Devre Dışı Bırakma
+CombatLog_ST	CombatLog_NewWave	Takviye geldi.
+CombatLog_ST	CombatLog_Ability_Interrupted	Yetenek Kesintisi
+CombatLog_ST	CombatLog_Ability_SpeedUp	Sıradaki hamleyi hızlandırma
+CombatLog_ST	CombatLog_NewRound	Tur {int_r}
+CombatLog_ST	CombatLog_Ability_Delayed	Yetenek Gecikmesi
+CombatLog_ST	CombatLog_NewState	Durum
+CombatLog_ST	CombatLog_Inborn_Salutor	Özelliği Devre Dışı Bırakma
+CombatLog_ST	CombatLog_Death	Saf dışı
+CombatLog_ST	CombatLog_Heal_HP	iyileşme ({int_h})
+CombatLog_ST	CombatLog_Damage_HP	hasar ({int_d})
+CombatLog_ST	CombatLog_Damage_Focus	odak ({int_f})
+DebugStrin	TutorialFight5_Description	Özellikler
+DebugStrin	MainMenu_MouseWheelDown	Fare tekerleği aşağı
+DebugStrin	MainMenu_MouseWheelUp	Fare tekerleği yukarı
+DebugStrin	MainMenu_MouseLeftButton	Sol fare düğmesi
+DebugStrin	TutorialFight1_Description	Temel Dövüş Mekanikleri
+DebugStrin	MainMenu_RightMouseButton	Sağ fare düğmesi
+DebugStrin	TutorialFight3_Description	Ritüeller
+DebugStrin	TutorialFight2_Description	Odak ve Güçlü Saldırılar
+DebugStrin	MainMenu_SpaceBar	Boşluk tuşu
+DebugStrin	Fight_1	Dövüş 1
+DebugStrin	Fight_2	Dövüş 2
+DebugStrin	TutorialFight_1	Eğitim Dövüşü 1
+DebugStrin	TutorialFight_2	Eğitim Dövüşü 2
+DebugStrin	TutorialFight_3	Eğitim Dövüşü 3
+DebugStrin	TutorialFight_4	Eğitim Dövüşü 4
+DebugStrin	TutorialFight_5	Eğitim Dövüşü 5
+DebugStrin	Fight2_Description	2. perde sonu dövüşü
+DebugStrin	Fight1_Description	1. perde dövüşü
+DebugStrin	CommonSelection_Select	Seç
+DebugStrin	MainMenu_Clear	Temizle
+DebugStrin	TutorialFight4_Description	Salutor Değiştirme ve Öneriler
+FlawsPanel_ST	Flaw.Progression.Heart.1_strong	Ben kibirli bir adamım, bir taumaturgum. Babamı bile geride bıraktım. Olgunlaşan Kibrim benim aletim, kurtuluşum, Benliğim.
+FlawsPanel_ST	Flaw.Progression.Heart.1_medium	Kusurum güçleniyor. Hissediyorum. Onu besledikçe daha da kudretlenecek. Bana bazı kapıları açabilir ama bazılarını da kapatabilir.
+FlawsPanel_ST	Flaw.Progression.Heart.1_weak	Doğuştan gelen Kusurum. Başımı kaç kere derde soktu ama bazen de dertten uzak tuttu. Benim ayrılmaz bir parçam.
+FlawsPanel_ST	Flaw.Progression.Mind.1	Trajik bir aşka tutulmuş, ölüme meydan okuyup duran Kazak Danis'e aitti.
+FlawsPanel_ST	Flaw.Progression.Word.2	Edek'e aitti ve onu durmadan yeni belalara sokuyordu. Onu kendi yalanlarının tutsağı yapmıştı. Ama artık bitti.
+FlawsPanel_ST	Flaw.Progression.Mind.2	Powiśle'li ceset ressamı Kajetan'a aitti. Belki o olmadan hayatta bir anlam bulur.
+FlawsPanel_ST	Flaw.Progression.Heart.2	Sokağın büyüttüğü Leila'ya aitti. Cüreti hayatta kalmasını sağladı ama onu suç yoluna da sürükledi.
+FlawsPanel_ST	Flaw.Progression.Heart.3	Güçlerinden habersiz, gencecik bir taumaturg olan Szymon'a aitti. Kusurunu alarak ona damgalanmadan yaşama şansı verdim.
+FlawsPanel_ST	Flaw.Progression.Deed.1	Transkafkasyalı sade bir köylü kızı olan, zulmüne karşılık babasını öldüren Vesna'ya aitti.
+FlawsPanel_ST	Flaw.Progression.Word.3	Taumaturjinin azılı düşmanı Włodzimierz'e aitti. Belki o olmadan gözü açılır.
+FlawsPanel_ST	Flaw.Progression.Word.1	Sofya Skalon'a aitti. O olmadan kız skandallardan kurtulup nefes alacak. Umudum bu.
+FlawsPanel_ST	Flaw.Progression.Deed.3	Genel Vali Skalon'a aitti. Bu Kusur olmadan Varşova'ya zulmetmeyi bırakma ihtimali var.
+FlawsPanel_ST	Flaw.Progression.Mind.3	Küçük kuzenim Petya'ya aitti. Ondan kurtulunca toparlanıp kendisinin ve başkalarının sorumluluğunu üstlenmeli.
+FlawsPanel_ST	Flaw.Progression.Deed.2	Sevgili kız kardeşime aitti. Benim Kibrim gibi bu Kusur da Büyüklenmenin bir türevi. Babamızın Kusurunun.
+FlawsPanel_ST	Flaw.Progression.Deed.2_salutor	Bu Kusurun ve Szulski ailesinin kanının peşinden Golem gelir.
+FlawsPanel_ST	Flaw.Progression.Deed.1_salutor	Bu Kusurun peşinden Bukavac gelir.
+FlawsPanel_ST	Flaw.Progression.Heart.2_salutor	Bu Kusurun peşinden Cin gelir.
+FlawsPanel_ST	Flaw.Progression.Word.2_salutor	Bu Kusurun peşinden Krampus gelir.
+FlawsPanel_ST	Flaw.Progression.Mind.1_salutor	Bu Kusurun peşinden Lelek gelir.
+FlawsPanel_ST	Flaw.Progression.Mind.2_salutor	Bu Kusurun peşinden Morana gelir.
+FlawsPanel_ST	Flaw.Progression.Heart.1_salutor	Bu Kusurun peşinden Upyr gelir.
+FlawsPanel_ST	Flaw.Progression.Word.1_salutor	Bu Kusurun peşinden Veles gelir.
+Grimoire	ChromaticAberration_Name	Renk sapması
+Grimoire	GamepadAdaptiveTriggers_Name	Uyarlanabilir tetikler
+Grimoire	SETTING_Skip_Dialogue_AlternateKe	Düğmeye basma
+Grimoire	Autochrome	Otokrom
+Grimoire	Setting_VeryLow	Çok düşük
+Grimoire	SETTING_Faster_Combat_Animations_VeryFast	Çok hızlı
+Grimoire	WindowModeWindowedFullscreen	Çerçevesiz
+Grimoire	None	Ölçekleme yok
+Grimoire	SETTING_Volumetric_Clouds_Name	Hacimsel bulutlar
+Grimoire	Black&White	Siyah beyaz
+Grimoire	BasicSensitivityCollection_Name	Hassasiyet
+Grimoire	MouseSensitivityCollection_Name	Hassasiyet
+Grimoire	MouseSensitivityYaw_Name	X ekseni hassasiyeti
+Grimoire	MouseSensitivityPitch_Name	Y ekseni hassasiyeti
+Grimoire	SubtitlesEnabled_Description	Altyazıların gösterilip gösterilmeyeceğini belirler.
+Grimoire	Tutorials_Description	Eğitim ipuçlarının gösterilip gösterilmeyeceğini belirler.
+Grimoire	DeadZoneCollection_Name	Kontrolcü Ölü Bölgesi
+Grimoire	MoveStickDeadZone_Name	Sol Çubuk Ölü Bölgesi
+Grimoire	LookStickDeadZone_Name	Sağ Çubuk Ölü Bölgesi
+Grimoire	DialogueCollection	Diyaloglar
+Grimoire	Setting_Default	Varsayılan
+Grimoire	SETTING_Salutor_Action_First_Name	Varsayılan olarak önce salutor yeteneğini seçer.
+Grimoire	SoundEffectsVolume_Description	Ses efektlerinin düzeyini ayarla.
+Grimoire	MusicVolume_Description	Müziğin ses düzeyini ayarla.
+Grimoire	DialogueVolume_Description	Diyalogların ses düzeyini ayarla.
+Grimoire	OverallVolume_Description	Oyunun genel ses düzeyini ayarla.
+Grimoire	Brightness_Description	Parlaklığı tercihine göre ayarla.
+Grimoire	AccessibilityCollection_Name	Erişilebilirlik
+Grimoire	AudioCollection_Name	Ses
+Grimoire	SETTING_Brightness_Button_Name	Düzenle
+Grimoire	MotionBlur_Description	Kamera hareketlerine eşlik eden bulanıklık efekti.
+Grimoire	DepthOfField_Description	Kameraya yakın nesneleri öne çıkarmak için uzaktaki nesneleri bulanıklaştıran efekt. Özellikle diyaloglarda belirgindir.
+Grimoire	Display_Name	Ekran
+Grimoire	Display_Description	Oyunun gösterildiği ekran
+Grimoire	ExplorationCollection	Keşif
+Grimoire	Setting_Epic	Epik
+Grimoire	DifficultyMode_Story	Hikâye
+Grimoire	FrameGeneration_Name	Kare oluşturma
+Grimoire	FrameGeneration_Disabled	Kare Oluşturma, bu donanım ve ölçekleme yöntemi bileşiminde kullanılamaz.
+Grimoire	FrameGenerationRequiresNvidiaReflex	Kare oluşturma için Nvidia Reflex'in açık olması gerekir.
+Grimoire	Global_Illumination_Method_Name	Küresel aydınlatma
+Grimoire	GraphicsCollection_Name	Grafik
+Grimoire	VideoCollection_Name	Grafik
+Grimoire	CrowdDensity_Name	Kalabalık yoğunluğu
+Grimoire	VolumeCollection_Name	Ses düzeyi
+Grimoire	DialogueVolume_Name	Diyalog sesi
+Grimoire	SoundEffectsVolume_Name	Efekt sesi
+Grimoire	OverallVolume_Name	Ana ses
+Grimoire	MusicVolume_Name	Müzik sesi
+Grimoire	DepthOfField_Name	Alan Derinliği (DoF)
+Grimoire	TextureQuality_Description	Yüksek kalite, dokuların çözünürlüğünü artırarak oyunun görünümünü iyileştirir. Performansı etkileyebilir.
+Grimoire	VisualEffectQuality_Description	Ne kadar yüksekse oyundaki efektler o kadar iyi görünür. Performansı etkileyebilir.
+Grimoire	LookStickDeadZone_Description	Değer ne kadar yüksekse, girdinin algılanması için çubuğu o kadar fazla itmek gerekir.
+Grimoire	MoveStickDeadZone_Description	Değer ne kadar yüksekse, girdinin algılanması için çubuğu o kadar fazla itmek gerekir.
+Grimoire	ConsolePerformanceMode_Description	Ayar ne kadar yüksekse oyun o kadar iyi görünür, ama performanstan ödün verilir.
+Grimoire	InterfaceCollection_Name	Arayüz
+Grimoire	Quality	Kalite
+Grimoire	Shadows_Name	Gölge kalitesi
+Grimoire	VisualEffectQuality_Name	Efekt kalitesi
+Grimoire	GraphicsQuality_Name	Grafik Kalitesi
+Grimoire	ReflectionQuality_Name	Yansıma kalitesi
+Grimoire	PostProcessingQuality_Name	Son işleme kalitesi
+Grimoire	UpscalingQualityDLSS_Name	Ölçekleme kalitesi
+Grimoire	UpscalingQualityTSR_Name	Ölçekleme kalitesi
+Grimoire	UpscalingQualityXeSS_Name	Ölçekleme kalitesi
+Grimoire	UpscalingQuality_Name	Ölçekleme kalitesi
+Grimoire	TextureQuality_Name	Doku kalitesi
+Grimoire	Brightness_Name	Parlaklık
+Grimoire	HUDControlsDisplay_Description	Açıksa kontroller HUD'da görünür.
+Grimoire	InvertHorizontalAxis_Gamepad_Description	Açıksa kontrolcünün X ekseni ters çevrilir.
+Grimoire	InvertVerticalAxis_Gamepad_Description	Açıksa kontrolcünün Y ekseni ters çevrilir.
+Grimoire	SETTING_Hidden_Health_Focus_Changes_Desc	Açıksa Can Puanı ve Odak değişimlerinin görsel efektleri gösterilmez.
+Grimoire	SETTING_Hidden_Status_Descriptions_Desc	Açıksa dövüşteki durumların açıklamaları gösterilmez.
+Grimoire	SETTING_Faster_Combat_Animations_Desc	Açıksa dövüşteki sinematik çekimler hızlandırılır.
+Grimoire	SETTING_Disable_Cinematic_Combat_Animations_Desc	Açıksa dövüşteki sinematik çekimler oynatılmaz.
+Grimoire	SETTING_Salutor_Action_First_Desc	Açıksa salutorun yetenekleri Wiktor'unkilerden önce seçilir.
+Grimoire	LanguageCollection_Name	Dil
+Grimoire	VoiceLanguageSetting_Name	Diyalog dili
+Grimoire	LanguageSetting_Name	Metin dili
+Grimoire	SETTING_Skip_Dialogue_Desc	Oyundaki her diyalog, atanan düğmeye basarak ya da basılı tutarak geçilebilir. Sana uyan seçeneği belirle. Unutma: Ne zaman bir diyaloğu geçsen, ekibimizden biri ağlıyor.
+Grimoire	GamepadCollection_Name	Kontrolcü 
+Grimoire	HardwareCollection_Name	Kontrolcü 
+Grimoire	Blood&Gore_Name	Kan
+Grimoire	Cursor_Name	Oyun imleci
+Grimoire	Framerate_Name	Kare hızı sınırı
+Grimoire	GamepadBindingCollection_Desc	Kontrolcüdeki düğme atamalarının haritası.
+Grimoire	CrowdDensity_Description	Kalabalık yoğunluğunu düşürmek, işlemci tarafında oyun performansını belirgin biçimde artırabilir.
+Grimoire	GamepadBindingCollection_Action_Name	Kontrolleri Değiştir
+Grimoire	KeyBindingCollection_Name	Fare ve Klavye
+Grimoire	MouseAndKeyboardCollection_Name	Fare ve Klavye
+Grimoire	Nudity_Name	Çıplaklık
+Grimoire	SubtitlesEnabled_Name	Altyazılar
+Grimoire	Difficulty_Disabled	Dövüş sırasında kullanılamaz.
+Grimoire	Framerate_Value_Unlimited	Sınırsız
+Grimoire	Setting_Low	Düşük
+Grimoire	InvertHorizontalAxis_Name	Fare X eksenini ters çevir
+Grimoire	InvertHorizontalAxis_Gamepad_Name	Kontrolcü X eksenini ters çevir.
+Grimoire	InvertVerticalAxis_Name	Fare Y eksenini ters çevir
+Grimoire	InvertVerticalAxis_Gamepad_Name	Kontrolcü Y eksenini ters çevir.
+Grimoire	WindowModeWindowed	Pencere
+Grimoire	FullscreenNeededForVSync	Görüntü Modu tam ekran değilse ya da Kare Oluşturma açıksa bu seçenek kullanılamaz.
+Grimoire	Original	Orijinal
+Grimoire	Sharpness_Name	Keskinlik
+Grimoire	Sharpness_Description	Keskinlik, görüntünün aktarabileceği ayrıntı miktarını belirler ve kenar karşıtlığını doğrudan etkiler. Aşırı keskinleştirme, karşıtlık sınırlarında "haleler" oluşturarak görüntü kalitesini bozabilir.
+Grimoire	SETTING_Volumetric_Fog_Name	Hacimsel ışıklandırma
+Grimoire	PauseOnFocusLost_Name	Pencere küçültülünce oyunu duraklat
+Grimoire	WindowModeFullscreen	Tam ekran
+Grimoire	Nudity_Desc	Oyundaki çıplaklığı göster ya da gizle.
+Grimoire	ToggleMinimap_Name	Mini Haritayı Göster
+Grimoire	SETTING_Skip_Dialogue_Name	Diyalog geçme
+Grimoire	TextSize_Name	Büyütülmüş metin boyutu
+Grimoire	DifficultyMode_Name	Zorluk düzeyi
+Grimoire	ScreenPercentage_Name	Ekran çözünürlüğü yüzdesi
+Grimoire	ScreenPercentage_Description	Ekran çözünürlüğünün yüzdesi. Değer, GPU üreticisinin önerdiği kaliteyi sağlamak için seçilen ölçekleme yöntemine göre değişir.
+Grimoire	DynamicDetails_KeyboardInputAction_Description	Her işleve istediğin tuşu ata.
+Grimoire	SETTING_Skip_Dialogue_Fast	Düğmeyi basılı tutma
+Grimoire	Resolution_Name	Çözünürlük
+Grimoire	GameplayCollection_Name	Oynanış
+Grimoire	MotionBlur_Name	Hareket bulanıklığı
+Grimoire	FoliagQuality_Name	Bitki örtüsü
+Grimoire	Upscaling_Name	Çözünürlük ölçekleme
+Grimoire	GamepadBindingCollection_Name	Kontroller
+Grimoire	PostProcessStyle_Name	Son işleme stili
+Grimoire	VisualStyleCollection_Name	Görsel stil
+Grimoire	VerticalSync_Name	Dikey Eşitleme (V-Sync)
+Grimoire	VerticalSync_Description	Kare hızını monitörün yenileme hızıyla eşzamanlayarak görüntüyü daha kararlı kılar.
+Grimoire	SETTING_Faster_Combat_Animations_Fast	Hızlı
+Grimoire	SETTING_Faster_Combat_Animations_Name	Dövüşte daha hızlı sinematik çekimler
+Grimoire	TSR	TSR (varsayılan)
+Grimoire	FrameGenerationAMD_Desc	Bu özellik, görüntü kalitesinden ya da oyunun tepkiselliğinden ödün vermeden ek kareler oluşturur. En iyi sonucu VSync açıkken verir.
+Grimoire	FrameGeneration_Desc	Bu özellik, görüntü kalitesinden ya da oyunun tepkiselliğinden ödün vermeden yapay zekâyla ek kareler oluşturur. Windows Ayarları'nda GPU donanım hızlandırmasının açık olmasını gerektirir.
+Grimoire	FoliagQuality_Description	Bu seçenek oyundaki bitki yoğunluğunu belirler. Yüksek değer performansı etkileyebilir ama daha yeşil bir dünya sunar.
+Grimoire	BloomQuality_Description	Bu seçenek ışıma (bloom) efektinin gücünü belirler.
+Grimoire	PostProcessStyle	Bu ayar görüntünün renk düzenini değiştirir. Estetik bir tercihtir, oyun performansını etkilemez.
+Grimoire	ColorblindMode_Name	Renk körlüğü modu
+Grimoire	WindowMode_Name	Ekran Modu
+Grimoire	WindowMode_Description	En akıcı oynanışı tam ekran modu sağlar. Pencereler arasında kolayca geçmek istiyorsan pencere modunu kullan. Birden çok monitör arasında rahatça dolaşmak için çerçevesiz modu seç.
+Grimoire	ConsolePerformanceMode_Name	Genel kalite
+Grimoire	ControllerHardware_Name	Kontrolcü Türü
+Grimoire	ControllerHardware_Description	Kullanılan kontrolcü türü
+Grimoire	SETTING_Hidden_Health_Focus_Changes_Name	Can/Odak Puanı değişimlerini gizle
+Grimoire	SETTING_Hidden_Status_Descriptions_Name	Dövüşte Durum açıklamalarını gizle
+Grimoire	UltraQuality	Ultra kalite
+Grimoire	UltraPerformance	Ultra performans
+Grimoire	MouseSensitivityYaw_Description	Farenin X eksenindeki hassasiyetini ayarlar. Sola ve sağa hareket hızını artırır.
+Grimoire	MouseSensitivityPitch_Description	Farenin Y eksenindeki hassasiyetini ayarlar. Yukarı ve aşağı hareket hızını artırır.
+Grimoire	ChromaticAberration_Description	Optikte renk sapması (kromatik bozulma ya da sferokromatizm), bir merceğin bütün renkleri aynı noktaya odaklayamamasıdır. Görüntünün karanlık ve aydınlık bölümlerini ayıran sınırlarda renkli "saçaklar" olarak ortaya çıkar.
+Grimoire	ColorblindMode_Desc	Renkleri ayırt etmekte zorlanıyorsan ihtiyacına en uygun renk modunu seç.
+Grimoire	PostProcessingQuality_Description	Son işleme; Hareket Bulanıklığı, Alan Derinliği ve Işıma efektlerini kapsar. Grafik kalitesini belirgin biçimde artırır ama performansı düşürebilir. Düşük kalite, Alan Derinliğini kapatır.
+Grimoire	CombatCollection	Dövüş
+Grimoire	CancelMappingText	Geri almak için Escape'e, yeni atamayı onaylamak için tekrar {InKey} tuşuna bas.
+Grimoire	GamepadVibration_Name	Titreşim
+Grimoire	SETTING_Volumetric_Clouds_Description	Oyundaki ışıklandırma kalitesini etkiler. Işığın havadaki parçacıklarda dağılmasını canlandırır. Performansı etkileyebilir.
+Grimoire	SETTING_Volumetric_Fog_Description	Oyundaki ışıklandırma kalitesini etkiler. Işığın havadaki parçacıklarda dağılmasını canlandırır. Performansı etkileyebilir.
+Grimoire	UpscalingQualityDLSS_Description	Bilgisayarının gücüne en uygun ölçekleme kalitesini seç.
+Grimoire	UpscalingQualityTSR_Description	Bilgisayarının gücüne en uygun ölçekleme kalitesini seç.
+Grimoire	UpscalingQualityXeSS_Description	Bilgisayarının gücüne en uygun ölçekleme kalitesini seç.
+Grimoire	UpscalingQuality_Description	Bilgisayarının gücüne en uygun ölçekleme kalitesini seç.
+Grimoire	LanguageSetting_Description	Altyazıların ve oyundaki diğer metinlerin dilini seç.
+Grimoire	VoiceLanguageSetting_Description	Karakterlerin konuşacağı dili seç.
+Grimoire	Global_Illumination_Method_Description	Donanımının gücüne en uygun küresel aydınlatma yöntemini seç.
+Grimoire	DifficultyMode_Description	Tercihine uygun zorluk düzeyini seç. Kararını sonra değiştirebilirsin.
+Grimoire	Resolution_Description	Ekran çözünürlüğünü seç. Tam ekran modunda ekran kartının çıkış çözünürlüğünü, pencere modunda ise oyun penceresinin boyutunu belirler. Çerçevesiz modda kullanılamaz.
+Grimoire	Upscaling_Description	En iyi sonuç için ekran kartına uygun ölçekleme türünü seç.
+Grimoire	PauseOnFocusLost_Desc	Pencere simge durumuna küçültüldüğünde oyunun duraklatılıp duraklatılmayacağını seç.
+Grimoire	SETTING_CrashWarning	Seçilen ayar, yüksek ekran kartı belleği kullanımı nedeniyle oyunu kararsızlaştırabilir
+Grimoire	Performance	Performans
+Grimoire	Setting_High	Yüksek
+Grimoire	Framerate_Description	Saniyedeki kare sayısı için üst sınır belirle.
+Grimoire	DifficultyMode_Challenge	Meydan Okuma
+Grimoire	Off	Devre dışı
+Grimoire	OffShort	Kapalı
+Grimoire	Renderer_Setting_Off	Kapalı
+Grimoire	SETTING_Disable_Cinematic_Combat_Animations_Name	Dövüşte sinematik çekimler kapalı
+Grimoire	ColorblindMode_Option_NormalVision	Kapalı
+Grimoire	HUDControlsDisplay_Name	Kontrolleri HUD'da göster.
+Grimoire	Newsfeed_Description	11 bit studios'un yayımladığı oyunlarla ilgili haberleri göster ya da gizle.
+Grimoire	Tutorials_Name	Eğitim İpuçlarını Göster
+Grimoire	DisplayCollection_Name	Görüntü
+Grimoire	ReflectionQuality_Description	Yüksek değer daha iyi yansıma efektleri sağlar. Görüntü keskinleşir.
+Grimoire	Shadows_Description	Yüksek değer, dinamik gölgelerin çözünürlüğünü ve çizim mesafesini artırır. Görsel kaliteyi yükseltir ama performansı düşürebilir.
+Grimoire	Setting_Custom	Özel
+Grimoire	Blood&Gore_Desc	Oyunda kan görüntüsünü aç ya da kapat.
+Grimoire	Newsfeed_Name	Haber akışını aç
+Grimoire	GamepadAdaptiveTriggers_Description	Uyarlanabilir tetikleri aç ya da kapat
+Grimoire	GamepadVibration_Description	Kontrolcü titreşimini açar/kapatır.
+Grimoire	InvertHorizontalAxis_Description	Bu özellik farenin X eksenini ters çevirir.
+Grimoire	InvertVerticalAxis_Description	Bu özellik farenin Y eksenini ters çevirir.
+Grimoire	Cursor_Desc	Bu özellik, sıkıcı sistem imlecini güzel bir oyun imlecine çevirir. Seçim senin.
+Grimoire	On	Etkin
+Grimoire	OnShort	Açık
+Grimoire	Boost	Açık + Güçlendirme
+Grimoire	NvidiaReflex_Desc	Gelişmiş bir algoritma işlemci ile ekran kartının çalışmasını eşzamanlayarak sistem gecikmesini azaltır.
+Grimoire	Balanced	Dengeli
+Grimoire	DifficultyMode_Normal	Dengeli
+Grimoire	ToggleMinimap_Desc	Oyun dünyasında mini haritayla mı yoksa haritasız mı dolaşmak istediğine karar ver.
+Grimoire	EnableDeluxeHUD_Desc	Deluxe sürüm HUD'unu kullanmak isteyip istemediğine karar ver.
+Grimoire	FilmGrain_Name	Film greni
+Grimoire	FilmGrain_Description	Film greni, kusurlu fotoğraf filmi görünümünü taklit etmek için sinematik sahnelere eklenen hareketli gürültüdür.
+Grimoire	ScreenPercentage_Disabled	Çözünürlük ölçekleme açıkken bu ayar değiştirilemez.
+Grimoire	TextSize_Desc	Gösterilen metinlerin ve altyazıların boyutunu değiştirir.
+Grimoire	WarningMappingText	{InKey} zaten şuna atanmış: {ActionNames}. Üzerine yazmak istediğinden emin misin?
+Grimoire	Setting_Medium	Orta
+Map_ST	SMC_AntiqueShop	Sahaf
+Map_ST	SMC_ImperialHotel_Apartment	Daire 213
+Map_ST	SMC_ImperialHotel_Apartment237	Süit 237
+Map_ST	SMC_HotelApartment	Otel Süiti
+Map_ST	SMC_SwietlanaApartment	Svetlana'nın Dairesi
+Map_ST	SMC_Police_Station_Archive	Arşiv
+Map_ST	SMC_ImperialHotel_Balcony	Balkon
+Map_ST	PW_bar	"Kaçak İçki" Barı
+Map_ST	SMC_Bar	Kapak, Kundak ve Namlu Barı
+Map_ST	SMC_LondonBar	Londra Barı
+Map_ST	PP_Bark	Javier'in Mavnası
+Map_ST	BZR_Exterior	Różycki Pazarı
+Map_ST	PR_Tavern	Berk Rotblitz'in Meyhanesi
+Map_ST	SMC_BossOffice	Herr Neumayer'in Bürosu
+Map_ST	GRZ_Mordechaj_Offce	Mordechaj'ın Bürosu
+Map_ST	SMC_Restaurant_Backdoor	Ara Sokak
+Map_ST	PR_Interior_Sidewing	Yan Kanat
+Map_ST	SK_StationBuilding	İstasyon Binası
+Map_ST	PR_Fort_Cell	Kale'de Hücre
+Map_ST	PR_Church	Aziz Meryem Magdalena Ortodoks Kilisesi
+Map_ST	PRL_House	Köy Evi
+Map_ST	PRL_WiseWomanHouse	Bilge Kadın'ın Evi
+Map_ST	SMG_Patisserie	Pastane
+Map_ST	CYT_Interior	Kale
+Map_ST	PR_Fort	Kale
+Map_ST	DS_Exterior	Dolina Szwajcarska Parkı
+Map_ST	WL_Brothel	Szlimakowska'nın Evi
+Map_ST	CH_SummerHouse_Interior	Szulski Ailesinin Yazlık Evi
+Map_ST	GRZ_brothel	"Harem" Genelevi
+Map_ST	GRZ_RichHouse_2Floor	İkinci Kat
+Map_ST	SMC_Train_Station_Interior	Viyana Garı
+Map_ST	FL_Courtyard	Avlu
+Map_ST	SMC_BarDistrict	Barlar Semti
+Map_ST	SMC_ArtBar	Elysium
+Map_ST	EPL_Exterior	Sonsöz
+Map_ST	PR_FaldzejApartment_Office	Faldjey'in Çalışma Odası
+Map_ST	SMC_Police_Station_WoroninOffice	Voronin'in Bürosu
+Map_ST	PW_Raffinerie_Office	Müdürün Çalışma Odası
+Map_ST	GRZ_Barber	Berber
+Map_ST	PRL_Tavern	Han
+Map_ST	PW_Raffinerie_Hall	Ana Salon
+Map_ST	SMC_Police_Station_Interior	Ana Salon
+Map_ST	PW_Tent	Ana Çadır
+Map_ST	SMC_RaillwayStation_Hall	Gar Salonu
+Map_ST	PR_Interior_0floor	Ana Salon
+Map_ST	SMC_ImperialHotel	İmparatorluk Oteli
+Map_ST	GRZ_House	Apartman
+Map_ST	SMG_WiktorHouse	Szulski Ailesinin Apartmanı
+Map_ST	GRZ_Synagoge_Room	Büro
+Map_ST	PP_hideout	Ohrana'nın İnfaz Odası
+Map_ST	SMC_Police_Station	Karakol
+Map_ST	SMC_ImperialHotel_Corridor	Koridor
+Map_ST	ds_upstairs_corridor	Koridor
+Map_ST	PW_HideoutA	Sığınak
+Map_ST	PW_killers_hideout	Katilin Sığınağı
+Map_ST	GRZ_Hideout	Komplocuların Sığınağı
+Map_ST	PP_Kitchen	Aşevi
+Map_ST	POL_Forest_Clearing	Orman Açıklığı
+Map_ST	pw_illegal_ring	Zindan
+Map_ST	PW_Cold_Storage	Buzhane
+Map_ST	PW_pawnshop	Rehinci
+Map_ST	PW_HideoutB	Localar
+Map_ST	PW_Lunapar	Genelev
+Map_ST	BZR_BZR01_Hideout	Depo
+Map_ST	pp_warehouse	Depo
+Map_ST	PP_Port_Warehouse	Liman Deposu
+Map_ST	CM_Mausoleum	Szulski Ailesinin Anıt Mezarı
+Map_ST	BZR_SmallShop	Küçük Dükkân
+Map_ST	SMC_SecretMeetingSpot	Daire
+Map_ST	GRZ_ArielApartment	Ariel'in Dairesi
+Map_ST	GRZ_RichHouse	Dickstein'ın Dairesi
+Map_ST	PR_FaldzejApartment	Faldjey'in Dairesi
+Map_ST	SMC_PoorHouse	Krajewskilerin Dairesi
+Map_ST	CM_AnielaApartment	Nadarzyńskilerin Dairesi
+Map_ST	SMC_patriot_house	Wiśniewskilerin Dairesi
+Map_ST	GRZ_host_flat	Hırsızın Dairesi
+Map_ST	PW_Coast	Nehir Kıyısı
+Map_ST	SMC_InformerHouse	Nowogrodzka Caddesi 22
+Map_ST	SMG_WiktorHouse_Garden	Bahçe
+Map_ST	SMG_WiktorHouse_0floor	Zemin Kat
+Map_ST	SMC_RaillwayStation_Platform	Gar Peronu
+Map_ST	PR_Interior_1floor	Birinci Kat
+Map_ST	SMG_WiktorHouse_1floor	Birinci Kat
+Map_ST	BZR_Berk_Rotblitz_Basement	Bodrum
+Map_ST	SMG_WiktorHouse_Basement	Bodrum
+Map_ST	PW_Brothel_Corridor	Üst Kat
+Map_ST	SMG_Green_Square	Yeşil Meydan
+Map_ST	PP_Beach	Nehir Kıyısı
+Map_ST	SMG_Neglected_Apartment	Plebańska Caddesi 1
+Map_ST	CH_SummerHouse_Attic	Tavan Arası
+Map_ST	CH_SummerHouse_Exterior	Bahçe
+Map_ST	BZR_Faldzej_ext	Avlu
+Map_ST	PR_Interior_Dungeon	Zindan
+Map_ST	PW_Brothel_Room	Oda
+Map_ST	ds_room	Oda
+Map_ST	SMG_WiktorRoom	Wiktor'un Odası
+Map_ST	PP_Exterior	Praga Limanı
+Map_ST	CM_Exterior	Powązki Mezarlığı
+Map_ST	SMG_Tailor	Terzi Atölyesi
+Map_ST	PRL_	Öndeyiş
+Map_ST	PW_RefugeCamp	Barınak
+Map_ST	PW_Raffinerie	Şeker Rafinerisi
+Map_ST	SMC_Editorial	Varşova Postası Yazı İşleri
+Map_ST	SMC_Restaurant	Lokanta
+Map_ST	PW_BrokenHouse	Harabe
+Map_ST	PW_Shack	Ressamın Barakası
+Map_ST	RST_Ballroom	Balo Salonu
+Map_ST	WL_Brothel_Interior	Salon
+Map_ST	DS_Palace	Büyük Cadde Salonu
+Map_ST	CM_WTA_Headquarters	VAC Karargâhı
+Map_ST	BZR_Bimber_Shop	Dükkân
+Map_ST	BZR_Shop	Dükkân
+Map_ST	GRZ_SzulskiShop	Szulski Ailesinin Dükkânı
+Map_ST	SG_Burned_House	Yanmış Çiftlik
+Map_ST	PRL_Farm	Yanmış Çiftlik
+Map_ST	SK_Train_Station	Tren İstasyonu
+Map_ST	FL_FilterStation	Filtre İstasyonu
+Map_ST	GRZ_pharmacy	Eski Eczane
+Map_ST	SMC_Basement	Bodrum
+Map_ST	GRZ_Synagoge	Nożyk Sinagogu
+Map_ST	WL_Brothel_Rooms	Yatak Odaları
+Map_ST	PRL_Trail	Dağ Patikası
+Map_ST	PP_Shed	Kulübe
+Map_ST	PR_Hospital	Hastane
+Map_ST	GRZ_Gamblers_Den	Kumarhane
+Map_ST	BZR_Berk_Rotblitz	Berk Rotblitz'in Yeri
+Map_ST	WCM_Cemetery	Köy Mezarlığı
+Map_ST	PRL_Village	Köy
+Map_ST	SMG_WiktorHouse_Interior	Evin İçi
+Map_ST	PP_Warehouse_Backdoor	Arka Oda
+Map_ST	SMC_LondonBar_Facilities	Barın Arka Odası
+Map_ST	BZR_Shop_Backdoor	Dükkânın Arka Odası
+Map_ST	PP_Corner	Köşe Başı
+Map_ST	SMC_Exterior	Güney Śródmieście
+Map_ST	SMG_Exterior	Kuzey Śródmieście
+MapDescriptions_ST	PR_ExteriorDescriptions	Aralarından tramvay hattı geçen ahşap evler ve hanların yanı başına kurulmuş modern meydanlar. Yüzyıl dönümünün kültür potası.
+MapDescriptions_ST	GRZ_ExteriorDescriptions	Hareketli, telaşlı, kalabalık. Sinagogun ya da Gościnny Dwór Pazarı'nın sabırlı gölgesinde, becerikli semt sakinleri gün doğumundan gün batımına dek iş peşinde koşuyor.
+MapDescriptions_ST	BZR_ExteriorDescriptions	Varşova'nın en önemli pazarlarından biri. Sifon şişesi biçimindeki koca büfe; tüccarların, dolandırıcıların ve namı bütün Avrupa'ya yayılmış yankesicilerin üzerinde yükseliyor.
+MapDescriptions_ST	POL_Forest_ClearingDescriptions	Yörenin köylüleri burayı kutsuyor: Yalnızca kuşların ıslık çaldığı, yalnızca derenin gürlediği yeşil, mis kokulu bir fabrika.
+MapDescriptions_ST	SG_Burned_HouseDescriptions	Yöre halkı burayı, yitirilen huzura ve ışığa duyduğu özlemle anıyor. Ölümün damgasını yedi, lanetlendi.
+MapDescriptions_ST	SMC_ExteriorDescriptions	Bağıran gazeteciler, bir komşunun kibar gülümsemesi, kafedeki çörekler. Hoş bir Avrupa şehri mi? Bu iki dilli tabelalar ve iki katına çıkmış devriyelerle değil.
+MapDescriptions_ST	WCM_CemeteryDescriptions	Buradaki ölülerin bazıları bu köyün dışına hiç adım atmadı. Artık sonsuza dek burada kalacaklar.
+MapDescriptions_ST	SK_Train_StationDescriptions	Güzelim 19. yüzyıl, harikulade 20. yüzyıl. Transkafkasya'nın ucundaki bu köyün bile dünyanın geri kalanına açılan bir kapısı var.
+MapDescriptions_ST	PP_ExteriorDescriptions	Silezya'dan kömür yüklü mavnaların, denizden de portakalın, kahvenin ve safranın aktığı kasvetli bir boğaz.
+MapDescriptions_ST	CM_ExteriorDescriptions	Uygarlığın telaşı, başarı, sermaye biriktirme hırsı… Mermer melekler, mezarlık kapısının ardından her şeyi alaycı bir gülümsemeyle izliyor.
+MapDescriptions_ST	PW_ExteriorDescriptions	Yığın yığın süprüntü; insan süprüntüsü de dahil. Düşmüş kadınlar yıpranmış bedenleriyle gelip geçeni ayartıyor, pencereler paçavralarla yamanmış.
+MapDescriptions_ST	SMG_ExteriorDescriptions	Faytonların ve tramvayların takırtısı, kalabalığın uğultusu; ama hemen yanı başında sessizlik ve meydanların sıcacık yeşilliği. İki dünya: aynı anda hem yuva hem değil.
+MapDescriptions_ST	PRL_VillageDescriptions	Ahşap evlerin ve gıdaklayan tavukların arasında insan kendini evinde hissedebilirdi; buranın her karış toprağına sinmiş o tuhaf hava olmasa.
+MapDescriptions_ST	DS_ExteriorDescriptions	Şehir kargaşasının ortasında yeşil bir vaha. Panayıra koşan kalabalıklar, çember oynayan çocuklar, laternacılar, dedikodu mırıltıları…
+MapPinTypes_ST	Chaise	Briçka
+MapPinTypes_ST	Objective	Hedef
+MapPinTypes_ST	POI	İlgi çekici yer
+MapPinTypes_ST	Carriage	Fayton
+MapPinTypes_ST	Barber	Berber
+MapPinTypes_ST	Tailor	Terzi
+MapPinTypes_ST	TimeSkip	Dinlenme yeri
+MapPinTypes_ST	NewQuest	Yeni Görev
+MapPinTypes_ST	InsightDiscovered	Açığa çıkarılmış sır
+MapPinTypes_ST	Entrance	Geçit
+MapPinTypes_ST	Tram	Tramvay durağı
+MapPinTypes_ST	Insight	Sır
+MapPinTypes_ST	Wagon	At arabası
+Panels_ST	Menu_GameOverAdvice_2	Dövüşte daha başarılı olmak için Yardım panelindeki ipuçlarına ve salutor önerilerine göz at.
+Panels_ST	Journal_ActiveQuests	Etkin
+Panels_ST	Progression_Active	Etkin
+Panels_ST	Progression_Attacks	Saldırılar
+Panels_ST	Journal_Active	Güncel görevler
+Panels_ST	Progression_NoPrevStep	Önceki Adım Eksik
+Panels_ST	Progression_NoPoints	Puan Yok
+Panels_ST	Menu_Cancel	Değişiklikleri geri al
+Panels_ST	Menu_QuestOverride	Önceki kaydın üzerine yazmak istiyor musun?
+Panels_ST	Menu_SettingsWarning	Ayarlardaki değişiklikler uygulansın mı?
+Panels_ST	Menu_QuitWarning	Oyundan çıkmak istediğinden emin misin?
+Panels_ST	Menu_NewGameWarning	Yeni bir oyuna başlamak istediğinden emin misin?
+Panels_ST	Menu_SaveDeleteWarning	Bu kaydı silmek istediğinden emin misin?
+Panels_ST	Menu_LoadWaring	Bu kaydı yüklemek istediğinden emin misin?
+Panels_ST	Menu_SettingsResetWarning	Oyunun varsayılan ayarlarına dönmek istediğinden emin misin?
+Panels_ST	Progression_Deed	Eylem
+Panels_ST	Menu_CombatDemo	Dövüş Demosu
+Panels_ST	Menu_SettingsRebindDialogue	Diyaloglar
+Panels_ST	Panel_Inventory	Eşyalar
+Panels_ST	Progression_AvailableUpgrades	Mevcut Geliştirmeler
+Panels_ST	Menu_Accessibility	Erişilebilirlik
+Panels_ST	Progression_Tree	Boyut Ağacı
+Panels_ST	Glossary_Category_NoteLatge	Büyük Notlar
+Panels_ST	Panel_Journal	Günlük
+Panels_ST	Menu_Audio	Ses
+Panels_ST	Menu_AudioSFX	Efektler
+Panels_ST	Menu_Exploration	Keşif
+Panels_ST	Menu_SettingsRebindExploration	Keşif
+Panels_ST	Glossary_Category_Lore	Hikâye
+Panels_ST	Glossary_Category_Faction	Gruplar
+Panels_ST	Barber_Haircut	Saç modeli
+Panels_ST	Panel_Function1	İşlev 1
+Panels_ST	Panel_Function2	İşlev 2
+Panels_ST	Glossary_Category_Newspaper	Gazeteler
+Panels_ST	Menu_Graphics	Grafik
+Panels_ST	Glossary_Category_Other	Diğer
+Panels_ST	Glossary_Category_ChatactersOther	Diğerleri
+Panels_ST	Menu_Interface	Arayüz
+Panels_ST	Menu_Brightness	Parlaklık
+Panels_ST	Menu_GameOverAdvice	Dilersen oynanış ayarlarından dövüş zorluğunu düşürebilirsin.
+Panels_ST	Menu_Language	Dil (Language)
+Panels_ST	Menu_Camera	Kamera
+Panels_ST	Panel_InventoryOutfitVest	Yelekler
+Panels_ST	Glossary_Category_Caucassus	Kafkasya
+Panels_ST	Menu_SettingsRebinging	Tuşlar
+Panels_ST	Panel_InventoryItemCollection	Koleksiyonlar
+Panels_ST	Barber_HairColor	Renk
+Panels_ST	Menu_GameOver	Oyun Bitti
+Panels_ST	Consequences_Consequence	Sonuç
+Panels_ST	Menu_ControllerScheme	Kontrolcü 
+Panels_ST	Glossary_Category_Countries	Ülkeler
+Panels_ST	Glossary_Category_Book	Kitaplar
+Panels_ST	Glossary_Category_Letter	Mektuplar
+Panels_ST	Glossary_Category_Location	Mekânlar
+Panels_ST	Panel_Map	Mekânlar
+Panels_ST	Panel_InventoryItemCollectionMagazine	Moda Dergileri
+Panels_ST	Panel_WorldMap	Harita
+Panels_ST	Journal_Category_POI	Şehrin sırları
+Panels_ST	Menu_AudioMusic	Müzik
+Panels_ST	Menu_Mouse&Keyboard	Fare ve Klavye
+Panels_ST	Menu_PressAnyKey	Herhangi bir düğmeye bas
+Panels_ST	Menu_OverrideSave	Üzerine yaz
+Panels_ST	Panel_InventoryCollectionVinyl	Gramofon Plakları
+Panels_ST	NextPanel	Sonraki sekme
+Panels_ST	Menu_SaveNameEmpty	Ad boş olamaz
+Panels_ST	Menu_SaveDescription	Kayıt adı:
+Panels_ST	Menu_SaveNameInvalid	Ad özel karakterler içeriyor  * : | ? / > \\ <
+Panels_ST	Panel_NextCategory	Sonraki kategori
+Panels_ST	Common_No	Hayır
+Panels_ST	Menu_QuitWarning2	Kaydedilmemiş ilerleme kaybolacak. Oyundan çıkmak istediğinden emin misin?
+Panels_ST	Glossary_Category_Note	Notlar
+Panels_ST	Glossary_Category_Notebook	Defterler
+Panels_ST	Menu_NewGame	Yeni Oyun
+Panels_ST	Menu_Newsfeed	11 bit studios'tan haberler
+Panels_ST	Menu_NewSave	Yeni kayıt
+Panels_ST	Menu_FollowUs	Bizi takip et
+Panels_ST	Menu_ConclusionOption	Konuşmalarda Çıkarımları her zaman açık göster.
+Panels_ST	Menu_AudioGlobal	Genel
+Panels_ST	Menu_GameSettings	Seçenekler
+Panels_ST	Glossary_Category_Organizations	Örgütler
+Panels_ST	Glossary_Category_Character	Karakterler
+Panels_ST	Barber_Apply	Tıraş ol ve çık
+Panels_ST	Menu_SettingsRebindPanels	Sekmeler
+Panels_ST	ProgressionBlockedRasputinSmall	Sezgi zayıfladı – Rasputin'i ziyaret et.
+Panels_ST	WorldMap_CityPlan	Şehir Haritası
+Panels_ST	WorldMap_VillagePlan	Köy Haritası
+Panels_ST	Menu_SaveHint	Bir Ad Gir
+Panels_ST	Menu_CameraFOV	Görüş Alanı (FOV)
+Panels_ST	Dialogue_SkipCutscene	Ara Sahneyi Geç
+Panels_ST	Dialogue_SkipLine	Diyaloğu geç
+Panels_ST	Common_Help	Yardım
+Panels_ST	PreviousPanel	Önceki sekme
+Panels_ST	Panel_PreviousCategory	Önceki kategori
+Panels_ST	Menu_DifficultyLevel	Zorluk düzeyi
+Panels_ST	Panel_InventoryWardrobe	Üstünü değiştir ve çık
+Panels_ST	Glossary_Category_Item	Eşyalar
+Panels_ST	Panel_InventoryItemQuest	Hikâye Eşyaları
+Panels_ST	WorldMap_ZoomIn	Yakınlaştır
+Panels_ST	Dialogue_OpenHistory	Konuşmayı Hatırla
+Panels_ST	Menu_DefaultSettingsButton	Varsayılana dön
+Panels_ST	Panel_InventoryOutfitCoat	Paltolar
+Panels_ST	Menu_Brightness_AdjustText	En koyu simge zar zor görünene kadar ayarla.
+Panels_ST	Glossary_Category_Family	Aile
+Panels_ST	Menu_Gameplay	Oynanış
+Panels_ST	CombatSelection_Begin	Başla
+Panels_ST	Buy	Geliştir
+Panels_ST	Progression_Develop	Geliştir
+Panels_ST	ProgressionBlockedCombat	Dövüş sırasında taumaturji ve yetenekler geliştirilemez.
+Panels_ST	Glossary_Category_Salutor	Salutorlar
+Panels_ST	Panel_Salutors	Salutorlar
+Panels_ST	Progression_Heart	Kalp
+Panels_ST	Progression_HeavyAttack	Güçlü Saldırı
+Panels_ST	Panel_Flaws	Kusurlar
+Panels_ST	Progression_Flaws	Edinilen Kusurlar
+Panels_ST	Panel_InventoryOutfitPants	Pantolonlar
+Panels_ST	Panel_Insights	Gözlemler
+Panels_ST	Panel_Conclusions	Gözlemler ve Çıkarımlar
+Panels_ST	Menu_ControlsMovement	Hareket
+Panels_ST	Menu_Controls	Kontroller
+Panels_ST	Journal_TimerIndicator_1	Bu görevi tamamlama fırsatı bir gün geçecek.
+Panels_ST	Journal_TimerIndicator_3	Bu görevi tamamlama fırsatı geçti.
+Panels_ST	Journal_TimerIndicator_2	Bu görevi tamamlama fırsatı yakında geçecek.
+Panels_ST	Panel_InventoryCollectionSketch	Eskizler
+Panels_ST	Progression_Word	Söz
+Panels_ST	Common_Yes	Evet
+Panels_ST	Glossary_Category_Description	Metinler
+Panels_ST	Tendency_WorldTendency	Dünyanın Gidişatı
+Panels_ST	Glossary_Category_Thaumaturgy	Taumaturji
+Panels_ST	Panel_Level	Taumaturji
+Panels_ST	Panel_Progression	Taumaturji
+Panels_ST	Menu_DifficultyLevel1	Hikâye Modu
+Panels_ST	Menu_DifficultyLevel2	Meydan Okuma Modu
+Panels_ST	WorldMap_CurrentLocation	Buradasın
+Panels_ST	ProgressionBlockedRasputin	Rasputin'i ziyaret edene kadar Sezgin zayıf kalacak ve taumaturjini geliştiremeyeceksin.
+Panels_ST	Menu_Credits	Yapımcılar
+Panels_ST	Panel_InventoryItemOutfit	Kıyafetler
+Panels_ST	Journal_CompletedQuests	Tamamlandı
+Panels_ST	Journal_Completed	Tamamlanan görevler
+Panels_ST	Progression_HideUI	Arayüzü gizle
+Panels_ST	Progression_Upgrades	Geliştirmeler
+Panels_ST	UpgradesInfo	Geliştirmeleri Taumaturji panelinden Taumaturji Puanlarıyla alırsın. Etkisini görmek için aldığın Geliştirmeyi bir saldırıya ata.
+Panels_ST	Progression_Mind	Zihin
+Panels_ST	Options_SaveAutomatic	Ayarlar otomatik kaydedilir.
+Panels_ST	Menu_SaveDelete	Kaydı sil
+Panels_ST	Panel_InputDown	Aşağı
+Panels_ST	Panel_InputUp	Yukarı
+Panels_ST	Panel_InputLeft	Sol
+Panels_ST	Panel_InputRight	Sağ
+Panels_ST	Menu_Combat	Dövüş
+Panels_ST	Menu_SettingsRebindCombat	Dövüş
+Panels_ST	Journal_QuestCombatDifficulty	Bu görevdeki dövüşler zorlu olabilir.
+Panels_ST	Glossary_Category_Warsaw	Varşova
+Panels_ST	Menu_Load	Yükle
+Panels_ST	Version_Build	Sürüm {int}/{sting}
+Panels_ST	Common_More	Daha fazla
+Panels_ST	Glossary_Category_Conclusion	Çıkarımlar
+Panels_ST	Panel_GlossaryConclusion	Çıkarımlar
+Panels_ST	Panel_Glossary	Kayıtlar
+Panels_ST	Common_Select	Seç
+Panels_ST	Journal_Select	Seç
+Panels_ST	Menu_ChoseSaveSlot	Kayıt yuvası seç
+Panels_ST	Menu_QuitToMenu	Menüye Dön
+Panels_ST	Menu_Quit	Oyundan Çık
+Panels_ST	Journal_DemandingCombat	Zorlu Dövüş
+Panels_ST	Menu_Resume	Devam et
+Panels_ST	Journal_Category_Main	Ana Görevler
+Panels_ST	Journal_Category_Side	Yan Görevler
+Panels_ST	Journal_QuestTimer	Bu tür görevler sonsuza dek beklemez.
+Panels_ST	Journal_CompletedQuest	Görev tamamlandı
+Panels_ST	ClosePanel	Kapat
+Panels_ST	DimensionPowerBlocked	Rasputin'i ziyaret edene kadar düşürüldü.
+Panels_ST	Menu_AutoSave	Otomatik kayıt
+Panels_ST	Menu_GameSaved	Kaydedildi
+Panels_ST	Menu_Saved	Kaydedildi!
+Panels_ST	Menu_SaveWarning	Dövüş sırasında oyun kaydedilemez ve yüklenemez.
+Panels_ST	Menu_Save	Kaydet
+Panels_ST	Barber_FacialHair	Sakal ve bıyık
+Panels_ST	Menu_Apply	Değişiklikleri uygula
+Panels_ST	Panel_InventoryCollectionPhoto	Stereoskopik Fotoğraflar
+Panels_ST	Menu_SettingsRestartWarning	Değişiklikler ancak oyun yeniden başlatılınca geçerli olur.
+Panels_ST	WorldMap_ChangeHub	Semt Değiştir
+Panels_ST	Panel_Show/HideAll	Tümünü daralt/genişlet
+Panels_ST	Journal_QuestCannotBeActivated_Now	Şu anda başka görev takip edilemez.
+Panels_ST	Journal_Track	Görevi Takip Et
+PopupsTexts_ST	LocationYear_q401_committee_flat	1 Ocak 1906
+PopupsTexts_ST	LocationYear_q401_pps_dead	12 Ekim 1905
+PopupsTexts_ST	LocationYear_q201_start	12 Eylül
+PopupsTexts_ST	LocationYear_q401_with_rasputin	17 Şubat 1906
+PopupsTexts_ST	LocationYear_q301_start	19 Eylül
+PopupsTexts_ST	LocationYear_q401_no_rasputin	20 Ağustos 1907
+PopupsTexts_ST	LocationYear_q302_last_day_of_summer	22 Eylül
+PopupsTexts_ST	LocationYear_q001	31 Ağustos 1905
+PopupsTexts_ST	LocationYear_q101	7 Eylül 1905
+PopupsTexts_ST	Q102Demo_EndBoard	<b>Lelek</> artık senin.\r\n\r\n<b>Varşova'nın</> sırlarının ve insan niyetlerinin karanlığının ardında, bulunmayı ve seni daha da <b>güçlendirmeyi</> bekleyen başka <b>salutorlar</> var.\r\n\r\n<b>Abaurycy Niedzic</> senin <b>en karanlık kâbusun</> mu olacak, yoksa en <b>sadık dostun</> mu, yakında öğreneceksin.\r\n\r\nÇıkış: <b>2023 4. Çeyrek</>\r\n\r\nİstek listesine ekle.
+PopupsTexts_ST	StartBoard_2	<b>Taumaturg olarak doğmadan, taumaturg olmanın özü tam olarak kavranamaz.</>
+PopupsTexts_ST	StartBoard_1	<b>Thaumata</> Yunancadan gelen bir sözcüktür. <b>"Mucizeler"</> demektir.\r\n\r\nTaumaturg ya da <b>temperomanser</>, kişilerde ve yerlerde saklı sırları keşfedebilen kimsedir. İnsan ruhuna vurulmuş damgalar olan Kusurları tanır ve onları yüzeye çıkarabilir. Öyleyse o, ruhların hekimi midir?
+PopupsTexts_ST	Chunks_NotDownloaded	Oynamaya devam etmek için indirmenin tamamlanmasını bekle.
+PopupsTexts_ST	LocationStory_Title_Act1	I. Perde
+PopupsTexts_ST	LocationStory_Title_Act2	II. Perde
+PopupsTexts_ST	LocationStory_Title_Act3	III. Perde
+PopupsTexts_ST	ObjectiveUpdated	Günlük Güncellendi
+PopupsTexts_ST	CombatAction_Cancel	İptal edildi
+PopupsTexts_ST	LocationStory_Text_Act3	Kanla yazılmış apokrifler
+PopupsTexts_ST	LocationYear_Russia	Çarskoye Selo
+PopupsTexts_ST	OverrideSavePopup	Bu adla var olan kaydın üzerine yazmak istiyor musun?
+PopupsTexts_ST	ConfirmationPopup	Bu yere gitmek istiyor musun?
+PopupsTexts_ST	ResolutionPopupText	Geçerli çözünürlük ayarlarını korumak istiyor musun?
+PopupsTexts_ST	DeleteSaveConfirmPopup	Bu kaydı silmek istediğinden emin misin?
+PopupsTexts_ST	LoadSaveConfirmPopup	Bu kaydı yüklemek istediğinden emin misin?
+PopupsTexts_ST	SkipTutorialWarning	Bu eğitimi geçmek istediğinden emin misin?
+PopupsTexts_ST	PopupCommon_Next	İleri
+PopupsTexts_ST	Q001Demo_AddToWishlist	İstek listesine ekle
+PopupsTexts_ST	AddToWhishlist_Button	İstek listesine ekle
+PopupsTexts_ST	LogEntry	Kayıt eklendi:
+PopupsTexts_ST	LogEntry_PerceptionAvailable	Sezgi kullanılabilir:
+PopupsTexts_ST	VoiceLanguage	Diyaloglar için artık Lehçe seslendirme mevcut. Şimdi açmak ister misin?
+PopupsTexts_ST	Experience	Deneyim
+PopupsTexts_ST	Warning_Popup	Dönüşü olmayan nokta
+PopupsTexts_ST	CombatAction_RemoveAction	Hamle İptal Edildi
+PopupsTexts_ST	LocationStory_Title_Epilogue	Sonsöz
+PopupsTexts_ST	DifficultyLevel_Button_1_Title	Hikâye
+PopupsTexts_ST	StartBoard_Statement	Fool’s Theory; farklı görüşlere, dinlere, cinsel yönelimlere ve cinsiyet kimliklerine sahip kişilerden oluşan bir ekiptir. Amacımız, oyuncuları düşünmeye yöneltecek olgun hikâyeler anlatmaktır.\r\n\r\nGeçmişten bu denli esinlenen bir oyun yaparken, bugün haklı olarak kabul edilemez sayılan bazı tutum ve görüşleri göstermekten kaçınamayacağımızı belirtmek isteriz.\r\n\r\nOyundaki tarihî kişilerin hikâyeleri, gerçek olayların serbest bir yorumu ya da tümüyle ortak hayal gücümüzün ürünüdür.
+PopupsTexts_ST	ControllerDisconnectedWarning_1	Kontrolcü bağlantısı kesildi
+PopupsTexts_ST	PopupCommon_Button	Devam
+PopupsTexts_ST	QuestCompleted	Görevi tamamladın.
+PopupsTexts_ST	LocationStory_Text_Act2	Kaybetmeyen kazanamaz
+PopupsTexts_ST	LocationStory_Text_Prologue	Daha iyiye doğru
+PopupsTexts_ST	LocationStory_Text_Epilogue	Yeniye doğru
+PopupsTexts_ST	LocationStory_Text_Act1	Unutmayan şehir
+PopupsTexts_ST	SaveName	Ad:
+PopupsTexts_ST	Q102Demo_StartBoard	Adın <b>Wiktor Szulski.</>\r\n\r\nSen bir <b>taumaturgsun</> - insan ruhunda saklı sırları okuyabilir, Karanlıkla konuşabilirsin.\r\n\r\nYıllar önce sürüldüğün <b>Şehrin</>, geçmişinle yüzleşmen için seni çağırıyor. Babanın <b>gizemli ve ani ölümünün</> yaşandığı yeri araştırırken <b>kaçırıldın.</>\r\n\r\nGörünüşe bakılırsa <b>1905 Varşova'sının</> bu akşam için sana dair planları var.
+PopupsTexts_ST	LoadBlocked_2	Oyun şu anda yüklenemez.
+PopupsTexts_ST	SaveBlocked_2	Oyun şu anda kaydedilemez.
+PopupsTexts_ST	ItemRemoved	Verdin:
+PopupsTexts_ST	DisplaySettingsWarning_Popup	Görüntü ayarları 15 saniye içinde öncekilere dönecek. Geçerli ayarları onaylamak istiyor musun?
+PopupsTexts_ST	NewQuest	Görev aldın:
+PopupsTexts_ST	PS_ActivityDescription	Son kaydı yükle
+PopupsTexts_ST	LocationYear_Paris	Paris
+PopupsTexts_ST	Chunks_Downloaded	İndirme tamamlandı, artık oynamaya devam edebilirsin.
+PopupsTexts_ST	NewInsight_Undiscovered_Info	Yaklaş ve eşyada saklı sırrı ortaya çıkar.
+PopupsTexts_ST	Consequences	Bu durum, daha önce yaptığın seçimlerin sonucu.
+PopupsTexts_ST	ItemAdded	Aldın:
+PopupsTexts_ST	ControllerDisconnectedWarning_2	Devam etmek için kontrolcüyü yeniden bağla.
+PopupsTexts_ST	PopupCommon_Show	Göster
+PopupsTexts_ST	NewFact_Button	Gözlemleri Göster
+PopupsTexts_ST	NewConclusion_Button	Çıkarımları Göster
+PopupsTexts_ST	Reinforcement_NextRound	Takviye bir sonraki turda gelecek.
+PopupsTexts_ST	DifficultyLevel_Title	Zorluk düzeyi
+PopupsTexts_ST	Q001Demo_EndBoard	Bu yıl çıkıyor
+PopupsTexts_ST	LocationStory_Title_Prologue	Öndeyiş
+PopupsTexts_ST	LogEntry_Flaw	Bir Kusur edindin:
+PopupsTexts_ST	NewFlaw	Yeni bir Kusur edindin:
+PopupsTexts_ST	CombatAction_Interrupted	Kesildi
+PopupsTexts_ST	PointsUnlocked_ProgressionPoint	Taumaturji Puanı
+PopupsTexts_ST	ProgressionPoint	Taumaturji Puanı
+PopupsTexts_ST	ProgressionPoints	Taumaturji Puanı
+PopupsTexts_ST	PopupCommon_Begin	Başla
+PopupsTexts_ST	NewProgressionUpgrades_Title	Geliştirdin:
+PopupsTexts_ST	Progression_Title	Geliştirdin:
+PopupsTexts_ST	Expand	Geliştir
+PopupsTexts_ST	NewInsight_Title	Gözlem
+PopupsTexts_ST	NewFact	Gözlem:
+PopupsTexts_ST	InsiteFormatConnector	Gözlem: {insightname}\r\nTaşıdığı iz: {imprintstate}, {owner}
+PopupsTexts_ST	PointNoReturn_Popup	<tag>Hikâyenin dönüm noktasındasın</>. Şimdi Rasputin'le gitmeye karar verirsen bazı yan görevleri tamamlama fırsatını kaybedeceksin.
+PopupsTexts_ST	NewInsight_Undiscovered	Gizli Gözlem
+PopupsTexts_ST	DifficultyLevel_Button_3	Dövüşler çetindir. Kazanmak için hamlelerini dikkatle planlamalısın.
+PopupsTexts_ST	DifficultyLevel_Button_1	Dövüşler daha kolaydır ve geçilebilir. Hikâyeye odaklanmak isteyenler için.
+PopupsTexts_ST	DifficultyLevel_Button_2	Dövüşler zorludur ama büyük bir özgürlük tanır.
+PopupsTexts_ST	LocationYear_Warsaw	Varşova
+PopupsTexts_ST	LoadBlocked_1	Oyun yüklenemiyor
+PopupsTexts_ST	EndPrologueBoard	Wiktor,\r\n\r\nBabam öldü. Cenazeyi geciktireceğim; umarım Varşova'ya vaktinde yetişirsin. Umarım iyisindir ve ona veda etmene hiçbir şey engel olmaz.\r\n\r\nLigia\r\n
+PopupsTexts_ST	Conclusion	Çıkarım
+PopupsTexts_ST	NewConclusion	Çıkarım:
+PopupsTexts_ST	Reinforcement	Düşman takviyesi yolda.
+PopupsTexts_ST	CombatAction_DeadTarget	Düşman Yenildi
+PopupsTexts_ST	AllSaveSlotsTaken	Yeni kayıt için boş yuva yok
+PopupsTexts_ST	NewInsight_DrawConclusion	Çıkarım Yap
+PopupsTexts_ST	DifficultyLevel_Button_3_Title	Meydan Okuma
+PopupsTexts_ST	Quest_TimeLimited	Süreli Görev
+PopupsTexts_ST	Log_QuestTracker	Görev yakında kaçacak:
+PopupsTexts_ST	Quest_TimeRunningOut	Görevin süresi yakında dolacak
+PopupsTexts_ST	Quest_TimeIsOver	Görevin süresi doldu
+PopupsTexts_ST	LocationYear_Causacus	Transkafkasya
+PopupsTexts_ST	SaveBlocked_1	Oyun kaydedilemiyor
+PopupsTexts_ST	Saving	Kaydediliyor
+PopupsTexts_ST	NewInsight_HoldOnScreen	Ekranda tut
+PopupsTexts_ST	DifficultyLevel_Button_2_Title	Dengeli
+PopupsTexts_ST	PointsUnlocked_Unlocked	Kazanıldı
+PopupsTexts_ST	PopupCommon_ButtonManipulate	Manipüle et
+PopupsTexts_ST	Imprint_Undiscovered	İz Bilinmiyor
+PopupsTexts_ST	Imprint_OwnerRevealed	İz Kesin
+PopupsTexts_ST	Imprint_OwnerRevealed_Name	İz Kesin – {name}
+PopupsTexts_ST	Imprint_Discovered	İz Tanıdık
+PopupsTexts_ST	Imprint_DiscoveredName	İz Tanıdık – {name}
+Streets_ST	SMC_Aleje_Jerozolimskie	Aleje Jerozolimskie Caddesi
+Streets_ST	PR_Aleksandrowska	Aleksandrowska Caddesi
+Streets_ST	PW_Bednarska	Bednarska Caddesi
+Streets_ST	PW_Bialoskrobnicza	Białoskrobnicza Caddesi
+Streets_ST	PW_Browarna	Browarna Caddesi
+Streets_ST	BZR_Brukowa	Brukowa Caddesi
+Streets_ST	BZR_Brzeska	Brzeska Caddesi
+Streets_ST	CM_Cmentarna	Cmentarna Caddesi
+Streets_ST	PW_Dobra	Dobra Caddesi
+Streets_ST	SMG_Erywanska	Erywańska Caddesi
+Streets_ST	GRZ_Gnojna	Gnojna Caddesi
+Streets_ST	GRZ_Graniczna	Graniczna Caddesi
+Streets_ST	GRZ_Grzybowska	Grzybowska Caddesi
+Streets_ST	GRZ_Gorska	Górska Caddesi
+Streets_ST	BZR_Konstantynowska	Konstantynowska Caddesi
+Streets_ST	GRZ_Kreta	Kręta Caddesi
+Streets_ST	SMC_Marszalkowska	Marszałkowska Caddesi
+Streets_ST	GRZ_Maryanska	Maryańska Caddesi
+Streets_ST	PW_Maryenstadt	Maryenstadt Caddesi
+Streets_ST	CM_Mlynarska_Tylna	Młynarska Tylna Caddesi
+Streets_ST	SMC_Nowogrodzka	Nowogrodzka Caddesi
+Streets_ST	PR_Panienska	Panieńska Caddesi
+Streets_ST	GRZ_Panska	Pańska Caddesi
+Streets_ST	SMG_Plac_Zielony	Yeşil Meydan
+Streets_ST	SMG_Plebanska	Plebańska Caddesi
+Streets_ST	SMC_Posterunkowa	Posterunkowa Caddesi
+Streets_ST	SMC_Poznanska	Poznańska Caddesi
+Streets_ST	SMG_Prozna	Próżna Caddesi
+Streets_ST	GRZ_Skorzana	Skórzana Caddesi
+Streets_ST	BZR_Targowa	Targowa Caddesi
+Streets_ST	GRZ_Twardowskiego	Twardowskiego Caddesi
+Streets_ST	PW_Ziemna	Ziemna Caddesi
