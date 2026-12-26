@@ -1,0 +1,476 @@
+cm01_00a_gravedigger_gate_start	cm01_00a_BrF_2_C2a_2_RN0	Yok, bu hödüklerin önünde anlatmam. İçeri buyurun.
+cm01_00a_gravedigger_gate_start	cm01_00a_BrF_2_C2b_1_RN0	Mezarlık neden kapalı?
+cm01_00a_gravedigger_gate_start	cm01_00a_BrF_2_RN1	Daha ne kadar çene çalacaksınız?! Kapalı dediysek kapalı!
+cm01_00a_gravedigger_gate_start	cm01_00a_BrT_1_C1b_1_RN0	Halletmem gereken birkaç iş var, belki başka zaman gelirim.
+cm01_00a_gravedigger_gate_start	cm01_00a_BrT_1_RN0	Kararınızı verdiniz mi, tabiri caizse?
+cm01_00a_gravedigger_gate_start	cm01_00a_BrT_1_C1a_1_Finish_RN0	Pekâlâ, bakalım mesele neymiş.
+cm01_00a_gravedigger_gate_start	cm01_00a_BrF_2_RN2	Ah, Bay Szulski! Nihayet.
+cm01_00a_gravedigger_gate_start	cm01_00a_BrF_1_RN0	Beyim, bu ne maskaralık? Aç şu kapıyı!
+cm01_00a_gravedigger_gate_start	cm01_00a_BrF_2_C2_RN0	Mesajını aldığını söyle.
+cm01_00a_gravedigger_gate_start	cm01_00a_BrT_1_C1_RN1	Sonra yine geleceğini söyle.
+cm01_00a_gravedigger_gate_start	cm01_00a_BrF_2_C2a_1_RN0	Mesajınızı okudum. Mesele nedir?
+cm01_00a_gravedigger_gate_start	cm01_00a_BrF_2_C2a_2_RN3	Mesele babanızla ilgili, tabiri caizse.
+cm01_00a_gravedigger_gate_start	cm01_00a_BrT_1_C1a_1_Finish_RN1	Tüh!
+cm01_00a_gravedigger_gate_start	cm01_00a_BrF_2_C2a_2_RN1	Onu mu içeri alıyorsun, <i>toprak fareleri kralı</>? Bu da ne demek oluyor?!
+cm01_00a_gravedigger_gate_start	cm01_00a_BrT_1_C1_RN0	Mezarcının ricasına uyup içeri gir.
+cm01_00a_gravedigger_gate_start	cm01_00a_BrF_2_C2c_1_RN0	Görüyorum ki yolumu gözlüyormuşsunuz. Yoksa varlığım bir sorunu mu çözecek?
+cm01_00a_gravedigger_gate_start	cm01_00a_BrF_2_RN0	Aynen! Kimsenin bizi mezarlığa sokmamaya hakkı yok, burası özgür bir ül… Yani…
+cm01_00a_gravedigger_gate_start	cm01_00a_BrF_2_C2_RN1	Mezarlığı neden kapattığını sor.
+cm01_00a_gravedigger_gate_start	cm01_00a_BrF_2_C2_RN2	Seni neden beklediğini sor.
+cm01_00a_gravedigger_gate_start	cm01_00a_BrF_2_C2a_2_RN2	Kapayın çenenizi, yoksa kıyamete kadar açmam.
+cm01_00b_gravedigger	cm01_00b_BrT_BrT_1_BrT_BrT_C1c_BrT_2_RN3	—ve ona ne kadar az para ödediğinize içerliyor.
+cm01_00b_gravedigger	cm01_00b_BrT_BrT_1_BrT_BrT_C1c_BrT_2_RN0	Meraktan <i>ölüyorum</>. Anladınız mı?
+cm01_00b_gravedigger	cm01_00b_BrT_BrT_1_BrT_BrT_C1c_BrT_3_RN2	Yeşil Meydan'da o arkadaşlarıyla içiyordur kesin. Serseri! Onu görürseniz söyleyin, işe dönmesine gerek kalmadı.
+cm01_00b_gravedigger	cm01_00b_BrF_1_C4a_2_BrT_BrF_1_RN0	Peki öteki haber?
+cm01_00b_gravedigger	cm01_00b_BrT_BrT_1_BrT_BrT_C1b_1_RN1	Ha, “Varşova Anti-Taumaturg Cemiyeti”. Kaçıklar, tabiri caizse. 
+cm01_00b_gravedigger	cm01_00b_BrT_BrT_1_BrT_BrT_C1e_1_RN1	Eh, bilirsiniz. Barda sarhoşlarla ya da fabrikada cıvatalarla boğuşmaktansa bunu yaparım.
+cm01_00b_gravedigger	cm01_00b_BrF_1_C4a_2_BrT_BrF_1_BrT_1_RN1	Ama yerlerinde değil, tabiri caizse, yolların ortasında. Sonra bir baktım, mezarları da eşelenmiş, sanki ölüler topraktan sürünerek çıkmış.
+cm01_00b_gravedigger	cm01_00b_BrT_BrT_1_BrT_BrT_C1a_1_C2a_2_RN0	Ama madem her şey bitti… Belki lütfedip bir bağışta bulunursunuz?
+cm01_00b_gravedigger	cm01_00b_BrT_BrT_1_BrT_BrF_1_RN0	Mezarın oradakilere amma dayak attınız, ha? Yankısı buraya kadar geldi…
+cm01_00b_gravedigger	cm01_00b_BrT_BrT_1_BrT_BrT_C1a_1_C2a_2_C3a_1_Finish_RN0	Cömert davranacağım. Lütfen kız kardeşime yazın, size çek gönderir.
+cm01_00b_gravedigger	cm01_00b_BrF_1_C4a_2_BrT_BrT_1_C5b_1_RN0	Mezarı tahrip eden o vandallar neye benziyordu?
+cm01_00b_gravedigger	cm01_00b_BrF_1_RN0	Babam yine ne işler karıştırdı?
+cm01_00b_gravedigger	cm01_00b_BrT_BrT_1_BrT_BrT_C1a_1_C2b_1_BrT_1_RN2	Ne? Aklınızı mı kaçırdınız? Onlar çalıyor, siz oynuyorsunuz. Bu onları iyice azdırır.
+cm01_00b_gravedigger	cm01_00b_BrT_BrT_1_BrT_BrT_C1b_1_RN0	VAC nedir? Anıt mezarın oradakilerin onunla bir bağlantısı vardı.
+cm01_00b_gravedigger	cm01_00b_BrT_BrT_1_BrT_BrT_C1b_1_RN4	Ne o, kan kokusu mu aldınız? Mezarlık duvarının ardında onlar adına milleti kışkırtan biri var. Ona sorun.
+cm01_00b_gravedigger	cm01_00b_BrT_BrT_1_BrT_BrT_C1a_1_C2b_1_BrF_1_RN0	Ne? Yani yanlarına mı kalacak? Adalet bunun neresinde? Of.
+cm01_00b_gravedigger	cm01_00b_BrT_BrT_1_BrT_BrT_C1d_1_RN3	Vay canına…
+cm01_00b_gravedigger	cm01_00b_BrT_BrT_1_BrT_BrT_C1a_1_C2b_1_RN0	Şeytan onları biraz daha bekleyecek. Anlaştık.
+cm01_00b_gravedigger	cm01_00b_BrF_1_C4a_2_BrT_BrT_1_C5_RN1	Kargaşa çıkaranları sor.
+cm01_00b_gravedigger	cm01_00b_BrF_1_C4a_2_BrT_BrT_1_C5_RN2	Dirilişleri sor.
+cm01_00b_gravedigger	cm01_00b_BrT_BrT_1_BrT_BrT_C1e_1_RN0	Epey kasvetli bir işiniz var. 
+cm01_00b_gravedigger	cm01_00b_BrT_BrT_1_BrT_BrT_C1a_1_C2a_2_C3b_1_RN1	Pintinin tekisiniz! Dürüst emeğin karşılığını esirgiyorsunuz! Tüh!
+cm01_00b_gravedigger	cm01_00b_BrF_1_C4a_2_BrT_BrT_1_RN1	Kıyamet günü yaklaşıyor galiba, tabiri caizse.
+cm01_00b_gravedigger	cm01_00b_BrF_1_C4a_2_RN0	Bugün birtakım kabadayılar gelip olay çıkardı… Aile mezarınızı tahrip ettiler.
+cm01_00b_gravedigger	cm01_00b_BrT_BrT_1_BrT_BrT_C1a_1_C2a_2_C3a_1_Finish_RN1	Dürüst bir adama lütfettiğiniz için sağ olun!
+cm01_00b_gravedigger	cm01_00b_BrT_BrT_1_BrT_BrF_1_RN1	Teşekkür ederim. Ama pek konuşkan değillerdi, benimse birkaç sorum var.
+cm01_00b_gravedigger	cm01_00b_BrT_BrT_1_BrT_BrT_C1b_1_RN3	Elebaşlarını nerede bulabilirim, <i>tabiri caizse</>?
+cm01_00b_gravedigger	cm01_00b_BrT_BrT_1_BrT_BrT_C1a_1_C2c_1_RN1	Ha! Ölümden beter ederler onları. Böylesi lazım.
+cm01_00b_gravedigger	cm01_00b_BrT_BrT_1_BrT_BrT_C1d_1_RN1	Mezar soyguncuları mı?! Benim mezarlığımda! Bir elime geçirirsem onları… Ölüler bu yüzden mi kalkıyor?
+cm01_00b_gravedigger	cm01_00b_BrT_BrF_1_RN0	Ne oldu, Bay Szulski?
+cm01_00b_gravedigger	cm01_00b_BrF_1_C4a_2_BrT_BrF_1_BrT_1_RN2	Peki o cesetler hâlâ burada mı yatıyor?
+cm01_00b_gravedigger	cm01_00b_BrT_BrT_1_BrT_BrT_C1a_1_C2a_2_RN2	Bir de ileride önemli haberler size aynı hızla ulaşsın diye.
+cm01_00b_gravedigger	cm01_00b_BrF_1_C4a_2_BrT_BrT_1_C5b_1_RN1	Kapıyı kapattım, çünkü hâlâ oralarda dolanıyorlar.
+cm01_00b_gravedigger	cm01_00b_BrT_BrT_1_BrT_BrT_C1g_1_BrT_BrF_1_RN0	Ben şuracıkta durayım.
+cm01_00b_gravedigger	cm01_00b_BrT_BrT_1_BrT_BrT_C1b_1_RN5	Anıt mezarın orayı temizlediğinize göre kapıyı açabilirim.
+cm01_00b_gravedigger	cm01_00b_BrT_BrT_1_BrT_BrT_C1a_1_C2a_2_C3a_1_Finish_RN2	Günün birinde ölecek olursanız size en güzel cenaze arabasını hazırlarım.
+cm01_00b_gravedigger	cm01_00b_BrF_1_C4a_2_RN1	Nasıl yani, tahrip ettiler?
+cm01_00b_gravedigger	cm01_00b_BrF_1_C4a_2_BrT_BrF_1_BrT_1_RN0	Bir gece dışarı çıktım, bir de baktım ölüler yatıyor.
+cm01_00b_gravedigger	cm01_00b_BrF_1_RN2	Önce hangisini istersiniz?
+cm01_00b_gravedigger	cm01_00b_BrT_BrT_1_BrT_BrT_C1c_BrT_3_RN0	Lech mi? O benim yardımcım. Bu işe bulaştığını mı söylüyorsunuz?
+cm01_00b_gravedigger	cm01_00b_BrF_1_C4a_2_BrT_BrF_1_BrT_1_RN4	Millet dirilişten, dünyanın sonunun geldiğinden söz etmeye başladı bile.
+cm01_00b_gravedigger	cm01_00b_BrF_1_RN1	İki haberim var, tabiri caizse. Biri kötü, ötekini ben de bilemedim.
+cm01_00b_gravedigger	cm01_00b_BrT_BrT_1_BrT_BrT_C1a_1_C2a_2_RN1	Mezarlık için, elbette.
+cm01_00b_gravedigger	cm01_00b_BrF_1_C4a_2_BrT_BrT_1_C5c_1_RN1	Hiçbir şey. Yalnızca tuhaf yerlerde yatan ölüler.
+cm01_00b_gravedigger	cm01_00b_BrF_1_C4a_2_BrT_BrF_1_BrT_1_RN3	Yok canım, olur mu öyle şey. Ama meseleye yakından bakmak isterseniz, yarın gece belki yine çıkarlar.
+cm01_00b_gravedigger	cm01_00b_BrT_BrT_1_BrT_BrT_C1a_1_C2a_2_C3b_1_RN0	Buna gerek görmüyorum. Hele ki burada her şeyi tek başıma yapmak zorunda kalmışken.
+cm01_00b_gravedigger	cm01_00b_BrF_1_C4a_1_RN0	Kötü olan olsun.
+cm01_00b_gravedigger	cm01_00b_BrT_BrT_1_BrT_BrT_C1a_1_C2a_1_RN1	Ya! Sihirbazlara bulaşmaya gelmez, ha? Artık burada cirit atamazlar!
+cm01_00b_gravedigger	cm01_00b_BrT_BrT_1_BrT_BrT_C1e_1_RN3	Tabii canları mezardan kalkmak istemezse.
+cm01_00b_gravedigger	cm01_00b_BrT_BrT_1_BrT_BrT_C1d_1_RN2	Korkarım bunun konuyla ilgisi olmayabilir.
+cm01_00b_gravedigger	cm01_00b_BrT_BrT_1_BrT_BrT_C1_RN5	Ayrıl.
+cm01_00b_gravedigger	cm01_00b_BrT_BrT_1_BrT_BrT_C1b_1_RN2	Babanız burada ebedî istirahate çekildiğinden beri her gün duvarların dibinde yaygara koparıyorlar.
+cm01_00b_gravedigger	cm01_00b_BrT_BrT_1_BrT_BrT_C1a_1_C2a_2_C3_RN1	Reddet.
+cm01_00b_gravedigger	cm01_00b_BrF_1_C4a_2_BrT_BrT_1_C5b_1_RN2	En iyisi gidip kendi gözünüzle görün, tabiri caizse. 
+cm01_00b_gravedigger	cm01_00b_BrT_BrT_1_BrT_BrT_C1a_1_C2b_1_BrT_1_RN0	Bütün bu kargaşanın sebebini, yani babamı buradan almaya karar verdim.
+cm01_00b_gravedigger	cm01_00b_BrT_BrT_1_BrT_BrT_C1_RN3	Mezarlıkta ceset hırsızlarının dolaştığını söyle.
+cm01_00b_gravedigger	cm01_00b_BrF_1_C4a_2_BrT_BrT_1_C5_RN0	Mezarı görmeye gideceğini söyle.
+cm01_00b_gravedigger	cm01_00b_BrT_BrT_1_BrT_BrT_C1a_1_C2_RN2	Onları Ohrana'ya ele verdiğini söyle.
+cm01_00b_gravedigger	cm01_00b_BrT_BrT_1_BrT_BrT_C1g_1_BrT_BrT_1_RN0	VAC'la işiniz rast gelsin, tabiri caizse. Onlardan kurtulunca haber verin.
+cm01_00b_gravedigger	cm01_00b_BrT_BrT_1_BrT_BrT_C1g_1_BrF_1_RN0	Şu <i>ayaktakımından</> bir an önce kurtulun!
+cm01_00b_gravedigger	cm01_00b_BrF_1_C4b_1_RN0	Şu nasıl olduğunu bilemediğiniz haberi alayım.
+cm01_00b_gravedigger	cm01_00b_BrT_BrT_1_BrT_BrT_C1a_1_RN0	Her şeyden önce, VAC artık burada yaramazlık yapmayacak.
+cm01_00b_gravedigger	cm01_00b_BrT_BrT_1_BrT_BrT_C1a_1_C2c_1_RN0	Meseleyi gizli polise devrettim. Artık onlarla Ohrana ilgilenecek.
+cm01_00b_gravedigger	cm01_00b_BrT_BrT_1_BrT_BrT_C1c_BrT_1_RN0	Etrafı araştırdım. Mezar soyguncuları ayrı bir mesele gibi duruyor ama kalkan cesetler hakkında bir şeyler öğrendim.
+cm01_00b_gravedigger	cm01_00b_BrT_BrT_1_BrT_BrT_C1c_BrF_1_RN0	Dirilen ölüler meselesinde haberlerim var.
+cm01_00b_gravedigger	cm01_00b_BrT_BrT_1_BrT_BrT_C1a_1_C2_RN0	Evet de.
+cm01_00b_gravedigger	cm01_00b_BrT_BrT_1_BrT_BrT_C1a_1_C2a_2_C3b_1_RN3	*tükürür*
+cm01_00b_gravedigger	cm01_00b_BrT_BrT_1_BrT_BrT_C1g_1_RN0	Ben gideyim.
+cm01_00b_gravedigger	cm01_00b_BrT_BrT_1_BrT_BrT_C1a_1_C2a_1_RN0	Kendileri kaşındı.
+cm01_00b_gravedigger	cm01_00b_BrT_BrT_1_RN0	Yüce İsa! Korkutmayın beni! Ben sadece ölüler uslu uslu yatıyor mu diye bakıyorum.
+cm01_00b_gravedigger	cm01_00b_BrT_BrT_1_BrT_BrT_C1c_BrT_3_RN1	Evet. Onu nerede bulurum?
+cm01_00b_gravedigger	cm01_00b_BrT_BrT_1_BrT_BrT_C1a_1_C2a_2_C3b_1_RN2	Şimdi böyle burnunuz havada ama son saatiniz gelince mezarcıya nasıl kıyamadığınızı hatırlarsınız. 
+cm01_00b_gravedigger	cm01_00b_BrF_1_C4a_2_RN2	Ben de inanamadım. Size hemen haber yolladım.
+cm01_00b_gravedigger	cm01_00b_BrT_BrT_1_BrT_BrF_1_RN2	Belki ben yardımcı olurum, tabiri caizse?
+cm01_00b_gravedigger	cm01_00b_BrF_1_C4a_2_BrT_BrT_1_C5c_1_RN0	Bildiğim kadarıyla cesetler kendiliğinden kalkmaz. Tanık var mıydı? Geceleyin gürültü? Ya da iz?
+cm01_00b_gravedigger	cm01_00b_BrF_1_C4_RN0	Önce kötü haberi seç.
+cm01_00b_gravedigger	cm01_00b_BrF_1_C4_RN1	Öteki haberi seç.
+cm01_00b_gravedigger	cm01_00b_BrT_BrT_1_BrT_BrT_C1a_1_RN1	Onları ait oldukları yere, cehennemin dibine mi yolladınız? 
+cm01_00b_gravedigger	cm01_00b_BrT_BrT_1_BrT_BrT_C1_RN0	VAC'ın artık sorun olmayacağını bildir.
+cm01_00b_gravedigger	cm01_00b_BrT_BrT_1_BrT_BrT_C1a_1_C2a_2_C3a_1_Finish_RN3	Tanrı'ya emanet olun, Bay Szulski!
+cm01_00b_gravedigger	cm01_00b_BrT_BrT_1_BrT_BrT_C1a_1_C2b_1_BrT_1_RN1	Küllerinin bulunduğu urnayı eve götürüyorum.
+cm01_00b_gravedigger	cm01_00b_BrT_BrT_1_BrT_BrT_C1d_1_RN0	Mezarlığınıza mezar soyguncuları dadanmış.
+cm01_00b_gravedigger	cm01_00b_BrT_BrT_1_BrT_BrT_C1a_1_C2_RN1	İnkâr et.
+cm01_00b_gravedigger	cm01_00b_BrT_BrT_1_BrT_BrT_C1_RN1	VAC'ın ne olduğunu sor.
+cm01_00b_gravedigger	cm01_00b_BrT_BrT_1_BrT_BrT_C1_RN4	İşini sevip sevmediğini sor.
+cm01_00b_gravedigger	cm01_00b_BrT_BrT_1_BrT_BrT_C1c_BrT_2_RN2	Durun bakalım! Benim ellerim temiz!
+cm01_00b_gravedigger	cm01_00b_BrT_BrT_1_BrT_BrT_C1c_BrT_2_RN1	Görünüşe göre cesetlere gezintilerinde bu mezarlığı iyi bilen, aletlerini burada tutan biri yardım ediyor—
+cm01_00b_gravedigger	cm01_00b_BrT_BrT_1_BrT_BrT_C1_RN2	Kalkan cesetler hakkında öğrendiklerini anlat.
+cm01_00b_gravedigger	cm01_00b_BrT_BrT_1_BrT_BrT_C1a_1_C2a_2_C3_RN0	Kabul et.
+cm01_00b_gravedigger	cm01_00b_BrT_BrT_1_BrT_BrT_C1e_1_RN2	Ölüler sakin olur. Ne yapacakları da bellidir, tabiri caizse.
+cm01_00b_gravedigger	cm01_00b_BrF_1_C4a_2_BrT_BrT_1_RN0	Dirilişler, üstüne bir de bu deliler!
+cm01_00c_crypt_bandits	cm01_00c_BrT_2_C1a_1_RN0	Siz kimsiniz bu arada?
+cm01_00c_crypt_bandits	cm01_00c_BrT_2_C1a_1_RN3	Ama sanırım birazdan siz de üzüleceksiniz.
+cm01_00c_crypt_bandits	cm01_00c_BrT_2_C1a_1_RN1	Dünyayı senin gibi pisliklerden arındıranlarız.
+cm01_00c_crypt_bandits	cm01_00c_BrT_2_RN0	Mezara girmeye bu kadar mı heveslisin, <i>temperomanser</>?
+cm01_00c_crypt_bandits	cm01_00c_BrF_1_RN2	Alanı da temizliyoruz. Elektromanyetik alanı.
+cm01_00c_crypt_bandits	cm01_00c_BrT_2_C1b_2_RN1	Kız kardeşim mezar yazısı için bir servet harcadı. Burada olanları öğrenirse beni boğar.
+cm01_00c_crypt_bandits	cm01_00c_BrT_2_C1b_1_RN0	İtiraf etmeliyim, bu projede bir tür vizyon seziliyor. Ancak…
+cm01_00c_crypt_bandits	cm01_00c_BrT_2_C1b_2_RN2	O zaman sıraya girmesi gerekecek.
+cm01_00c_crypt_bandits	cm01_00c_BrT_1_RN0	Vay anasını, şuna bakın!
+cm01_00c_crypt_bandits	cm01_00c_BrT_2_C1b_2_RN0	Beyler, kişisel algılamayın ama bu tahribata devam etmenize izin veremem.
+cm01_00c_crypt_bandits	cm01_00c_BrT_2_C1_RN1	Eserlerini öv.
+cm01_00c_crypt_bandits	cm01_00c_BrF_1_RN1	Ölüleri dirilten iblisi kovuyoruz. 
+cm01_00c_crypt_bandits	cm01_00c_BrT_2_C1_RN2	Kavgaya giriş.
+cm01_00c_crypt_bandits	cm01_00c_BrF_1_RN0	Affedersiniz beyler ama siz burada ne yaptığınızı sanıyorsunuz?
+cm01_00c_crypt_bandits	cm01_00c_BrF_1_RN3	Kapayın çenenizi, geri zekâlılar!
+cm01_00c_crypt_bandits	cm01_00c_BrT_2_C1a_2_Finish_RN0	Duydunuz, kendi kaşınıyor! Girişin!
+cm01_00c_crypt_bandits	cm01_00c_BrT_2_C1a_1_RN2	Şimdi biraz üzüldüm.
+cm01_00c_crypt_bandits	cm01_00c_BrT_1_RN1	Galiba bu gerçek bir… şey… <i>temperomanser</>!
+cm01_00c_crypt_bandits	cm01_00c_BrT_2_C1_RN0	Kim olduklarını sor.
+cm01_00c_crypt_bandits	cm01_00c_BrT_1_RN2	Sihirbazlarla nasıl konuşulur, şimdi gösteririm sana…
+cm01_01a_wta_demagogue	cm01_01a_BrT_1_RN2	Ne o, yalan mı?!
+cm01_01a_wta_demagogue	cm01_01a_BrT_1_C1c_1_C3c_1_RN1	Çünkü akla yatkın hiçbir savın yok! Haklı olan biziz!
+cm01_01a_wta_demagogue	cm01_01a_BrT_1_C1a_2_Finish_RN2	Haydi, kardeşlerim! Ona yerini gösterelim! 
+cm01_01a_wta_demagogue	cm01_01a_BrT_1_C1c_1_C3b_1_RN2	Kendini aklamak için daha neler uyduracaksın, kahrolası sihirbaz?!
+cm01_01a_wta_demagogue	cm01_01a_BrT_1_C1c_1_C3a_2_RN0	Ne yaptınız siz?! Ben şimdi kime konuşacağım?
+cm01_01a_wta_demagogue	cm01_01a_BrF_1_RN0	Son zamanlarda kendinizi yorgun mu hissediyorsunuz?
+cm01_01a_wta_demagogue	cm01_01a_BrT_1_C1a_2_Finish_RN0	İblis! Şeytan! Haddini bildirelim şunun!
+cm01_01a_wta_demagogue	cm01_01a_BrT_1_C1d_1_RN0	Teşekkürler, artık her şeyi biliyorum. Size iyi kıyametler.
+cm01_01a_wta_demagogue	cm01_01a_BrT_1_C1c_1_C3b_1_RN1	Buralarda gayet canlı mezar soyguncuları dolaşıyor.
+cm01_01a_wta_demagogue	cm01_01a_BrT_1_C1c_1_C3a_1_RN0	Karılarınız histeri mi geçiriyor? Cevabı basit. 
+cm01_01a_wta_demagogue	cm01_01a_BrT_1_RN1	Onları yahni yapıp yiyorlar!
+cm01_01a_wta_demagogue	cm01_01a_BrT_1_C1c_1_C3b_1_BrT_1_RN0	<i>Ben</> mi uyduruyorum? Yok, artık dayanamayacağım.
+cm01_01a_wta_demagogue	cm01_01a_BrT_1_C1c_1_C3a_1_RN4	Ben… Epey oldu… Iıı… Gidip ondan özür dileyeyim…
+cm01_01a_wta_demagogue	cm01_01a_BrT_1_C1c_1_C3a_1_RN1	Benim de sizin gibi geri zekâlı bir kocam olsa ben de aklımı kaçırırdım.
+cm01_01a_wta_demagogue	cm01_01a_BrT_1_C1a_2_Finish_RN1	Evdeki sütümün ekşidiğini şimdiden hissediyorum…
+cm01_01a_wta_demagogue	cm01_01a_BrT_1_C1_RN0	Buradan gitmelerini söyle.
+cm01_01a_wta_demagogue	cm01_01a_BrT_1_C1a_1_RN0	Keyfim yerindeyken buradan toz olsanız iyi edersiniz. Aklınızı başınıza toplamak için daha geç değil.
+cm01_01a_wta_demagogue	cm01_01a_BrT_1_C1c_1_C3a_1_RN2	Böyle mitinglerde sürteceğinize evinize dönün de gerçek erkeklere yaraşır biçimde BÜTÜN ihtiyaçlarını karşılıyor musunuz, onu düşünün.
+cm01_01a_wta_demagogue	cm01_01a_BrT_1_C1c_1_RN0	Birkaç noktada size katılamayacağım.
+cm01_01a_wta_demagogue	cm01_01a_BrT_1_C1c_1_C3_RN0	Histerik karılardan söz aç.
+cm01_01a_wta_demagogue	cm01_01a_BrT_1_C1c_1_RN1	Neymiş onlar?!
+cm01_01a_wta_demagogue	cm01_01a_BrT_1_C1b_1_C2b_2_RN0	Senin konuşmaya hakkın yok! Bu kutsal toprakta durmaya bile hakkın yok!
+cm01_01a_wta_demagogue	cm01_01a_BrF_1_C5a_1_RN0	İnanmıyor musunuz?! İşte kanıtı! O <i>temperomanser</> buraya gömüldüğünden beri ölüler mezarlarından kalkıyor! 
+cm01_01a_wta_demagogue	cm01_01a_BrT_1_C1c_1_C3c_1_RN0	Boş verin, fikrimi değiştirdim. Değmez.
+cm01_01a_wta_demagogue	cm01_01a_BrT_1_C1c_1_C3b_1_BrF_C4b_1_RN0	Boş ver.
+cm01_01a_wta_demagogue	cm01_01a_BrF_1_C5a_3_RN1	Neşenin katili, çocuk gülücüklerinin celladı.
+cm01_01a_wta_demagogue	cm01_01a_BrT_1_C1c_1_C3_RN2	Üstelemeden bırak.
+cm01_01a_wta_demagogue	cm01_01a_BrT_1_C1c_1_C3b_1_BrF_C4_RN1	Üstelemeden bırak.
+cm01_01a_wta_demagogue	cm01_01a_BrT_1_C1a_1_RN1	Bakın, sihirbaz bizi tehdit ediyor! Bizi susturmak istiyorlar! Hepimizi büyüleyemezsin!
+cm01_01a_wta_demagogue	cm01_01a_BrT_1_C1c_1_C3b_1_RN3	Bakın hele, ne komplo teorileri uyduruyor!
+cm01_01a_wta_demagogue	cm01_01a_BrF_1_C5a_3_RN0	Bakın kimler gelmiş! Bir <i>sihirbaz-temperomanser</>. İnsan soyunun düşmanı.
+cm01_01a_wta_demagogue	cm01_01a_BrF_1_C5a_1_RN2	Hızla yaklaşan ahir zaman hakkında ayrıntılı bilgi için sizi merkezimize bekleriz.
+cm01_01a_wta_demagogue	cm01_01a_BrT_1_C1a_2_Finish_RN3	İşimiz bitince hepinizi merkezimize kahveyle pastaya beklerim.
+cm01_01a_wta_demagogue	cm01_01a_BrT_1_C1b_1_C2_RN0	Bu sefer onları buradan senin kovacağını söyle.
+cm01_01a_wta_demagogue	cm01_01a_BrT_1_C1c_1_C3b_1_BrF_C4_RN0	Onları buradan zorla kov.
+cm01_01a_wta_demagogue	cm01_01a_BrF_1_C5a_4_RN0	Başkan bize sizin ne mal olduğunuzu anlattı. Ona bizzat bir şey sormak istiyorsan herkes gibi broşüre bak.
+cm01_01a_wta_demagogue	cm01_01a_BrT_1_C1b_1_C2b_1_RN0	Anlıyorum. Demek makul cevapları başka yerde aramalıyım.
+cm01_01a_wta_demagogue	cm01_01a_BrT_1_C1b_1_RN0	Mezarlık sizin için kutsalsa, başkalarının mezarlarını tahrip etmek de neyin nesi, onu açıklayın.
+cm01_01a_wta_demagogue	cm01_01a_BrF_1_C5_RN0	Dinlemeye devam et.
+cm01_01a_wta_demagogue	cm01_01a_BrF_1_RN1	Evet!
+cm01_01a_wta_demagogue	cm01_01a_BrF_1_RN3	Evet!
+cm01_01a_wta_demagogue	cm01_01a_BrT_1_RN0	<i>Temperomanserler</>, çocuklarımızı kaçıran şarlatanlar, şeytanlardır! 
+cm01_01a_wta_demagogue	cm01_01a_BrF_1_RN4	Bunların hepsi <i>temperomansi</> yüzünden! Lanet, kara büyü, kötü enerji! 
+cm01_01a_wta_demagogue	cm01_01a_BrF_1_C5a_1_RN1	Bu, kıyametin yaklaştığının işaretidir!
+cm01_01a_wta_demagogue	cm01_01a_BrT_1_C1b_1_RN2	Kötü güçleri kovmak gerek.
+cm01_01a_wta_demagogue	cm01_01a_BrF_1_C5a_2_RN0	VAC'ta emirleri sen mi veriyorsun?
+cm01_01a_wta_demagogue	cm01_01a_BrT_1_C1c_1_C3a_1_RN3	Sen! Karınla en son ne zaman doğru dürüst ilgilendin?
+cm01_01a_wta_demagogue	cm01_01a_BrF_1_C5a_4_RN1	Okuman var, değil mi?
+cm01_01a_wta_demagogue	cm01_01a_BrT_1_C1c_1_C3a_1_RN5	Aslında… Ben de gideyim. Halińcia'cığıma…
+cm01_01a_wta_demagogue	cm01_01a_BrT_1_C1b_1_RN1	Bütün suç sizin! Kara enerji bu toprağı kirletti. Ölüler buna isyan ediyor!
+cm01_01a_wta_demagogue	cm01_01a_BrF_1_RN2	Karılarınız histeri nöbetleri mi geçiriyor? Tavuklarınız mı hastalanıyor? Süt durduk yere mi ekşiyor?
+cm01_01a_wta_demagogue	cm01_01a_BrT_1_C1_RN2	Önceki iddiaları üzerine tartışmaya gir.
+cm01_01a_wta_demagogue	cm01_01a_BrT_1_C1b_1_C2_RN1	Diğer konulara dön.
+cm01_01a_wta_demagogue	cm01_01a_BrT_1_C1c_1_C3_RN1	Dirilen cesetlerden söz et.
+cm01_01a_wta_demagogue	cm01_01a_BrF_1_C5b_1_RN0	Bu kadar yeter. Bu saçmalıklardan kulaklarım kanıyor.
+cm01_01a_wta_demagogue	cm01_01a_BrF_1_C5_RN1	Ona <i>zırvaladığını</> söyle.
+cm01_01a_wta_demagogue	cm01_01a_BrT_1_C1b_1_C2a_1_RN0	Sizden bıkmaya başladım. Buradan sapasağlam ayrılmanız için son fırsat.
+cm01_01a_wta_demagogue	cm01_01a_BrT_1_C1_RN3	Konuşmayı bitir.
+cm01_01a_wta_demagogue	cm01_01a_BrT_1_C1_RN1	Mezarın tahrip edilmesini sor.
+cm01_01a_wta_demagogue	cm01_01a_BrF_1_C5_RN2	VAC'ı onun mu yönettiğini sor.
+cm01_01a_wta_demagogue	cm01_01a_BrF_1_C5a_3_RN2	Bir daha soruyorum. Bu sirki kim yönetiyor?
+cm01_01a_wta_demagogue	cm01_01a_BrT_1_C1c_1_C3b_1_RN0	Ölüler mezardan mı kalkıyor? Belki, ama kendi başlarına değil. Onlara yardım eden biri var. 
+cm01_01b_salesman	cm01_01b_BrF_1_RN0	<i>Kazıklarım var, kazıkçıklarım, fırından yeni çıkmış çöreklerim!</>
+cm01_01b_salesman	cm01_01b_BrT_1_C1d_1_RN1	Galiba öyle. Adı neymiş, benim için fark etmez.
+cm01_01b_salesman	cm01_01b_BrT_1_C1e_BrF_1_Finish_RN0	Hoşça kalın, umarım vampirler sizden öç almaz.
+cm01_01b_salesman	cm01_01b_BrT_1_C1_RN3	Gömülen <i>sihirbazı</> sor.
+cm01_01b_salesman	cm01_01b_BrT_1_C1c_1_RN4	Mükemmel seçim.
+cm01_01b_salesman	cm01_01b_BrT_1_C1e_BrT_1_Finish_RN1	Teşekkür ederim, yine bekleriz. Bir dahaki gelişinizde beyefendiye indirim var.
+cm01_01b_salesman	cm01_01b_BrT_1_C1c_1_RN2	Rendelenmişi daha pahalı ama daha etkili. Tek vuruş yeter, kaba yontulmuşta bazen tekrar vurmak gerekir.
+cm01_01b_salesman	cm01_01b_BrT_1_C1b_1_RN1	Kutsal ikonalar, mucizevi Meryemler, tuz.
+cm01_01b_salesman	cm01_01b_BrT_1_C1a_1_RN1	Olur mu canım?! Mezarlıkta ölüler kalkıyor, bal gibi vampir işte!
+cm01_01b_salesman	cm01_01b_BrF_1_RN1	Her vampiri ininden kovar!
+cm01_01b_salesman	cm01_01b_BrF_1_RN2	Beyefendiye bir titrek kavak kazığı vereyim mi? En iyisinden ahşap, gündönümünde gece yarısı kesildi.
+cm01_01b_salesman	cm01_01b_BrT_1_C1b_1_RN0	Kazıklar nefis, ne yalan söyleyeyim. Başka ne satıyorsunuz?
+cm01_01b_salesman	cm01_01b_BrT_1_C1b_1_RN2	Sofra tuzu mu?
+cm01_01b_salesman	cm01_01b_BrT_1_C1_RN2	Vampir kazığı satın al.
+cm01_01b_salesman	cm01_01b_BrT_1_C1a_1_RN3	Önemli olan milletin neye inandığı.
+cm01_01b_salesman	cm01_01b_BrT_1_C1e_BrF_1_Finish_RN1	Onlar bana ilişmez, kansızım ben.
+cm01_01b_salesman	cm01_01b_BrT_1_C1d_1_RN3	Kimseye söylemeyin, ekmeğimden olurum.
+cm01_01b_salesman	cm01_01b_BrT_1_C1e_BrT_1_Finish_RN0	İşiniz rast gelsin.
+cm01_01b_salesman	cm01_01b_BrT_1_C1b_1_RN3	Kutsanmış. Ama kazıklar, beyim, o sihirbazı gömdüklerinden beri kapış kapış gidiyor. Aklı olan alıyor.
+cm01_01b_salesman	cm01_01b_BrT_1_C1_RN4	Vedalaş.
+cm01_01b_salesman	cm01_01b_BrT_1_C1e_BrF_1_Finish_RN2	Tanıdıklarınıza benden söz edin lütfen. Çarşambaları iki kazık fiyatına dört kazık.
+cm01_01b_salesman	cm01_01b_BrT_1_C1c_1_RN5	Faturayı lütfen Szulski konağına yollayın. Yerel esnafı desteklemek gerek.
+cm01_01b_salesman	cm01_01b_BrT_1_RN0	Beyefendinin gözüne batan bir şey oldu mu?
+cm01_01b_salesman	cm01_01b_BrT_1_C1c_1_RN1	Emredersiniz beyefendi. Kaba yontulmuş mu olsun, rendelenmiş mi?
+cm01_01b_salesman	cm01_01b_BrF_1_RN3	Ucuz!
+cm01_01b_salesman	cm01_01b_BrT_1_C1d_1_RN0	Şu gömülen sihirbaz, Szulski mi?
+cm01_01b_salesman	cm01_01b_BrT_1_C1c_1_RN3	Rendelenmiş olsun.
+cm01_01b_salesman	cm01_01b_BrT_1_C1b_2_RN2	Bana laf düşmez.
+cm01_01b_salesman	cm01_01b_BrT_1_C1d_1_RN2	Ona kazık yetmez. Papayı çağırmak lazım.
+cm01_01b_salesman	cm01_01b_BrT_1_C1c_1_RN0	O zaman bir tane alayım. 
+cm01_01b_salesman	cm01_01b_BrT_1_C1b_2_RN1	Ben paraya inanırım. Millet korkudan sopa almak istiyorsa da…
+cm01_01b_salesman	cm01_01b_BrT_1_C1b_2_RN0	Siz bunların hepsine inanıyor musunuz?
+cm01_01b_salesman	cm01_01b_BrT_1_C1a_1_RN2	Vampirler, taze kanın ve ateşli tutkuların çektiği salutorlardır. Ölülerin arasında ilgilerini çekecek bir şey yok.
+cm01_01b_salesman	cm01_01b_BrT_1_C1a_1_RN0	Vampir mi? Hiç sanmıyorum.
+cm01_01b_salesman	cm01_01b_BrT_1_C1_RN0	Vampirlerden söz aç.
+cm01_01b_salesman	cm01_01b_BrT_1_C1_RN1	Diğer mallarına dikkat çek.
+cm01_02a_assistant_and_friends	cm01_02a_BrT_1_C1a_1_BrT_1_RN0	Waluś'la adamlarına gelince… onlar marangozla takılır. Şu yakındaki avluda tabut yapar.
+cm01_02a_assistant_and_friends	cm01_02a_BrT_1_C1c_1_RN5	Ha, madem oraya gidiyorsun, söylesene ona, ben hâlâ paramı bekliyorum. Üye aidatlarından alacağım demişti, yok demesin sakın.
+cm01_02a_assistant_and_friends	cm01_02a_BrT_1_C1b_1_RN1	Ha, adamın biri. Konieczny. Włodzimierz Konieczny. 
+cm01_02a_assistant_and_friends	cm01_02a_BrT_1_C1a_1_RN2	Ama benim fikrim değildi, yemin ederim. Bana yaptırdılar.
+cm01_02a_assistant_and_friends	cm01_02a_BrT_1_C1d_1_RN2	Az kalsın unutuyordum. Mezarcı, Powązki'de bir daha görünmemeni söyledi.
+cm01_02a_assistant_and_friends	cm01_02a_BrF_1_BrT_1_RN1	Ne? Kimden bahsettiğini bilmiyorum.
+cm01_02a_assistant_and_friends	cm01_02a_BrT_1_C1c_1_RN1	Sağ ol! Tanrım, sağ ol! Ne lazım?
+cm01_02a_assistant_and_friends	cm01_02a_BrT_1_C1b_1_BrF_1_RN0	Bu VAC'ın yerini nerede bulurum?
+cm01_02a_assistant_and_friends	cm01_02a_BrF_1_RN1	Benim, ne vardı?
+cm01_02a_assistant_and_friends	cm01_02a_BrT_1_C1a_1_RN1	Bir daha yapmam, gerçekten.
+cm01_02a_assistant_and_friends	cm01_02a_BrT_1_C1_RN2	VAC'la iş birliğini ona anlattır.
+cm01_02a_assistant_and_friends	cm01_02a_BrT_1_C1_RN0	Ölüleri neden rahatsız ettiğini ona itiraf ettir.
+cm01_02a_assistant_and_friends	cm01_02a_BrT_1_C1b_1_RN0	Bunu sana kim yaptırdı?
+cm01_02a_assistant_and_friends	cm01_02a_BrF_1_RN0	Hanginiz Lech?
+cm01_02a_assistant_and_friends	cm01_02a_BrT_1_C1c_1_RN0	Sevdiklerinin mezarlarını kimin kirlettiğini kimse öğrenmeyecek ama bir şartla.
+cm01_02a_assistant_and_friends	cm01_02a_BrT_1_C1c_1_RN4	Sanırım Włodzimierz'le biraz sohbet etmem gerek.
+cm01_02a_assistant_and_friends	cm01_02a_BrF_1_BrT_1_RN2	Sarhoş mu acaba?
+cm01_02a_assistant_and_friends	cm01_02a_BrT_1_RN0	Kutsal Bakire, yardım et… Benden ne istiyorsun?!
+cm01_02a_assistant_and_friends	cm01_02a_BrT_1_C1c_1_RN3	Yani, benim anladığım, istediği şey… insanları korkutmaktı. Ve… işe yaradı, değil mi?
+cm01_02a_assistant_and_friends	cm01_02a_BrT_1_C1d_1_RN1	Aman Tanrım, hayır, vampirler olmasın! 
+cm01_02a_assistant_and_friends	cm01_02a_BrF_1_RN2	Mezarlıktaki gece kazıları.
+cm01_02a_assistant_and_friends	cm01_02a_BrT_1_C1a_1_RN0	Ölülerin huzurunu niye kaçırıyorsun? Utanmıyor musun?
+cm01_02a_assistant_and_friends	cm01_02a_BrT_1_C1d_1_RN0	Ben gidiyorum. Bu da son olsun, yoksa <i>vampirlere</> gece seni ziyaret etmelerini söylerim.
+cm01_02a_assistant_and_friends	cm01_02a_BrT_1_C1b_1_RN2	Bu VAC denen şeyin başı.
+cm01_02a_assistant_and_friends	cm01_02a_BrF_1_BrT_2_RN0	Delinin teki bu. Başka çare yok arkadaşlar, dayak istiyor.
+cm01_02a_assistant_and_friends	cm01_02a_BrT_1_C1b_1_BrF_1_RN1	Mezarlıktan aşağı yürümen lazım. Młynarska Tylna Caddesi, 10 numara.
+cm01_02a_assistant_and_friends	cm01_02a_BrF_1_BrT_1_RN0	Waluś'la tayfası da mı senin arkadaşların?
+cm01_02a_assistant_and_friends	cm01_02a_BrF_1_RN3	Cesetleri mezarlarından çıkaranın sen olduğunu biliyorum.
+cm01_02a_assistant_and_friends	cm01_02a_BrT_1_C1_RN3	Konuşmayı bitir.
+cm01_02a_assistant_and_friends	cm01_02a_BrT_1_C1_RN1	Onu kimin tuttuğunu sor.
+cm01_02a_assistant_and_friends	cm01_02a_BrT_1_C1c_1_RN2	Bana bir şey söyleyeceksin. Włodzimierz cesetleri neden sana kazdırdı?
+cm01_03a_wta_leader	cm01_03a_BrT_1_BrF_C1a_BrT_1_C2a_3_C3a_1_RN0	...
+cm01_03a_wta_leader	cm01_03a_BrT_1_BrF_C1b_BrT_1_C7a_1_C8a_1_BrT_3_RN0	...
+cm01_03a_wta_leader	cm01_03a_BrT_1_BrF_C1b_BrT_1_C7c_1_C10a_1_RN0	“Zihinleri büyüyle çarpılmış toplum tortuları olan taumaturglar, bilinçaltında duydukları mağduriyetin öcünü rastgele insanlardan alırlar.”
+cm01_03a_wta_leader	cm01_03a_BrT_1_BrF_C1b_BrT_1_C7a_1_C8b_1_RN1	Artık buradan çekip gitsen nasıl olur?
+cm01_03a_wta_leader	cm01_03a_BrT_1_BrT_1_Finish_RN3	Onu buralarda görüyor musun?
+cm01_03a_wta_leader	cm01_03a_BrT_1_BrF_C1a_BrT_1_C2a_3_C3a_2_C4a_1_RN0	Evet, aynen öyle.
+cm01_03a_wta_leader	cm01_03a_BrT_1_BrF_C1b_BrT_1_C7d_1_RN2	Ha, <i>Ejder-Yılanlar</>. Bu her şeyi açıklıyor.
+cm01_03a_wta_leader	cm01_03a_BrT_1_BrF_C1b_BrT_1_C7a_1_C8a_1_BrT_1_RN1	Ama yakında insanların gözü açılacak. Bana hak verecekler.
+cm01_03a_wta_leader	cm01_03a_BrT_1_BrF_C1b_BrT_1_C7e_1_RN0	Sana sormak istediğim bir şey daha var.
+cm01_03a_wta_leader	cm01_03a_BrT_1_BrF_C1b_BrT_1_C7a_1_C8a_1_BrT_3_C9a_2_RN2	Artık gitmeni istiyorum. Seni bir daha da görmek istemiyorum.
+cm01_03a_wta_leader	cm01_03a_BrT_1_BrF_C1a_BrT_1_C2a_3_C3b_1_RN1	Siz aklınızı kaçırmışsınız! Elinizde kanıt var mı?
+cm01_03a_wta_leader	cm01_03a_BrT_1_BrF_C1b_BrT_1_C7a_1_C8a_1_BrT_3_RN1	Bana ne yaptın?
+cm01_03a_wta_leader	cm01_03a_BrT_1_BrF_C1b_BrT_1_C7a_1_C8a_1_BrT_3_C9b_1_RN1	Bana ne yaptın…? Ne… Ne yaptın bana?
+cm01_03a_wta_leader	cm01_03a_BrT_1_RN0	Hâlâ ne koklayıp duruyorsun burada?
+cm01_03a_wta_leader	cm01_03a_BrF_1_RN0	Burada ne arıyorsun, <i>temperomanser</>?
+cm01_03a_wta_leader	cm01_03a_BrT_1_BrF_C1b_BrT_1_C7e_1_RN1	Demek her şeyi bilmiyormuşsun.
+cm01_03a_wta_leader	cm01_03a_BrT_1_BrF_C1a_BrF_1_RN0	Neden bir şekilde anlaşmayı denemiyoruz? Beni rahat bırakmanızın karşılığında eminim senin için yapabileceğim bir şey vardır.
+cm01_03a_wta_leader	cm01_03a_BrT_1_BrF_C1b_BrT_1_C7a_1_C8_RN0	Üstelemeye devam et. Ona ne olduğunu biliyorsun.
+cm01_03a_wta_leader	cm01_03a_BrT_1_BrF_C1a_BrT_1_C2a_3_C3a_2_RN2	Ohrana'nın beni <i>kaçıkların</> arasına sızdıracağını bilsem bu işe asla girmezdim!
+cm01_03a_wta_leader	cm01_03a_BrT_1_BrF_C1b_BrT_1_C7b_1_RN2	Kim diyor bunu?
+cm01_03a_wta_leader	cm01_03a_BrT_1_BrF_C1b_BrF_1_RN2	Yakında da kazanacağız. Artık kimse <i>temperomanser</> büyüsünün kurbanı olmayacak.
+cm01_03a_wta_leader	cm01_03a_BrT_1_BrF_C1b_BrT_1_C7a_1_C8a_1_BrT_2_RN0	Onu içinde taşımasaydın çok daha az kargaşa çıkardı.
+cm01_03a_wta_leader	cm01_03a_BrT_1_BrF_C1b_BrT_1_C7b_1_RN1	Ben yalnızca gerçek bir tehdide dikkat çektim. Taumaturgları normal insanların arasına gömmeyi sürdürürsek ileride neler olabileceğini gösterdim.
+cm01_03a_wta_leader	cm01_03a_BrT_1_BrF_C1b_BrT_1_C7a_1_C8a_1_BrT_3_C9a_1_RN1	Nasıl yani, “kurtardım”…?
+cm01_03a_wta_leader	cm01_03a_BrT_1_BrF_C1b_BrT_1_C7a_1_C8a_1_BrF_BrT_1_RN0	Bana dünyanın nasıl işlediğini açıklamak ne haddine?! Kendini benden üstün mü sanıyorsun?!
+cm01_03a_wta_leader	cm01_03a_BrT_1_BrF_C1a_BrT_1_RN1	Bu sefer bana ne saçmalık getirdin?
+cm01_03a_wta_leader	cm01_03a_BrT_1_BrF_C1b_BrT_1_C7a_1_C8a_1_RN3	Gitmesinin sebebinin başka olduğuna neredeyse eminim.
+cm01_03a_wta_leader	cm01_03a_BrT_1_BrF_C1b_BrT_1_C7a_1_C8a_1_BrT_1_RN0	Bu dünyadaki bütün acıların sorumlusu sizsiniz! Savaşların, açlığın. Bunu biliyorum, yetkililer bizden gizlese de.
+cm01_03a_wta_leader	cm01_03a_BrT_1_BrF_C1b_BrT_1_C7a_1_C8a_1_BrT_2_RN1	Bunu hâlâ düzeltebiliriz.
+cm01_03a_wta_leader	cm01_03a_BrT_1_BrF_C1a_BrT_1_C2a_3_C3a_2_RN3	Yine konuşacağız.
+cm01_03a_wta_leader	cm01_03a_BrT_1_BrF_C1b_BrT_1_C7a_1_RN2	Sizin gibiler yüzünden zaten yeterince acı çekti…
+cm01_03a_wta_leader	cm01_03a_BrT_1_BrF_C1b_BrT_1_C7a_1_RN0	Fotoğraftaki kadın kim? Karın mı?
+cm01_03a_wta_leader	cm01_03a_BrT_1_BrF_C1b_BrT_1_RN1	Bana bir çeşit saplantın mı var, <i>tempermanyak</>?
+cm01_03a_wta_leader	cm01_03a_BrT_1_BrF_C1a_BrT_1_C2a_2_RN1	Mieczysława mı? Casus ha? Hiç sanmam.
+cm01_03a_wta_leader	cm01_03a_BrT_1_BrF_C1a_BrT_1_RN0	Belki şu anlaşmayı yine de düşünürsün?
+cm01_03a_wta_leader	cm01_03a_BrT_1_BrF_C1a_BrT_1_C2b_1_RN1	Belki. Yani onu almaya razı mısın?
+cm01_03a_wta_leader	cm01_03a_BrT_1_BrF_C1b_BrT_1_C7a_1_C8a_1_BrT_3_C9a_2_RN1	Rahat bir nefes alabilirsin.
+cm01_03a_wta_leader	cm01_03a_BrT_1_BrF_C1b_BrT_1_C7a_1_C8a_1_BrT_1_RN2	Söylediklerin çok tehlikeli. Senin için de.
+cm01_03a_wta_leader	cm01_03a_BrT_1_BrF_C1c_1_RN0	Şimdilik sana söyleyecek başka bir şeyim yok.
+cm01_03a_wta_leader	cm01_03a_BrT_1_BrF_C1a_BrT_1_C2a_3_C3a_2_RN0	Yüreğini bir korku kıskaca almış, seni uyutmuyor. Seni yönetiyor, sana durmadan arkana baktırıyor. Söyle, neden bu kadar korkuyorsun?
+cm01_03a_wta_leader	cm01_03a_BrT_1_BrF_C1a_BrT_1_C2b_1_C5a_1_C6_RN0	Anıt mezarda başka <i>sihirbazların</> da yattığını söyle.
+cm01_03a_wta_leader	cm01_03a_BrT_1_BrF_C1b_BrT_1_C7_RN3	Dünya Cemiyeti'nden gelen mektuba değin.
+cm01_03a_wta_leader	cm01_03a_BrT_1_BrF_C1a_BrT_1_C2b_1_C5a_1_C6_RN1	Hiçbir şey söyleme.
+cm01_03a_wta_leader	cm01_03a_BrT_1_BrF_C1a_BrT_1_C2a_3_C3a_2_RN1	Korkmuyorum. Korkuyorum! Hiçbir şeyden kuşkulanmıyorlar. Her şeyi biliyorlar… Artık böyle devam edemem!
+cm01_03a_wta_leader	cm01_03a_BrT_1_BrF_C1a_BrT_1_C2a_3_C3b_1_RN2	Yokmuş. Biliyordum. Lütfen işinizin başına dönün, Matmazel Mieczysława.
+cm01_03a_wta_leader	cm01_03a_BrT_1_BrF_C1a_BrT_1_C2b_1_C5b_1_RN0	Hayır, sadece sesli düşünüyordum.
+cm01_03a_wta_leader	cm01_03a_BrT_1_BrF_C1a_BrT_1_C2d_1_RN0	Hayır, böyle oynamayacağız.
+cm01_03a_wta_leader	cm01_03a_BrT_1_BrF_C1a_BrT_1_C2b_1_C5a_1_C6a_1_RN2	Hayır. Sorun çıkarmaya devam ederseniz de bir daha bu kadar uzlaşmacı olmam.
+cm01_03a_wta_leader	cm01_03a_BrT_1_BrF_C1b_BrT_1_C7a_1_C8a_1_BrT_3_C9a_2_BrT_1_RN0	Söz veriyorum. Yeni kazılar sipariş etmediğin sürece.
+cm01_03a_wta_leader	cm01_03a_BrT_1_BrF_C1b_BrT_1_C7a_1_C8a_1_BrT_3_C9a_2_BrF_1_RN0	Söz veriyorum. Yeniden mezarları karalamaya başlamadığınız sürece.
+cm01_03a_wta_leader	cm01_03a_BrT_1_BrF_C1_RN2	Ayrıl.
+cm01_03a_wta_leader	cm01_03a_BrT_1_BrF_C1a_BrT_1_C2_RN3	Üstelemeden bırak.
+cm01_03a_wta_leader	cm01_03a_BrT_1_BrF_C1a_BrT_1_C2a_1_RN1	Mezar meselesinin kapanması karşılığında sana hainin adını öneriyorum. Ne dersin?
+cm01_03a_wta_leader	cm01_03a_BrT_1_BrF_C1a_BrT_1_C2a_2_RN2	Matmazel Mieczysława!
+cm01_03a_wta_leader	cm01_03a_BrT_1_BrF_C1a_BrT_1_C2b_1_C5b_1_RN1	O zaman ne halt etmeye geldin buraya?!
+cm01_03a_wta_leader	cm01_03a_BrT_1_BrT_1_Finish_RN0	Faaliyetlerinin Ohrana'nın ilgisini çekeceğini düşündüm ve onlara seninle ilgili birkaç <i>sakıncalı belge</> yolladım. Örgütünün sosyalistlerden para almasını özellikle takdir edeceklerdir. 
+cm01_03a_wta_leader	cm01_03a_BrT_1_BrF_C1b_BrT_1_RN0	Biraz senden konuşalım.
+cm01_03a_wta_leader	cm01_03a_BrT_1_BrF_C1a_BrT_1_C2b_1_C5_RN0	Onayla.
+cm01_03a_wta_leader	cm01_03a_BrT_1_BrF_C1b_BrT_1_C7a_1_C8a_1_BrT_3_C9_RN1	Sana başka seçenek bırakmadığını söyle.
+cm01_03a_wta_leader	cm01_03a_BrT_1_BrF_C1b_BrT_1_C7c_1_C10_RN1	Yöntemini onaylamadığını söyle.
+cm01_03a_wta_leader	cm01_03a_BrT_1_BrF_C1a_BrT_1_C2a_3_C3a_2_C4_RN0	Evet de.
+cm01_03a_wta_leader	cm01_03a_BrT_1_BrF_C1a_BrT_1_C2a_3_C3_RN1	Her şeyin ortaya çıktığını söyle.
+cm01_03a_wta_leader	cm01_03a_BrT_1_BrF_C1b_BrT_1_C7a_1_C8a_1_BrT_3_C9a_1_RN0	Seni, seni yöneten şeyden kurtardım. Bağnazlıktan beslenip azmış Kusur, sağlıklı düşünmene izin vermiyordu.
+cm01_03a_wta_leader	cm01_03a_BrT_1_BrF_C1a_BrT_1_C2a_3_C3a_2_C4a_1_RN1	Hainin kim olduğunu öğrendin. Sizi bir daha mezarlıkta görürsem adamların öteki dünyaya dair hangi teorinin doğru olduğunu öğrenir.
+cm01_03a_wta_leader	cm01_03a_BrT_1_BrT_1_Finish_RN4	Buna pişman olacaksın, sihirbaz. Yeryüzünde seni doğruların gazabından saklayacak tek bir yer kalmayacak.
+cm01_03a_wta_leader	cm01_03a_BrT_1_BrF_C1a_BrT_1_C2a_2_RN0	Şu pankartları yapana sor bakalım, el altından başka neler karalıyormuş.
+cm01_03a_wta_leader	cm01_03a_BrT_1_BrF_C1b_BrT_1_C7a_1_C8a_1_RN2	O lanet sihirbaz ailemi yıktı.
+cm01_03a_wta_leader	cm01_03a_BrT_1_BrF_C1b_BrT_1_C7a_1_C8a_1_BrT_3_C9b_1_RN2	Lanet sihirbaz. Sen bana ne… Lanet olsun… Yanasın inşallah. Lanet olsun sana. 
+cm01_03a_wta_leader	cm01_03a_BrT_1_BrF_C1a_BrT_1_C2d_2_RN0	Vaktimi harcamayı bırak!
+cm01_03a_wta_leader	cm01_03a_BrT_1_BrF_C1a_BrT_1_C2a_3_C3a_2_C4_RN1	Anlaşmaya uyma sırasının artık onda olduğunu hatırlat.
+cm01_03a_wta_leader	cm01_03a_BrT_1_BrF_C1b_BrT_1_C7c_1_C10_RN0	Alıntılardan birini aktar.
+cm01_03a_wta_leader	cm01_03a_BrT_1_BrF_C1b_BrT_1_C7a_1_C8a_1_BrT_3_C9b_1_RN3	Ne istersen yap. Yalnız ölüleri bu işe karıştırma. Beni de bir daha buraya kadar yorma.
+cm01_03a_wta_leader	cm01_03a_BrT_1_BrF_C1a_BrT_1_C2b_1_RN0	Babamın buradaki mezarlıkta yatması sizi bu kadar rahatsız ettiğine göre, urnasının ortadan kaybolması sorunu çözer mi?
+cm01_03a_wta_leader	cm01_03a_BrT_1_BrF_C1a_BrF_1_RN2	Ne münasebet. Rahmetli babacığımın üstüne yemin ederim ki niyetim samimi.
+cm01_03a_wta_leader	cm01_03a_BrT_1_BrF_C1a_BrT_1_C2a_3_C3_RN0	Açığa çıkma korkusunun onu ele geçirmesini sağla.
+cm01_03a_wta_leader	cm01_03a_BrT_1_BrF_C1a_BrT_1_C2b_1_C5a_1_RN1	Duydunuz mu?! Mücadelemiz meyvesini veriyor!
+cm01_03a_wta_leader	cm01_03a_BrT_1_BrF_C1b_BrT_1_C7c_1_C10b_1_RN0	Bu kitap bildiğin hatıra defteri. Hiçbir şeyi kanıtlamaz.
+cm01_03a_wta_leader	cm01_03a_BrT_1_BrF_C1a_BrT_1_C2a_3_RN0	Evet, Sayın Başkan?
+cm01_03a_wta_leader	cm01_03a_BrT_1_BrF_C1a_BrT_1_C2b_1_C5a_1_RN0	Evet, bunu yapacağım.
+cm01_03a_wta_leader	cm01_03a_BrT_1_BrF_C1b_BrT_1_C7a_1_RN1	Evet. Bu kadarı sana yeter. Ondan söz etmeyeceğim, hele senin gibi biriyle. 
+cm01_03a_wta_leader	cm01_03a_BrT_1_BrF_C1a_BrF_1_RN1	Şimdi de anlaşmak mı istiyorsun? Bana numara çekmeye kalkma.
+cm01_03a_wta_leader	cm01_03a_BrT_1_BrF_C1b_BrT_1_C7a_1_C8a_1_BrF_BrT_1_RN1	İşte şimdi konuşmaya başladık.
+cm01_03a_wta_leader	cm01_03a_BrT_1_BrF_C1a_BrT_1_C2a_3_C3a_2_C4b_1_RN0	Şimdi anlaşmaya uyacaksın. Adamların mezarlıktan ve çevresinden çekilecek.
+cm01_03a_wta_leader	cm01_03a_BrT_1_BrF_C1a_BrT_1_C2a_3_C3a_2_RN4	Şimdi inanıyor musun?
+cm01_03a_wta_leader	cm01_03a_BrT_1_BrF_C1b_BrT_1_C7d_1_RN0	Dünya Anti-Taumaturg Cemiyeti'nin bile sizinle hiçbir ilişkisi olsun istememesi ilginç.
+cm01_03a_wta_leader	cm01_03a_BrT_1_BrF_C1a_BrT_1_C2b_1_C5a_1_C6a_1_RN1	O zaman belki <i>hepsini</> alıp götürmelisin?
+cm01_03a_wta_leader	cm01_03a_BrT_1_BrF_C1b_BrT_1_C7a_1_C8b_1_RN0	Sana başka bir şey sorayım.
+cm01_03a_wta_leader	cm01_03a_BrT_1_BrF_C1a_BrF_1_RN3	Peki o zaman, ne teklif edeceğini dinleyelim.
+cm01_03a_wta_leader	cm01_03a_BrT_1_BrT_1_Finish_RN1	Zaten Mieczysława'yı da yanına Ohrana yerleştirmişti. <i>İspiyoncun</> şu anda bütün kanıtlarla onlara doğru yürüyor.
+cm01_03a_wta_leader	cm01_03a_BrT_1_BrF_C1a_BrT_1_C2a_1_RN2	Bu saçmalığa inanırsam olur ancak. Kimmiş?
+cm01_03a_wta_leader	cm01_03a_BrT_1_BrF_C1a_BrT_1_C2a_3_C3a_2_C4a_2_RN0	Bu çarpışmayı kazandın ama savaş bitmedi. Adımızı yine duyacaksın!
+cm01_03a_wta_leader	cm01_03a_BrT_1_BrT_1_Finish_RN5	Peki. Yalnız adamlarını bir daha mezarlığa gönderme. Bana da Kale'den bir kartpostal at.
+cm01_03a_wta_leader	cm01_03a_BrT_1_BrF_C1_RN1	Kendisi ve VAC hakkında tartışmaya gir.
+cm01_03a_wta_leader	cm01_03a_BrT_1_BrF_C1b_BrT_1_C7c_1_RN0	Bakıyorum bir kitap yazmışsın. Hangi kaynakları kullandığını merak ettim.
+cm01_03a_wta_leader	cm01_03a_BrT_1_BrF_C1b_BrT_1_C7a_1_C8a_1_RN0	Seni terk ettiğini biliyorum. Başkasını tercih etti. Bir taumaturgu.
+cm01_03a_wta_leader	cm01_03a_BrT_1_BrF_C1a_BrT_1_C2b_1_C5a_1_C6a_1_RN0	Orada yatan tek taumaturgun babam olmadığını biliyor musun? Kim bilir bu mezarlıkta ve başkalarında daha kaçımız yatıyor!
+cm01_03a_wta_leader	cm01_03a_BrT_1_BrF_C1a_BrT_1_C2b_1_C5a_1_C6b_1_RN0	Yakında öteki taumaturglar da kuyruklarını kıstırıp çekilecek!
+cm01_03a_wta_leader	cm01_03a_BrT_1_BrF_C1b_BrT_1_C7_RN2	Włodzimierz'in daktilo metninden söz et.
+cm01_03a_wta_leader	cm01_03a_BrT_1_BrF_C1a_BrT_1_C2a_3_C3b_1_RN0	Ohrana'nın ispiyoncusu olduğunuzu artık herkes biliyor.
+cm01_03a_wta_leader	cm01_03a_BrT_1_BrF_C1b_BrT_1_C7d_1_RN1	Aralarına <i>temperomanserlerin</> ve <i>Ejder-Yılanların</> sızdığını herkes biliyor. Yoksa beni dinlerlerdi.
+cm01_03a_wta_leader	cm01_03a_BrT_1_BrF_C1b_BrF_1_RN1	Asıl sorun sizsiniz! Biz böyle haşerelerden arınmış bir dünya için savaşıyoruz. 
+cm01_03a_wta_leader	cm01_03a_BrT_1_BrF_C1a_BrT_1_C2_RN0	Ohrana için casusluk yapan Mieczysława'yı ona ele ver.
+cm01_03a_wta_leader	cm01_03a_BrT_1_BrF_C1b_BrT_1_C7a_1_C8a_1_BrT_3_C9_RN0	Onu bir Kusurdan kurtardığını açıkla.
+cm01_03a_wta_leader	cm01_03a_BrT_1_BrF_C1a_BrT_1_C2a_3_C3a_2_C4_RN2	İnat ettiğini yüzüne vur.
+cm01_03a_wta_leader	cm01_03a_BrT_1_BrF_C1a_BrT_1_C2_RN2	Onu Ohrana'ya ele verdiğini itiraf et.
+cm01_03a_wta_leader	cm01_03a_BrT_1_BrF_C1a_BrT_1_C2a_3_C3a_2_C4c_1_RN0	Az önce sana bir haini gösterdim, sen hâlâ aynı şeyi geveliyorsun. Ciddi misin?
+cm01_03a_wta_leader	cm01_03a_BrT_1_BrF_C1b_BrT_1_C7c_1_RN1	Kendi tecrübelerimi. Hepsini hayatın kendisi yazdı.
+cm01_03a_wta_leader	cm01_03a_BrT_1_BrF_C1b_BrF_1_RN0	Bu “Cemiyetiniz…” pek komik. Hayatınızda fazla gerçek sorun yok galiba.
+cm01_03a_wta_leader	cm01_03a_BrT_1_BrF_C1b_BrT_1_C7a_1_C8a_1_RN1	Onu büyüledi! Karım beni ve çocukları bıraktı. 
+cm01_03a_wta_leader	cm01_03a_BrT_1_BrF_C1b_BrT_1_C7_RN1	“Dirilen” cesetler düzmecesinin konusunu aç.
+cm01_03a_wta_leader	cm01_03a_BrT_1_BrF_C1b_BrT_1_C7b_1_RN0	Bütün bu gösteriyi sahnelemek için epey zahmete girmişsin. Kötü enerjisi mezarlıktaki cesetleri kaldıran ölü bir taumaturg masalı.
+cm01_03a_wta_leader	cm01_03a_BrT_1_BrF_C1b_BrT_1_C7a_1_C8a_1_BrT_3_C9b_1_RN0	Küçük haçlı seferini bitirdim. Beni buna sen zorladın.
+cm01_03a_wta_leader	cm01_03a_BrT_1_BrF_C1a_BrT_1_C2a_1_RN0	Kendi bahçeni ihmal etmişsin. VAC'ta Ohrana'nın bir muhbiri var.
+cm01_03a_wta_leader	cm01_03a_BrT_1_BrF_C1_RN0	Anlaşma öner.
+cm01_03a_wta_leader	cm01_03a_BrT_1_BrF_C1a_BrT_1_C2_RN1	Babanın küllerini mezarlıktan almayı öner.
+cm01_03a_wta_leader	cm01_03a_BrT_1_BrF_C1a_BrT_1_C2b_1_C5_RN1	İnkâr et.
+cm01_03a_wta_leader	cm01_03a_BrT_1_BrF_C1b_BrT_1_C7_RN0	Kadının fotoğrafını sor.
+cm01_03a_wta_leader	cm01_03a_BrT_1_BrF_C1b_BrT_1_C7a_1_C8_RN1	Konuyu değiştir.
+cm01_03a_wta_leader	cm01_03a_BrT_1_BrF_C1b_BrT_1_C7b_1_RN3	Bir tanıdık anlattı.
+cm01_03a_wta_leader	cm01_03a_BrT_1_BrF_C1b_BrT_1_C7c_1_C10a_1_RN1	Zihni çarpılmış birilerini tanıyorum. Mezarlardan ceset çıkarsınlar diye adam tutuyorlar.
+cm01_03a_wta_leader	cm01_03a_BrT_1_BrF_C1b_BrT_1_C7a_1_C8a_1_BrT_3_C9a_2_RN0	Gördün mü? Artık nefretin ateşini hissetmiyorsun. Artık savaşmak zorunda değilsin.
+cm01_03a_wta_leader	cm01_03a_BrT_1_BrF_C1b_BrT_1_C7_RN4	Vazgeç.
+cm01_03a_wta_leader	cm01_03a_BrT_1_BrF_C1a_BrT_1_C2a_3_C3a_2_RN5	Zavallı kızın hayatını mahvettin. Kendinle gurur duyuyor musun?
+cm01_03a_wta_leader	cm01_03a_BrT_1_BrT_1_Finish_RN2	Yalancı.
+cm01_03a_wta_leader	cm01_03a_BrT_1_BrF_C1a_BrT_1_C2b_1_C5a_1_C6b_1_RN1	Hoşça kal.
+cm01_03b_wta_agent_headquaters	cm01_03b_BrT_1_BrT_BrT_C1b_1_RN1	Bundan bana ne?
+cm01_03b_wta_agent_headquaters	cm01_03b_BrT_1_BrT_BrT_C1a_1_RN1	İnsan işini sevmek zorunda mı?
+cm01_03b_wta_agent_headquaters	cm01_03b_BrT_1_BrT_BrT_C1c_1_BrT_1_RN1	Aman, öylesine karalamalar.
+cm01_03b_wta_agent_headquaters	cm01_03b_BrT_1_BrT_BrT_C1b_1_BrT_2_Finish_RN3	Ama <i>neden bahsettiğinizi hâlâ bilmiyorum</>.
+cm01_03b_wta_agent_headquaters	cm01_03b_BrT_1_RN0	Sormak istediğiniz başka bir şey var mı?
+cm01_03b_wta_agent_headquaters	cm01_03b_BrT_1_BrT_BrT_C1a_1_RN3	Siz delirmişsiniz. Ben kimseyi ispiyonlamıyorum! Beni rahat bırakın.
+cm01_03b_wta_agent_headquaters	cm01_03b_BrT_1_BrT_BrT_C1b_1_BrF_1_RN1	Neden bahsediyorsunuz? Başımı derde mi sokmak istiyorsunuz?
+cm01_03b_wta_agent_headquaters	cm01_03b_BrT_1_BrT_BrT_C1c_1_RN1	Ne? Hayır, ben burada yeniyim.
+cm01_03b_wta_agent_headquaters	cm01_03b_BrF_1_RN0	İyi günler.
+cm01_03b_wta_agent_headquaters	cm01_03b_BrF_1_RN1	İyi günler. Yardımcı olabilir miyim?
+cm01_03b_wta_agent_headquaters	cm01_03b_BrT_1_BrT_BrT_C1b_1_BrT_2_Finish_RN2	Ben… Peki, bırakın o zaman.
+cm01_03b_wta_agent_headquaters	cm01_03b_BrT_1_BrT_BrT_C1b_1_BrF_1_RN0	Sizin değilse bile, belki bu tür sakıncalı belgelerle ilgilenecek bir tanıdığınız vardır?
+cm01_03b_wta_agent_headquaters	cm01_03b_BrT_1_BrT_BrT_C1d_1_RN0	Sizi daha fazla rahatsız etmeyeyim.
+cm01_03b_wta_agent_headquaters	cm01_03b_BrT_1_BrT_BrT_C1b_1_RN0	Elimde Bay Konieczny'yi zor durumda bırakabilecek bir belge var.
+cm01_03b_wta_agent_headquaters	cm01_03b_BrT_1_BrT_BrT_C1b_1_BrT_2_Finish_RN1	Eminim size bundan daha iyi bir görev bulmanızda yardımcı olur.
+cm01_03b_wta_agent_headquaters	cm01_03b_BrT_1_BrT_BrT_C1c_1_RN2	Şimdilik bana sadece pankart boyattılar.
+cm01_03b_wta_agent_headquaters	cm01_03b_BrT_1_BrT_BrT_C1_RN3	Ayrıl.
+cm01_03b_wta_agent_headquaters	cm01_03b_BrT_1_BrT_BrT_C1b_1_BrT_1_RN0	Bu kanıt <i>amirlerinizin</> epey ilgisini çekecektir sanıyorum.
+cm01_03b_wta_agent_headquaters	cm01_03b_BrT_1_BrT_BrT_C1a_1_RN2	Siz başkası için çalışıyorsunuz, değil mi? VAC için değil, Ruslar için.
+cm01_03b_wta_agent_headquaters	cm01_03b_BrT_1_BrT_BrT_C1c_1_RN0	Siz de mezarlıklarda dolaşıp vampirlerle mi savaşıyorsunuz?
+cm01_03b_wta_agent_headquaters	cm01_03b_BrT_1_BrT_BrT_C1b_1_BrT_2_Finish_RN0	Siz bu mektubu alın ve onunla uygun gördüğünüz şeyi yapın.
+cm01_03b_wta_agent_headquaters	cm01_03b_BrT_1_BrT_BrT_C1_RN0	Sırrını bildiğini söyle.
+cm01_03b_wta_agent_headquaters	cm01_03b_BrT_1_BrT_BrT_C1a_1_RN0	Küçük sırrınızı öğrendim. Burada gönül verdiğiniz için çalışmıyorsunuz, değil mi?
+cm01_03b_wta_agent_headquaters	cm01_03b_BrT_1_BrT_BrT_C1b_1_BrT_1_RN1	Ama size söyledim…
+cm01_03b_wta_agent_headquaters	cm01_03b_BrT_1_BrT_BrT_C1_RN1	Ona Włodzimierz'i suçlayan mektubu ver.
+cm01_03b_wta_agent_headquaters	cm01_03b_BrT_1_BrT_BrT_C1c_1_BrT_1_RN0	Gördüm. Yetenek hemen belli oluyor.
+cm01_03b_wta_agent_headquaters	cm01_03b_BrT_1_BrT_BrT_C1_RN2	Burada ne iş yaptığını sor.
+cm01_03d_wta_leader_welcome	cm01_03d_BrF_1_RN0	...
+cm01_03d_wta_leader_welcome	cm01_03d_BrT_1_C1a_1_Finish_RN0	...
+cm01_03d_wta_leader_welcome	cm01_03d_BrF_2_C2b_1_C3a_2_Finish_RN1	Şimdi de biraz etrafa bakınacağım. Numara çekmeye kalkma.
+cm01_03d_wta_leader_welcome	cm01_03d_BrF_2_RN2	Sen de buraya geldiğine göre ya fazlasıyla küstah ya da aptalsın, <i>temperomanser</>.
+cm01_03d_wta_leader_welcome	cm01_03d_BrF_2_C2b_1_C3c_1_RN2	Ya özür dilersin ya da suratını dağıtırım.
+cm01_03d_wta_leader_welcome	cm01_03d_BrF_2_C2c_1_RN1	Şu an yüzünü görmeyi çok isterdim.
+cm01_03d_wta_leader_welcome	cm01_03d_BrT_1_C1b_1_RN0	Sanırım söylemek istediğimi söyledim.
+cm01_03d_wta_leader_welcome	cm01_03d_BrF_2_C2b_1_C3b_1_RN3	Ne? Waldek, gidelim buradan. Adaylığımı geri çekiyorum.
+cm01_03d_wta_leader_welcome	cm01_03d_BrF_2_C2b_1_RN2	Ne istiyorsun?
+cm01_03d_wta_leader_welcome	cm01_03d_BrF_2_C2d_1_RN1	Burada ne istiyorsun?
+cm01_03d_wta_leader_welcome	cm01_03d_BrT_1_RN3	Yalana devam mı edeceksin?
+cm01_03d_wta_leader_welcome	cm01_03d_BrF_2_C2b_1_C3d_1_RN0	Peki. Buraya asıl neden geldiğimi söyleyeyim.
+cm01_03d_wta_leader_welcome	cm01_03d_BrF_1_RN2	Hey, bu bir sihirbaz.
+cm01_03d_wta_leader_welcome	cm01_03d_BrF_2_C2a_1_RN1	Burada da hiç vampir görmüyorum.
+cm01_03d_wta_leader_welcome	cm01_03d_BrT_1_C1b_1_RN1	Git ve bir daha gelme! Defol!
+cm01_03d_wta_leader_welcome	cm01_03d_BrF_2_C2b_1_C3a_1_RN0	Derdiniz kalkan cesetlerse size çözüm getirdim.
+cm01_03d_wta_leader_welcome	cm01_03d_BrF_2_RN0	Bu bok çukurunun başı kim?
+cm01_03d_wta_leader_welcome	cm01_03d_BrF_2_C2c_1_RN2	Sadede gelsen?
+cm01_03d_wta_leader_welcome	cm01_03d_BrF_2_C2c_1_RN0	<i>Babacığım</> “temperomanser” sözcüğünü severdi. Lehçede tutunacağından <i>pek</> umutluydu.
+cm01_03d_wta_leader_welcome	cm01_03d_BrF_2_C2b_1_C3b_1_RN2	Geceleri Powązki Mezarlığı'nda tabut kazan yardımsever ellere.
+cm01_03d_wta_leader_welcome	cm01_03d_BrF_2_C2_RN2	Önce sana <i>temperomanser</> demelerine değin.
+cm01_03d_wta_leader_welcome	cm01_03d_BrT_1_RN1	Kışkırtılınca minicik bir kedi yavrusu bile tırmalar.
+cm01_03d_wta_leader_welcome	cm01_03d_BrF_2_C2b_1_C3c_1_RN1	Hiçbir şey için özür dilemeyeceğim. Kara büyüyle mücadele ediyoruz, bu da şanlı bir iştir.
+cm01_03d_wta_leader_welcome	cm01_03d_BrF_2_C2a_2_Finish_RN1	Sizi mahcup etmeyeceğiz!
+cm01_03d_wta_leader_welcome	cm01_03d_BrF_2_C2b_1_C3a_1_RN2	Hayır, mesele… bu değil…
+cm01_03d_wta_leader_welcome	cm01_03d_BrF_2_C2b_1_C3a_1_RN3	Oo, evet! Rendelenmiş kazık! Kazık vampirlerin icabına bakar!
+cm01_03d_wta_leader_welcome	cm01_03d_BrT_1_C1_RN1	Ayrıl.
+cm01_03d_wta_leader_welcome	cm01_03d_BrF_2_C2b_1_C3a_1_RN1	İşte size birinci sınıf bir vampir kazığı. Rendelenmiş, ikinci kez vurmanıza gerek kalmasın diye.
+cm01_03d_wta_leader_welcome	cm01_03d_BrT_1_C1a_1_Finish_RN2	Bay Konieczny, siz bizim kahramanımızsınız! Kahrolsun taumaturji!
+cm01_03d_wta_leader_welcome	cm01_03d_BrT_1_RN2	Gördünüz mü? Aklımızı karıştırmaya başladı bile. Demagog, her şeyi ters yüz ediyor… Kulaklarınızı tıkayın ki zihninizi zehirlemesin!
+cm01_03d_wta_leader_welcome	cm01_03d_BrT_1_C1a_1_Finish_RN1	Bakın, ey inanmayanlar! Gördünüz mü taumaturgu? Tanıklarım var!
+cm01_03d_wta_leader_welcome	cm01_03d_BrF_2_C2b_1_RN0	Medeni insanlar gibi konuşalım.
+cm01_03d_wta_leader_welcome	cm01_03d_BrF_2_C2b_1_C3_RN2	Özür beklediğini söyle.
+cm01_03d_wta_leader_welcome	cm01_03d_BrF_2_C2d_1_RN0	Vay vay, bu daha önce bir güzel benzettiğim mezarlık kabadayısı değil mi? Üstelik basının önünde?
+cm01_03d_wta_leader_welcome	cm01_03d_BrF_2_C2a_1_RN0	Buraya <i>vampirlerle</> ve bağnazlarla hesaplaşmaya geldim.
+cm01_03d_wta_leader_welcome	cm01_03d_BrF_2_C2b_1_C3a_2_Finish_RN0	Buraya beni mahvetmeye mi geldin?
+cm01_03d_wta_leader_welcome	cm01_03d_BrF_2_C2a_2_Finish_RN0	Asil adaylar, üyeliğe kabul töreniniz şimdi başlıyor. Yakalayın sihirbazı.
+cm01_03d_wta_leader_welcome	cm01_03d_BrF_2_C2b_1_C3b_1_RN0	Duydum ki aidatlarınız, giriş ücretleri dahil, yalnızca broşürlere ve pankartlara harcanmıyormuş.
+cm01_03d_wta_leader_welcome	cm01_03d_BrF_2_C2b_1_C3a_1_RN4	Bu sihirbaz bey aslında epey kibarmış…
+cm01_03d_wta_leader_welcome	cm01_03d_BrF_2_RN1	Benim. Włodzimierz Konieczny, Varşova Anti-Taumaturg Cemiyeti başkanı.
+cm01_03d_wta_leader_welcome	cm01_03d_BrF_2_C2b_1_C3b_1_RN1	Öyle mi? Neye harcanıyormuş peki?
+cm01_03d_wta_leader_welcome	cm01_03d_BrF_2_C2b_1_C3c_1_RN3	Walduś, gel gidelim. Hiç değmez…
+cm01_03d_wta_leader_welcome	cm01_03d_BrT_1_C1_RN0	Burnuna yumruk at.
+cm01_03d_wta_leader_welcome	cm01_03d_BrF_1_RN1	A-1, B ve D-12 formlarını doldurun, giriş aidatını yatırın…
+cm01_03d_wta_leader_welcome	cm01_03d_BrT_1_RN0	Yeter artık, iblis! İnsanlığın düşmanı olduğunu herkese kanıtladın.
+cm01_03d_wta_leader_welcome	cm01_03d_BrF_2_C2b_1_RN1	Sihirbazlarla konuşulmaz. İnsan değil onlar, mezarlıkta dolaşan vampirler gibi.
+cm01_03d_wta_leader_welcome	cm01_03d_BrF_2_C2_RN1	Kibar bir sohbetle başla.
+cm01_03d_wta_leader_welcome	cm01_03d_BrF_2_C2b_1_C3_RN0	Onlara bir vampir kazığı teklif et.
+cm01_03d_wta_leader_welcome	cm01_03d_BrF_2_C2_RN3	Daha önce karşılaştığınızı belirt.
+cm01_03d_wta_leader_welcome	cm01_03d_BrF_2_C2b_1_C3_RN1	Lech'in, Włodzimierz'in zimmetine para geçirdiğine dair itirafını açıkla.
+cm01_03d_wta_leader_welcome	cm01_03d_BrF_2_C2b_1_C3_RN3	Konuşmayı bırak, kavgaya geç.
+cm01_03d_wta_leader_welcome	cm01_03d_BrF_2_C2_RN0	Haklarından gel.
+cm01_03d_wta_leader_welcome	cm01_03d_BrF_2_C2b_1_C3c_1_RN0	Özür dilemenizi istiyorum. <i>Sevgili</> babacığımın mezarına saygısızlık edildi. 
+cm01_04b_wta_agent_home	cm01_04b_1_RN1	Kesin. Kitabı var mı? Var. Dalalım şuna.
+cm01_04b_wta_agent_home	cm01_04b_1_RN0	Hey, sen! Bu mu o?
+cm01_04b_wta_agent_home	cm01_04b_1_RN2	Hadi, büyü yapmaya başlamadan!
+cm01_04b_wta_agent_home	cm01_04b_1_C1b_1_RN0	Beyler, sizin için yapabileceğim bir şey var mı?
+cm01_04b_wta_agent_home	cm01_04b_1_C1_RN0	Dövüşe hazırlan.
+cm01_04b_wta_agent_home	cm01_04b_1_C1a_2_Finish_RN0	Senin yüzünden bizim Miecia… 
+cm01_04b_wta_agent_home	cm01_04b_1_C1b_1_RN1	Sen yapacağını yaptın zaten. 
+cm01_04b_wta_agent_home	cm01_04b_1_C1a_1_RN0	Bakıyorum bela arıyorsunuz beyler. Aramanıza gerek kalmadı.
+cm01_04b_wta_agent_home	cm01_04b_1_C1a_2_Finish_RN2	Miecia'nın hesabını senden soracağız!
+cm01_04b_wta_agent_home	cm01_04b_1_C1_RN1	Onlara nasıl yardımcı olabileceğini sor.
+cm01_04b_wta_agent_home	cm01_04b_1_C1a_2_Finish_RN1	Şimdi meleklerle şarkı söylüyor.

@@ -1,0 +1,177 @@
+pw01_01a_morana_start_GRAPH	pw01_01a_1_Finish_RN0	...
+pw01_01a_morana_start_GRAPH	pw01_01a_1_Finish_RN1	...
+pw01_01a_morana_start_GRAPH	pw01_01a_1_Finish_RN3	...
+pw01_01a_morana_start_GRAPH	pw01_01a_1_Finish_RN2	Morana… Merhaba.
+pw01_01a_morana_start_GRAPH	pw01_01a_1_Finish_RN4	Bakalım seni buraya ne getirmiş.
+pw01_01b_policeman_GRAPH	pw01_01b_BrT_1_BrT_BrT_C1a_2_Finish_RN1	 Bir bu eksikti, amına koyayım, bir de seyirci sürüsü.
+pw01_01b_policeman_GRAPH	pw01_01b_BrF_1_RN4	Ya sen? Üç adım geri, hadi hadi! 
+pw01_01b_policeman_GRAPH	pw01_01b_BrT_1_RN0	Yine ne var?
+pw01_01b_policeman_GRAPH	pw01_01b_BrT_1_BrT_BrF_1_RN1	Geri, geri! Olay yerine girmek yasak! 
+pw01_01b_policeman_GRAPH	pw01_01b_BrT_1_BrF_C2_RN0	Ayrıntıları sor.
+pw01_01b_policeman_GRAPH	pw01_01b_BrF_1_RN3	Hop, Rogulski, sohbeti kes.
+pw01_01b_policeman_GRAPH	pw01_01b_BrT_1_BrT_BrT_C1a_1_RN3	Ohrana bu işten mümkün olduğunca uzak duruyor.
+pw01_01b_policeman_GRAPH	pw01_01b_BrT_1_BrT_BrT_C1a_1_RN4	Ver şunu bana da ben seni ciddiye almadan siktir ol git.
+pw01_01b_policeman_GRAPH	pw01_01b_BrT_1_BrT_BrT_C1a_1_RN1	Şansın varmış, amına koduğumun şakacısı, işim başımdan aşkın, yoksa seni doğruca kodese tıkardım.
+pw01_01b_policeman_GRAPH	pw01_01b_BrF_1_RN2	Yok ya, beyim. Nasıl olsun? Balıkçı'nın altıncı kurbanı bu.
+pw01_01b_policeman_GRAPH	pw01_01b_BrT_1_BrF_C2_RN2	Kibarca vedalaş. 
+pw01_01b_policeman_GRAPH	pw01_01b_BrT_1_BrT_BrT_C1_RN1	Kibarca vedalaş. 
+pw01_01b_policeman_GRAPH	pw01_01b_BrF_1_RN0	Geri çekilin lütfen, burası olay yeri.
+pw01_01b_policeman_GRAPH	pw01_01b_BrT_1_BrT_BrF_1_RN0	Rogulski, amına koyayım, her şeyle ben mi uğraşacağım?! Mesafeyi koru!
+pw01_01b_policeman_GRAPH	pw01_01b_BrT_1_BrT_BrT_C1a_2_Finish_RN0	Sakin olun, gidiyorum. Rahatsızlık vermek istemem.
+pw01_01b_policeman_GRAPH	pw01_01b_BrT_1_BrT_BrT_C1a_1_RN2	Efendim?
+pw01_01b_policeman_GRAPH	pw01_01b_BrT_1_BrF_C2a_1_RN0	Şu Balıkçı dediğiniz buralı bir suçlu mu?
+pw01_01b_policeman_GRAPH	pw01_01b_BrT_1_BrT_BrT_C1a_1_RN0	Sakin olun, Komiser. Yalnızca soruşturmanın ayrıntılarını öğrenmek istedim.
+pw01_01b_policeman_GRAPH	pw01_01b_BrT_1_BrT_BrT_C1_RN0	Ohrana kimlik kartını kullan.
+pw01_01b_policeman_GRAPH	pw01_01b_BrT_1_BrF_C2_RN1	Ohrana geçiş belgesini kullan.
+pw01_01b_policeman_GRAPH	pw01_01b_BrF_1_RN1	Fark ettim. Yanılıyor muyum, yoksa ölenin gözleri yok mu?
+pw01_01b_policeman_GRAPH	pw01_01b_BrT_1_BrF_C2a_1_RN1	Hâlâ kibarca söylüyorken bas git buradan.
+pw01_01c_artist_GRAPH	pw01_01c_BrT_BrT_BrT_2_C1a_1_C2a_3_C3a_2_C4a_1_RN1	 Elinizde kanıt var mı?
+pw01_01c_artist_GRAPH	pw01_01c_BrT_BrT_BrT_2_C1a_1_C2a_2_RN0	...
+pw01_01c_artist_GRAPH	pw01_01c_BrT_BrT_BrT_2_C1d_1_RN1	Hayatın kendisi hoş mu ki? Bence değil.
+pw01_01c_artist_GRAPH	pw01_01c_BrT_BrT_BrT_2_C1a_1_C2a_3_C3a_2_C4a_2_Finish_RN1	Ne fark eder ki?
+pw01_01c_artist_GRAPH	pw01_01c_BrT_BrT_BrF_2_RN0	Ama eminim yakında yeni bir şey çıkar.
+pw01_01c_artist_GRAPH	pw01_01c_BrT_BrT_BrT_2_C1c_1_RN2	Ama nehir beni istemedi, geri kıyıya attı.
+pw01_01c_artist_GRAPH	pw01_01c_BrT_BrT_BrT_2_C1a_1_C2a_3_C3a_2_RN2	Beni tutukluyorlar, ne olacak!
+pw01_01c_artist_GRAPH	pw01_01c_BrT_BrT_BrT_2_C1b_1_RN5	Çok ilham verici bir malzeme.
+pw01_01c_artist_GRAPH	pw01_01c_BrT_BrT_BrT_2_C1a_1_C2b_1_RN0	Bence o cesetleri resmetmek senin için çok önemli bir şeye dönüştü.
+pw01_01c_artist_GRAPH	pw01_01c_BrT_BrT_BrT_2_C1a_1_C2a_3_C3b_1_RN0	Acaba kendini öldürmeye kalktığında mı gelişti, yoksa daha önce de sende var mıydı?
+pw01_01c_artist_GRAPH	pw01_01c_BrT_BrT_BrT_2_C1e_1_RN0	Tam olarak ne resmediyorsunuz?
+pw01_01c_artist_GRAPH	pw01_01c_BrT_BrT_BrT_2_C1a_1_C2a_3_C3a_2_C4a_2_Finish_RN3	Elimden ne gelir? Bu dava zaten fazla uzadı.
+pw01_01c_artist_GRAPH	pw01_01c_BrT_BrT_BrT_2_C1b_1_RN0	Burada ne yapıyorsunuz? Gazeteye resim mi çiziyorsunuz?
+pw01_01c_artist_GRAPH	pw01_01c_BrT_BrT_BrT_2_C1a_1_C2a_3_C3a_2_RN1	Ne? Ne yapıyorsunuz siz?
+pw01_01c_artist_GRAPH	pw01_01c_BrT_BrT_BrT_2_C1c_1_RN0	Yani sana göre hiçbir şeyin önemi yok, öyle mi?
+pw01_01c_artist_GRAPH	pw01_01c_BrT_BrT_BrT_2_C1a_1_C2a_1_RN2	Neden akıntıyla gitmeye çalışırken birdenbire küreğe asılıyorum? Nerede hata yaptım?
+pw01_01c_artist_GRAPH	pw01_01c_BrT_BrT_BrT_2_C1c_1_RN1	Aynen. Bir zamanlar bir felaket beni bu nehre sürükledi. Hayatıma son vermek istiyordum.
+pw01_01c_artist_GRAPH	pw01_01c_BrT_BrT_BrF_1_RN1	Nerede… Ben bitiremeden polis cesedi aldı.
+pw01_01c_artist_GRAPH	pw01_01c_BrT_BrT_BrT_2_C1a_1_C2b_1_RN1	Hım… Hiç böyle düşünmemiştim.
+pw01_01c_artist_GRAPH	pw01_01c_BrT_BrT_BrT_2_C1e_1_RN3	Bense hayatın da ölümün de anlamsız olduğunu söylüyorum.
+pw01_01c_artist_GRAPH	pw01_01c_BrT_BrT_BrT_2_C1a_1_C2b_1_BrT_BrT_1_RN0	Ben… anlamıyorum…
+pw01_01c_artist_GRAPH	pw01_01c_BrT_BrT_BrT_2_C1a_1_C2c_1_RN1	Ben mi? Niye ki? Cesetler kendiliğinden çıkıyor. Hem onu polis düşünsün.
+pw01_01c_artist_GRAPH	pw01_01c_BrT_BrT_BrT_2_C1d_1_RN3	Sanki katil, burada bakılacak bir şey yok demek istemiş.
+pw01_01c_artist_GRAPH	pw01_01c_BrT_BrT_BrT_1_RN0	Yeni bir fikir var mı?
+pw01_01c_artist_GRAPH	pw01_01c_BrT_BrT_BrT_2_C1a_1_C2c_1_RN2	Katili yakalarlarsa <i>poz verecek</> ceset de kalmaz.
+pw01_01c_artist_GRAPH	pw01_01c_BrT_BrT_BrT_2_C1e_1_RN2	Birisi, ölüye saygı duymak gerekir diyebilir.
+pw01_01c_artist_GRAPH	pw01_01c_BrT_BrT_BrT_2_C1a_1_C2a_3_C3a_2_C4b_1_RN0	Yanlış adamı aldınız, Pelevin!
+pw01_01c_artist_GRAPH	pw01_01c_BrT_BrT_BrT_2_C1a_1_RN0	Sana bir şey sorabilir miyim?
+pw01_01c_artist_GRAPH	pw01_01c_BrT_BrT_BrT_2_C1b_1_RN4	Sanatsal dokunuşlu cinayetler.
+pw01_01c_artist_GRAPH	pw01_01c_BrT_BrT_BrT_2_C1a_1_C2b_1_RN3	Gerçekten öyle mi düşünüyorsun?
+pw01_01c_artist_GRAPH	pw01_01c_BrT_BrT_BrT_2_C1d_1_RN2	Şu parçalanmış cesetler bile. Gözleri yok.
+pw01_01c_artist_GRAPH	pw01_01c_BrT_BrT_BrT_2_C1a_1_C2c_1_RN0	Tutuklanmaktan korkmuyor musun? Cesedin başında hep ilk sen oluyorsun, onu resmediyorsun. Bana sorarsan katile benziyorsun.
+pw01_01c_artist_GRAPH	pw01_01c_BrF_BrF_1_RN0	Biraz sola kayar mısınız?!
+pw01_01c_artist_GRAPH	pw01_01c_BrT_BrT_BrF_1_RN0	Resim bitti mi?
+pw01_01c_artist_GRAPH	pw01_01c_BrT_BrT_BrT_2_C1_RN5	Ayrıl.
+pw01_01c_artist_GRAPH	pw01_01c_BrT_BrT_BrT_2_C1a_1_C2_RN3	Ayrıl.
+pw01_01c_artist_GRAPH	pw01_01c_BrT_BrT_BrT_2_C1a_1_C2a_3_C3a_2_C4a_2_Finish_RN2	Pelevin, onun olmadığını sen de biliyorsun.
+pw01_01c_artist_GRAPH	pw01_01c_BrT_BrT_BrT_2_C1a_1_C2a_3_RN0	Çok güzel…
+pw01_01c_artist_GRAPH	pw01_01c_BrT_BrT_BrT_2_C1a_1_C2a_3_C3a_1_RN0	Seni ondan kurtarmanın vakti geldi.
+pw01_01c_artist_GRAPH	pw01_01c_BrT_BrT_BrT_2_C1c_1_RN3	Ben de buralarda kalmaya karar verdim.
+pw01_01c_artist_GRAPH	pw01_01c_BrT_BrT_BrT_2_C1a_1_C2a_3_C3a_2_C4a_2_Finish_RN0	Bana söylediğini onlara da söyle. Katil sen değilsin.
+pw01_01c_artist_GRAPH	pw01_01c_BrT_BrT_BrT_2_C1a_1_C2a_3_C3a_2_C4_RN1	Kajetan'ın masum olduğunu söyle.
+pw01_01c_artist_GRAPH	pw01_01c_BrT_BrT_BrT_2_C1d_1_RN0	Powiśle yaşamak için pek hoş bir yere benzemiyor.
+pw01_01c_artist_GRAPH	pw01_01c_BrT_BrT_BrT_2_C1a_1_C2a_3_C3_RN1	Ona daha yakından bak.
+pw01_01c_artist_GRAPH	pw01_01c_BrT_BrT_BrT_2_C1a_1_C2d_1_RN0	Ben gideyim.
+pw01_01c_artist_GRAPH	pw01_01c_BrT_BrT_BrT_2_C1a_1_C2c_1_RN3	Doğru… Bunu düşünmemiştim.
+pw01_01c_artist_GRAPH	pw01_01c_BrT_BrT_BrT_2_C1b_1_RN1	Kendim için. Yerel bir sanatçı olarak. Ben Kajetan.
+pw01_01c_artist_GRAPH	pw01_01c_BrT_BrT_BrT_2_C1a_1_C2a_3_C3_RN0	Ressamın Kusuruna uzan.
+pw01_01c_artist_GRAPH	pw01_01c_BrT_BrT_BrT_2_C1a_1_C2_RN0	Kajetan'ın şaşkınlığına odaklan ve Kusuru fark et.
+pw01_01c_artist_GRAPH	pw01_01c_BrT_BrT_BrT_2_C1b_1_RN2	Uzmanlık alanın natürmort mu?
+pw01_01c_artist_GRAPH	pw01_01c_BrT_BrT_BrT_2_C1a_1_C2a_3_C3a_2_RN0	Beni duyuyor musun?! Uzaklaş ondan.
+pw01_01c_artist_GRAPH	pw01_01c_BrT_BrT_BrT_2_C1b_1_RN3	Evet, öyle de denebilir. Burada, Powiśle'de hiç ilginç bir şey olmazdı, şu işe bakın.
+pw01_01c_artist_GRAPH	pw01_01c_BrT_BrT_BrT_2_C1a_1_C2a_3_C3a_2_C4b_1_RN1	Ona sorgu yargıcı karar verir. Götürelim şunu.
+pw01_01c_artist_GRAPH	pw01_01c_BrT_BrT_BrT_2_C1a_1_C2a_3_C3b_1_RN1	Bu senin şüphen, vazgeçmişliğin, nihilizmin.
+pw01_01c_artist_GRAPH	pw01_01c_BrT_BrT_BrT_2_C1e_1_RN1	Ölüleri.
+pw01_01c_artist_GRAPH	pw01_01c_BrT_BrT_BrT_2_RN0	Yardımcı olabilir miyim?
+pw01_01c_artist_GRAPH	pw01_01c_BrT_BrT_BrT_2_C1a_1_RN1	Bana fark etmez.
+pw01_01c_artist_GRAPH	pw01_01c_BrT_BrT_BrT_2_C1a_1_C2a_1_RN0	Hayatın anlamsızlığı üzerine düşünürken önemsediğin bir şey bulmuş gibisin.
+pw01_01c_artist_GRAPH	pw01_01c_BrT_BrT_BrT_2_C1a_1_C2b_1_RN2	Hayatına yeni bir anlam katmışa benziyor.
+pw01_01c_artist_GRAPH	pw01_01c_BrT_BrT_BrT_2_C1a_1_C2a_1_RN1	Doğru… Ama bu çok saçma…
+pw01_01c_artist_GRAPH	pw01_01c_BrT_BrT_BrT_2_C1a_1_C2a_3_C3a_2_C4a_1_RN0	Onu ne diye tutukluyorsunuz? Tuhaf merakları var diye mi?
+pw01_01c_artist_GRAPH	pw01_01c_BrT_BrT_BrT_2_C1_RN0	Ressam ve cinayetler konusunun üzerine git.
+pw01_01c_artist_GRAPH	pw01_01c_BrT_BrT_BrT_2_C1a_1_C2a_3_C3a_2_C4a_2_Finish_RN5	Sızana kadar içeceğim. Tercihen “Kaçak İçki”de.
+pw01_01c_artist_GRAPH	pw01_01c_BrT_BrT_BrT_2_C1_RN3	Powiśle'yi sor.
+pw01_01c_artist_GRAPH	pw01_01c_BrT_BrT_BrT_2_C1_RN1	Burada ne yaptığını sor.
+pw01_01c_artist_GRAPH	pw01_01c_BrT_BrT_BrT_2_C1_RN4	Resmin nasıl gittiğini sor.
+pw01_01c_artist_GRAPH	pw01_01c_BrF_BrF_1_RN1	Görüşümü kapatıyorsunuz.
+pw01_01c_artist_GRAPH	pw01_01c_BrT_BrT_BrT_2_C1e_1_RN4	Görüşümü kapatıyorsunuz.
+pw01_01c_artist_GRAPH	pw01_01c_BrT_BrT_BrT_2_C1a_1_C2a_3_C3a_2_C4a_1_RN2	Baş şüpheliyi gözaltına alıyoruz. Bize engel olma.
+pw01_01c_artist_GRAPH	pw01_01c_BrT_BrT_BrT_2_C1a_1_C2_RN2	Böyle konuşursa tutuklanabileceğini belirt.
+pw01_01c_artist_GRAPH	pw01_01c_BrT_BrT_BrT_2_C1_RN2	Her şeyden vazgeçmiş göründüğünü belirt.
+pw01_01c_artist_GRAPH	pw01_01c_BrT_BrT_BrT_2_C1a_1_C2a_3_C3a_2_C4a_2_Finish_RN4	Bundan sonra nasıl rahat uyuyacaksın?
+pw01_01c_artist_GRAPH	pw01_01c_BrT_BrT_BrT_2_C1a_1_C2a_3_C3a_2_C4_RN0	Kajetan'ın suçlu olduğuna dair kanıt iste.
+pw01_01c_artist_GRAPH	pw01_01c_BrT_BrT_BrT_2_C1a_1_C2_RN1	Bir şeyleri önemsemeye başladığına dikkatini çek.
+pw01_01d_fisherman_GRAPH	pw01_01d_BrT_1_C1d_1_RN3	Sanki Powiśle'de hiç cinayet olmuyor. Büyütülecek bir şey değil.
+pw01_01d_fisherman_GRAPH	pw01_01d_BrT_1_C1a_1_RN0	Balıkçı da kim?
+pw01_01d_fisherman_GRAPH	pw01_01d_BrT_1_C1a_1_RN5	Niye rahatsız etsin? Öldürüyorsa öldürüyor. İyi mi kötü mü, yargılamak bize düşmez.
+pw01_01d_fisherman_GRAPH	pw01_01d_BrT_1_C1b_1_C2b_1_RN0	Yine de dışarıda, resim yapmaya devam ediyor. Belki de Balıkçı o değildir.
+pw01_01d_fisherman_GRAPH	pw01_01d_BrT_1_C1d_1_RN1	Kime ne faydası var? Onları çağıran mı oldu? Şikâyet eden mi?
+pw01_01d_fisherman_GRAPH	pw01_01d_BrF_1_RN0	Balık vuruyor mu?
+pw01_01d_fisherman_GRAPH	pw01_01d_BrT_1_C1a_1_RN4	Bu sizi pek rahatsız etmiyor gibi.
+pw01_01d_fisherman_GRAPH	pw01_01d_BrT_1_C1_RN1	Balıkçı ve soruşturma konusunun üzerine git.
+pw01_01d_fisherman_GRAPH	pw01_01d_BrT_1_C1e_1_Finish_RN0	Teşekkürler beyler. Rastgele.
+pw01_01d_fisherman_GRAPH	pw01_01d_BrT_1_C1b_1_C2a_1_RN0	Gerçekten de… şüpheli görünüyor.
+pw01_01d_fisherman_GRAPH	pw01_01d_BrT_1_C1b_1_RN0	Balıkçı da öldürmeye devam ediyor ama yakalayamıyorlar, öyle mi?
+pw01_01d_fisherman_GRAPH	pw01_01d_BrT_1_C1b_1_C2b_1_RN1	Nasıl olmazmış, elbette o.
+pw01_01d_fisherman_GRAPH	pw01_01d_BrT_1_C1a_1_RN2	Balık gibi. Hep böyle yapar.
+pw01_01d_fisherman_GRAPH	pw01_01d_BrT_1_C1b_1_RN2	Nasıl yani?
+pw01_01d_fisherman_GRAPH	pw01_01d_BrF_1_RN2	Ne sizi, adım Wiktor. Burada neler döndüğünü sormak istedim sadece. 
+pw01_01d_fisherman_GRAPH	pw01_01d_BrT_1_C1d_1_RN2	Ne yani, cinayet kimseyi rahatsız etmiyor mu?
+pw01_01d_fisherman_GRAPH	pw01_01d_BrT_1_C1b_1_C2a_2_RN1	Onun gözünde hiçbir şeyin değeri yok, belki insanların canını da öyle, eğlencesine alıyordur, ha?
+pw01_01d_fisherman_GRAPH	pw01_01d_BrF_1_RN1	Fark etmez. Ne istiyorsunuz?
+pw01_01d_fisherman_GRAPH	pw01_01d_BrT_1_C1a_2_RN0	He ya.
+pw01_01d_fisherman_GRAPH	pw01_01d_BrT_1_C1b_1_RN6	He ya.
+pw01_01d_fisherman_GRAPH	pw01_01d_BrT_1_C1_RN4	Ayrıl.
+pw01_01d_fisherman_GRAPH	pw01_01d_BrT_1_C1a_1_RN3	Polis ona seri katil diyor. Bir düzine insanı böyle temizledi neredeyse, kerata. 
+pw01_01d_fisherman_GRAPH	pw01_01d_BrT_1_C1d_1_RN5	Biz başımızın çaresine bakarız, burada polise ihtiyacımız yok.
+pw01_01d_fisherman_GRAPH	pw01_01d_BrF_1_RN4	Balıkçı'yı yakalamaya çalışıyorlar, Balıkçı da işine bakıyor.
+pw01_01d_fisherman_GRAPH	pw01_01d_BrT_1_C1a_1_RN6	Nehir verir, nehir alır.
+pw01_01d_fisherman_GRAPH	pw01_01d_BrT_1_C1d_1_RN4	Nehir verir, nehir alır.
+pw01_01d_fisherman_GRAPH	pw01_01d_BrT_1_C1b_1_RN1	Akıllı adam. Kurnaz. O üniformalı salaklara benzemez. Kim olduğunu da herkes biliyor.
+pw01_01d_fisherman_GRAPH	pw01_01d_BrT_1_C1c_1_RN0	Peki o baraka nerede?
+pw01_01d_fisherman_GRAPH	pw01_01d_BrT_1_C1e_1_Finish_RN1	Tabii, tabii.
+pw01_01d_fisherman_GRAPH	pw01_01d_BrT_1_C1b_1_RN3	Şöyle. Kumsalda sehpasını kuma dikmiş resim yapan şu herifi görüyor musun? 
+pw01_01d_fisherman_GRAPH	pw01_01d_BrT_1_C1a_1_RN1	Kumsaldaki cesedi bırakan. Çırılçıplak, göz yerine çakıl taşı, damağına saplanmış bir olta iğnesi.
+pw01_01d_fisherman_GRAPH	pw01_01d_BrT_1_C1b_1_RN4	Balıkçı o.
+pw01_01d_fisherman_GRAPH	pw01_01d_BrT_1_C1d_1_RN0	İşlerini yapmaları kötü mü?
+pw01_01d_fisherman_GRAPH	pw01_01d_BrT_1_RN1	Hâlâ vurmuyor.
+pw01_01d_fisherman_GRAPH	pw01_01d_BrT_1_RN0	Geri geldim.
+pw01_01d_fisherman_GRAPH	pw01_01d_BrT_1_C1b_1_C2a_2_RN0	Herkes odur diyor. Tuhaf herif, o barakada münzevi gibi yaşıyor.
+pw01_01d_fisherman_GRAPH	pw01_01d_BrT_1_C1b_1_RN5	O cesetlerin hepsini resmediyor, hep yenilerinin yakınında. O barakasını bile bastılar. Değil mi, Edek?
+pw01_01d_fisherman_GRAPH	pw01_01d_BrT_1_C1c_1_RN1	Nehir boyunca git, atölyenin arkasında. Doğru mu diyorum, Edek?
+pw01_01d_fisherman_GRAPH	pw01_01d_BrF_1_RN3	Şu lanet polisle mi?
+pw01_01d_fisherman_GRAPH	pw01_01d_BrT_1_C1_RN2	Barakaya nasıl gidileceğini sor.
+pw01_01d_fisherman_GRAPH	pw01_01d_BrT_1_C1_RN0	Balıkçı'nın kim olduğunu sor.
+pw01_01d_fisherman_GRAPH	pw01_01d_BrT_1_C1_RN3	Yetkililerden neden bu kadar hoşlanmadığını sor.
+pw01_01d_fisherman_GRAPH	pw01_01d_BrT_1_C1b_1_C2_RN1	Onun hâlâ içeri atılmamış olmasına şaşır.
+pw01_01d_fisherman_GRAPH	pw01_01d_BrT_1_C1b_1_C2_RN0	Şüpheli göründüğünü kabul et.
+pw01_01e_local_men_GRAPH	pw01_01e_1_C1b_1_RN1	<dl>Muhallebi çocukları</> Powiśle'ye ayak basmamalı.
+pw01_01e_local_men_GRAPH	pw01_01e_1_C1a_1_RN1	Senin gibi bir <dl>kuzu</> elini neyle kirletir ki?
+pw01_01e_local_men_GRAPH	pw01_01e_1_RN1	Ne kokluyorsun buralarda, <dl>dışarlıklı</>
+pw01_01e_local_men_GRAPH	pw01_01e_1_C1a_1_RN0	İş başındayken yoluma çıkmasanız iyi edersiniz.
+pw01_01e_local_men_GRAPH	pw01_01e_1_C1a_2_Finish_RN0	Oo, belki katil budur? Küçük beyin canı sıkılmış, Powiśle'ye <dl>kan</> tatmaya gelmiş.
+pw01_01e_local_men_GRAPH	pw01_01e_1_C1c_1_RN1	Hey, keriz! Beni Şişçilerle mi korkutuyorsun?! Beni?! Powiśle'de?!
+pw01_01e_local_men_GRAPH	pw01_01e_1_C1_RN1	Bela aramadığını söyle.
+pw01_01e_local_men_GRAPH	pw01_01e_1_C1_RN2	Abaurycy'nin adını an.
+pw01_01e_local_men_GRAPH	pw01_01e_1_C1c_1_RN0	Sakin olun beyler, ben Abaurycy Niedzic'in dostuyum.
+pw01_01e_local_men_GRAPH	pw01_01e_1_C1b_1_RN0	Kimsenin yoluna çıkmamaya çalışırım.
+pw01_01e_local_men_GRAPH	pw01_01e_1_C1a_2_Finish_RN2	Kendi kanını.
+pw01_01e_local_men_GRAPH	pw01_01e_1_RN0	Vay, kıyafete bak. Mis gibi şehir merkezi kokuyor.
+pw01_01e_local_men_GRAPH	pw01_01e_1_C1a_2_Finish_RN1	Tadacak zaten.
+pw01_01e_local_men_GRAPH	pw01_01e_1_C1_RN0	Yolundan çekilmelerini söyle.
+pw01_01f_bums_GRAPH	pw01_01f_1_C1a_2_Finish_RN1	...
+pw01_01f_bums_GRAPH	pw01_01f_1_C1c_1_RN1	Bize ne? Var işte. Önemli olan, bölüşüyor.
+pw01_01f_bums_GRAPH	pw01_01f_1_C1b_1_RN0	Gezi için para versem?
+pw01_01f_bums_GRAPH	pw01_01f_1_RN3	Ama ayakkabıları güzelmiş.
+pw01_01f_bums_GRAPH	pw01_01f_1_C1a_2_Finish_RN0	Ama ayakkabıların hâlâ güzel.
+pw01_01f_bums_GRAPH	pw01_01f_1_C1c_1_RN2	Sanırım bir bağışı kabul edebiliriz.
+pw01_01f_bums_GRAPH	pw01_01f_1_RN0	Hop… Buraya giremezsin.
+pw01_01f_bums_GRAPH	pw01_01f_1_C1d_1_Finish_RN0	Bitirelim şu işi.
+pw01_01f_bums_GRAPH	pw01_01f_1_RN2	Seni gözüm tutmadı, evlat.
+pw01_01f_bums_GRAPH	pw01_01f_1_C1a_1_RN1	Bak, bu yılgınlık hiç hoşuma gitmedi.
+pw01_01f_bums_GRAPH	pw01_01f_1_C1b_1_RN1	Ressam düzeli… düzneli ödüyor.
+pw01_01f_bums_GRAPH	pw01_01f_1_RN1	Bay Kajetan izin vermiyor.
+pw01_01f_bums_GRAPH	pw01_01f_1_C1_RN0	Onları satın aldığına pişman olduğunu söyle.
+pw01_01f_bums_GRAPH	pw01_01f_1_C1_RN3	Hemen kavgaya giriş.
+pw01_01f_bums_GRAPH	pw01_01f_1_C1c_1_RN0	Parayı nereden buluyor? Resme de size de?
+pw01_01f_bums_GRAPH	pw01_01f_1_C1a_1_RN0	Keşke hiç almasaydım.
+pw01_01f_bums_GRAPH	pw01_01f_1_C1_RN1	Para teklif et.
+pw01_01f_bums_GRAPH	pw01_01f_1_C1_RN2	Böyle bir korumaya parasının nasıl yettiğini sor.

@@ -1,0 +1,62 @@
+CM_barber	CM_barber_BrF_BrF_BrT_1_RN0	Ah, konuşkan beyefendi. Buyurun, oturun.
+CM_barber	CM_barber_BrT_1_C1b_1_RN2	Ama olsun, değiştiririz.
+CM_barber	CM_barber_BrT_1_C1_RN2	Neden pek konuşmadığını öğren.
+CM_barber	CM_barber_BrT_1_C1c_1_RN1	Onları son yolculuklarına hazırlarken fikirlerini sormak zor oluyor.
+CM_barber	CM_barber_BrF_BrT_1_C2b_1_RN1	Nasıl isterseniz, beyefendi.
+CM_barber	CM_barber_BrF_BrT_1_C2b_1_RN0	Başka zaman gelirim.
+CM_barber	CM_barber_BrT_1_C1a_1_Finish_RN1	Yılların tecrübesi. Müşterilerim daima memnun kalır.
+CM_barber	CM_barber_BrT_1_C1b_1_RN1	Belki <i>pomad</> fazla kaçtı? Biliyorsunuz, şimdi moda bu.
+CM_barber	CM_barber_BrT_1_C1b_1_RN0	Emin değilim.
+CM_barber	CM_barber_BrT_1_C1c_1_RN0	Gittiğim en suskun berber olduğunuzu fark etmemek mümkün değil. Üstelik müşterilerle pek konuşmadığınızı kendiniz de söylüyorsunuz. Neden?
+CM_barber	CM_barber_BrF_BrT_1_C2a_1_RN0	Lütfen saçımı düzene sokun.
+CM_barber	CM_barber_BrF_BrT_1_C2_RN1	Ayrıl.
+CM_barber	CM_barber_BrF_BrT_1_C2_RN0	Saçını kesmesini iste.
+CM_barber	CM_barber_BrT_1_C1_RN1	Farklı bir şey iste.
+CM_barber	CM_barber_BrT_1_RN0	Kusura bakmayın, müşterilerle konuşmaya alışkın değilim. Beğendiniz mi?
+CM_barber	CM_barber_BrF_BrF_BrF_1_RN0	Buyurun.
+CM_barber	CM_barber_BrT_1_C1c_1_RN3	Çoğunlukla. Onların da iyi görünmesi lazım. Ne de olsa insanın hayatta bir tek cenazesi olur.
+CM_barber	CM_barber_BrT_1_C1_RN0	Hoşuna gittiğini itiraf et.
+CM_barber	CM_barber_BrT_1_C1c_1_RN2	Demek ölülerin saçını da siz yapıyorsunuz?
+CM_barber	CM_barber_BrF_BrT_1_C2a_1_RN1	Emredersiniz.
+CM_barber	CM_barber_BrT_1_C1a_1_Finish_RN0	Evet, yeteneklisiniz.
+CM_barber	CM_barber_BrF_BrT_1_RN0	Efendim?
+CM_barber	CM_barber_BrT_1_C1c_1_RN4	Ee, ne dersiniz? Beğendiniz mi?
+GRZ_barber_before	GRZ_barber_BrT_1_C1b_1_RN1	Ah, tamam. Ağırbaşlı görünmek istiyorsanız size <i>favori bırakırız</>. Romantik isterseniz de <i>saçınızı ondüle ederiz</>.
+GRZ_barber_before	GRZ_barber_BrF_BrT_1_C2a_1_RN0	O kadar belli mi? Lütfen, başlayın.
+GRZ_barber_before	GRZ_barber_BrT_1_C1a_1_Finish_RN0	Harika, yepyeni oldum.
+GRZ_barber_before	GRZ_barber_BrF_BrT_1_C2b_1_RN0	Teşekkür ederim, belki bir dahaki sefere.
+GRZ_barber_before	GRZ_barber_BrT_1_RN0	Ee, <i>yeni saçınızı</> nasıl buldunuz?
+GRZ_barber_before	GRZ_barber_BrF_BrT_1_RN0	Ee, size nasıl yardımcı olabilirim?
+GRZ_barber_before	GRZ_barber_BrF_BrT_1_C2_RN1	Ayrıl.
+GRZ_barber_before	GRZ_barber_BrF_BrF_BrF_1_RN0	Vay vay, görüyorum ki saç kestirmeniz şart beyefendi.
+GRZ_barber_before	GRZ_barber_BrT_1_C1a_1_Finish_RN1	Zaten çok yakışıklıydınız, ben yalnızca bunu ortaya çıkardım.
+GRZ_barber_before	GRZ_barber_BrT_1_C1_RN0	Tam istediğin gibi olduğunu söyle.
+GRZ_barber_before	GRZ_barber_BrF_BrT_1_C2b_1_RN1	Lütfen fazla geciktirmeyin. Durum ancak kötüleşir.
+GRZ_barber_before	GRZ_barber_BrF_BrF_BrT_1_RN0	Buyurun, buyurun.
+GRZ_barber_before	GRZ_barber_BrT_1_C1_RN1	Memnun kalmadığını itiraf et.
+GRZ_barber_before	GRZ_barber_BrF_BrT_1_C2a_1_RN1	Merak etmeyin, çabucak hallederiz.
+GRZ_barber_before	GRZ_barber_BrT_1_C1b_1_RN2	Bakalım.
+GRZ_barber_before	GRZ_barber_BrT_1_C1b_1_RN0	Tam aklımdaki gibi olmadı.
+GRZ_barber_before	GRZ_barber_BrF_BrT_1_C2_RN0	Saçını kestir.
+PP_barber	PP_barber_BrF_BrT_1_RN0	Şu <dl>aynasızlarla</> ne biçim karıştı ortalık.
+PP_barber	PP_barber_BrT_1_C1a_1_Finish_RN2	Ama saç her zaman düzeltilir. <dl>Hemencecik</> yeniden <dl>fiyakalı</> olursun.
+PP_barber	PP_barber_BrF_BrT_1_C2a_1_RN2	Ben <i>usturayı</> çalıştırırken kıpırdama. Balık gibi çırpınırsan yerlerim batar.
+PP_barber	PP_barber_BrF_BrF_BrF_1_RN0	<dl>Suratında</> bu ne <dl>karmaşa</> böyle? Kim böyle <dl>baştan savma</> yaptı?
+PP_barber	PP_barber_BrF_BrF_BrT_1_RN0	Bu sefer ne olsun? Kesim mi? Yoksa <dl>suratı</> mı tıraş edelim?
+PP_barber	PP_barber_BrF_BrT_1_C2a_1_RN0	Başlayalım.
+PP_barber	PP_barber_BrF_BrT_1_C2b_1_RN0	Biraz düşüneyim.
+PP_barber	PP_barber_BrT_1_C1a_1_Finish_RN0	İyi görünmüyorum.
+PP_barber	PP_barber_BrT_1_RN0	Bana sorarsan epey <i>kıyak</> oldu, değil mi?
+PP_barber	PP_barber_BrT_1_C1b_1_RN1	Kime istersen söyle, burada <dl>üstünkörü iş</> çıkmaz.
+PP_barber	PP_barber_BrF_BrT_1_RN2	Ee, size nasıl yardımcı olabilirim, <dl>Bay Şatafat</>?
+PP_barber	PP_barber_BrF_BrF_BrF_1_RN1	Kendini bana bırak, çabucak <dl>kıyak</> yaparız.
+PP_barber	PP_barber_BrT_1_C1a_1_Finish_RN1	Beyim, gençken daha <dl>afiliydin</>.
+PP_barber	PP_barber_BrT_1_C1_RN0	Başka bir şey iste.
+PP_barber	PP_barber_BrT_1_C1_RN1	<i>Kıyak</> olduğunu kabul et.
+PP_barber	PP_barber_BrF_BrT_1_C2a_1_RN3	Anladım. Fleet Street sahnesini burada yeniden canlandırmak istemeyiz.
+PP_barber	PP_barber_BrT_1_C1b_1_RN0	Gerçekten de <dl>kıyak</>.
+PP_barber	PP_barber_BrF_BrT_1_RN1	İnkâr etmek zor.
+PP_barber	PP_barber_BrF_BrT_1_C2b_1_RN1	Yalnız çabuk ol.
+PP_barber	PP_barber_BrF_BrT_1_C2a_1_RN1	Birazdan <dl>beyefendi</> <dl>çapkınlığa</> hazır olacak.
+PP_barber	PP_barber_BrF_BrT_1_C2_RN0	Görünüşünü değiştir.
+PP_barber	PP_barber_BrF_BrT_1_C2_RN1	Vazgeç.

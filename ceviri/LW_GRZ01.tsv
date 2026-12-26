@@ -1,0 +1,448 @@
+grz01_00a_djinn	grz01_00a_1_RN0	...
+grz01_00a_djinn	grz01_00a_2_RN1	...
+grz01_00a_djinn	grz01_00a_2_BrT_1_RN0	Gece olmasına rağmen güneş acımasızca yakıyor.
+grz01_00a_djinn	grz01_00a_2_RN0	Onu hissediyor musun?
+grz01_00a_djinn	grz01_00a_2_BrF_1_RN0	Sanki güneş tepe noktasında durmuş, acımasızca yakıyor.
+grz01_00a_djinn	grz01_00a_2_RN2	Pazarın uğultusuyla ve tezgâhların çevresindeki kum tanelerinin hışırtısıyla dolaşıyor.
+grz01_00a_djinn	grz01_00a_2_BrT_2_Finish_RN0	Bu, çetin bir çöl diyarından gelen bir <i>ziyaretçi</>. Bir <i>Cin</>.
+grz01_01a_merchant	grz01_01a_BrT_1_C1b_1_RN4	Ne sandınız! Daha bir müşterimin memnun kalmayıp geri geldiği görülmedi.
+grz01_01a_merchant	grz01_01a_BrT_1_C1a_BrT_1_C2b_1_Finish_RN1	Ben de burada sansasyonel bir şey duyacağız sanmıştım.
+grz01_01a_merchant	grz01_01a_BrT_1_C1a_BrF_1_RN2	Ah, basit bir yanlış anlamaydı. Konuşmaya değmez, öyle değil mi?
+grz01_01a_merchant	grz01_01a_BrT_1_C1a_BrT_1_C2a_1_C3a_2_Finish_RN0	Yaptığınızı beğendiniz mi? Malcowa bunu bir duyarsa…
+grz01_01a_merchant	grz01_01a_BrT_1_C1c_1_RN1	Utanmayın. Burada yabancı yok.
+grz01_01a_merchant	grz01_01a_BrT_1_C1a_BrT_1_C2_RN0	Devam et.
+grz01_01a_merchant	grz01_01a_BrT_1_C1a_BrT_1_RN0	Şu uğursuz dilek meselesine dönmek istiyorum.
+grz01_01a_merchant	grz01_01a_BrT_1_C1c_1_C4a_1_RN0	Taumaturjinin eşsiz bir ustası olmak istiyorum.
+grz01_01a_merchant	grz01_01a_BrT_1_C1c_1_C4c_1_RN0	Özgürlük istiyorum.
+grz01_01a_merchant	grz01_01a_BrT_1_C1a_BrT_1_RN2	Bırakın konuşsun. Beni de <i>tongaya</> düşürmediğinizi nereden bileyim?
+grz01_01a_merchant	grz01_01a_BrT_1_C1_RN1	Dilekleri gerçekleştirmesini sor.
+grz01_01a_merchant	grz01_01a_BrF_1_RN0	İyi günler.
+grz01_01a_merchant	grz01_01a_BrT_1_C1b_1_RN1	Cin mi? Beyim, ben öyle üç beş dilekle sınırlı değilim, istediğiniz kadar gerçekleştiririm. <i>Cinler</> benim elimden yem yer.
+grz01_01a_merchant	grz01_01a_BrT_1_C1b_1_RN2	Peki <i>her</> dileği yerine getirebilir misin?
+grz01_01a_merchant	grz01_01a_BrF_1_RN1	Daha da iyi olabilir. Neye ihtiyacınız varsa hemen buluveririm, beyefendi.
+grz01_01a_merchant	grz01_01a_BrT_1_C1a_BrT_1_C2a_1_C3b_1_RN1	Cehenneme kadar yolunuz var! Hepinizin! Defolun!
+grz01_01a_merchant	grz01_01a_BrF_1_RN3	Dileğiniz nedir?
+grz01_01a_merchant	grz01_01a_BrT_1_C1c_1_RN0	Ne dilediğimi öylece söyleyeyim mi?
+grz01_01a_merchant	grz01_01a_BrT_1_C1a_BrT_1_C2a_1_C3b_1_RN0	Beni de hayal kırıklığına uğrattın. Belli bir Kusur taşımanı <i>dilerdim</> ama heyhat.
+grz01_01a_merchant	grz01_01a_BrT_1_C1c_1_C4a_2_RN0	Bir dahaki sefere bana biraz daha <i>maddi</> dileklerle gelin.
+grz01_01a_merchant	grz01_01a_BrT_1_C1a_BrT_1_C2a_1_C3a_1_RN1	Bunu dilememiş miydiniz? Ne olmuş yani?! Yürüyün. İkiniz de. Defolun! Dilek tezgâhı kapandı!
+grz01_01a_merchant	grz01_01a_BrT_1_C1a_BrT_1_C2a_1_RN1	Hayır. Yanmaz.
+grz01_01a_merchant	grz01_01a_BrT_1_C1b_1_RN3	Malcowa'ya hakiki İran kedisi getirtmiş diye duydum. İşte buna helal olsun!
+grz01_01a_merchant	grz01_01a_BrF_1_RN2	Eh, bir şöhreti olduğunu duymuştum.
+grz01_01a_merchant	grz01_01a_BrT_1_C1a_BrF_1_RN1	Vay, işte bu ilginç!
+grz01_01a_merchant	grz01_01a_BrT_1_C1a_BrT_1_C2a_1_RN5	Vay canına. Kimmiş bu müşkülpesent?
+grz01_01a_merchant	grz01_01a_BrT_1_C1c_1_C4b_1_RN2	Eh, doğru.
+grz01_01a_merchant	grz01_01a_BrT_1_C1_RN3	Ayrıl.
+grz01_01a_merchant	grz01_01a_BrT_1_C1a_BrT_1_C2_RN1	Yakasını bırak.
+grz01_01a_merchant	grz01_01a_BrT_1_C1b_1_BrT_BrT_BrF_1_Finish_RN1	Yine buyurun, ihmal etmeyin. Dilekler kendi kendine gerçekleşmez.
+grz01_01a_merchant	grz01_01a_BrT_1_C1a_BrT_1_RN1	Beyim, ne diye hâlâ bunu kurcalıyorsunuz?
+grz01_01a_merchant	grz01_01a_BrT_1_C1c_1_C4a_1_RN1	Beyim, bu dileği kendiniz de gerçekleştirirsiniz. On bin saat sıkı çalışın, istediğiniz her konuda usta olursunuz.
+grz01_01a_merchant	grz01_01a_BrT_1_C1c_1_C4_RN0	Gelmiş geçmiş herkesten iyi, en iyisi olmak istediğini söyle.
+grz01_01a_merchant	grz01_01a_BrT_1_C1a_BrT_1_C2a_1_C3_RN1	Senin dileğini de yerine getirmediğini söyle.
+grz01_01a_merchant	grz01_01a_BrT_1_C1c_1_C4b_1_RN0	Gerçek aşkı bulmayı diliyorum.
+grz01_01a_merchant	grz01_01a_BrT_1_C1c_1_RN2	Siz adını koyun yeter, gerisini ben hallederim.
+grz01_01a_merchant	grz01_01a_BrT_1_C1a_BrT_1_C2a_1_C3a_1_RN0	Affedersiniz, ben bunu…
+grz01_01a_merchant	grz01_01a_BrT_1_C1a_BrT_1_C2a_1_C3_RN0	Özür dile.
+grz01_01a_merchant	grz01_01a_BrT_1_C1c_1_C4_RN1	Aşk istediğini itiraf et.
+grz01_01a_merchant	grz01_01a_BrT_1_C1b_1_RN0	Dilekleri gerçekleştiriyorsun, tıpkı… <i>cin</> gibi mi?
+grz01_01a_merchant	grz01_01a_BrT_1_C1c_1_C4c_1_RN1	Böyle mucizeleri şıp diye yaparım. Özgür iradeniz ne güne duruyor? Bir şey istiyorsanız deneyin. Denemezseniz pişman olursunuz.
+grz01_01a_merchant	grz01_01a_BrT_1_C1a_BrT_1_C2a_1_RN2	Egzotik bir diyardan gelen bu küçük el sanatı eserleri, eşsizliklerine rağmen beğenilmedi.
+grz01_01a_merchant	grz01_01a_BrT_1_C1c_1_C4b_1_RN1	O zaman sabırlı olmanız gerek. Aşk aceleye gelmez, öyle değil mi?
+grz01_01a_merchant	grz01_01a_BrT_1_C1b_1_BrT_BrT_BrF_1_Finish_RN0	Sadece bakınıyordum.
+grz01_01a_merchant	grz01_01a_BrT_1_C1a_BrF_1_RN0	Ama bir konuda çuvalladığını biliyorum. Bir dilekte. <i>Çok</> önemli bir müşterinin dileğinde.
+grz01_01a_merchant	grz01_01a_BrT_1_C1a_BrT_1_C2a_1_RN4	Sen de daha da muhteşem olanlarını getirttin. Zarif sedir kutularında uzananları. Ama onlar da reddedildi.
+grz01_01a_merchant	grz01_01a_BrT_1_RN0	Aklınıza yeni dilekler geldi mi?
+grz01_01a_merchant	grz01_01a_BrT_1_C1a_BrT_1_C2a_1_RN3	Bu kadarı yeter.
+grz01_01a_merchant	grz01_01a_BrT_1_C1_RN0	Yerine getirilmemiş dilek konusunu aç.
+grz01_01a_merchant	grz01_01a_BrT_1_C1a_BrT_1_C2a_1_RN7	Hoşunuza gitti mi bu yaptığınız?
+grz01_01a_merchant	grz01_01a_BrT_1_C1a_BrT_1_C2b_1_Finish_RN0	Bir şey söylediğimi unutalım gitsin.
+grz01_01a_merchant	grz01_01a_BrT_1_C1a_BrT_1_C2a_1_RN6	Bu mekânın müdürü, o boktan <i>vezir</>, başka kim olacak?! Ne istiyor ki bu adam?! Kaprisleri bana bir servete mal oldu, yine de memnun edemedim! Mahvoldum ben!
+grz01_01a_merchant	grz01_01a_BrT_1_C1_RN2	Ne dileyeceğini düşün.
+grz01_01a_merchant	grz01_01a_BrT_1_C1c_1_C4_RN2	Her şeyden çok özgürlük istediğini belirt.
+grz01_01a_merchant	grz01_01a_BrT_1_C1a_BrT_1_C2a_1_RN0	Purolardan söz etsem kafanda bir ışık yanar mı? Kübalı kızların baldırında sarılmış hani?
+grz01_01b_thief	grz01_01b_BrT_1_C1b_1_C2a_3_C3a_1_RN0	...
+grz01_01b_thief	grz01_01b_BrT_1_C1b_1_C2a_3_C3c_1_RN1	<dl>Kibar</> pislik. Peki madem.
+grz01_01b_thief	grz01_01b_BrT_1_C1b_1_C2a_3_C3b_1_RN2	Sonra da milletin malı uçup gidiyor. Bunu ne yapalım, Jahim?
+grz01_01b_thief	grz01_01b_BrT_1_C1b_1_C2a_3_C3a_2_Finish_RN5	Sana gelince, buraya bir daha gelirsen ne olacağını biliyorsun, değil mi? Anladın mı?
+grz01_01b_thief	grz01_01b_BrT_1_C1b_1_C2a_1_RN3	Ondan önce de altın saatlere bakıyordun. Satıcı şüphelenir korkusuyla birinden vazgeçtin. Devam edeyim mi?
+grz01_01b_thief	grz01_01b_BrT_1_C1b_1_RN1	Yakama pek yakışacak.
+grz01_01b_thief	grz01_01b_BrT_1_C1b_1_C2b_1_RN2	Daha çok insanlardan anlarım.
+grz01_01b_thief	grz01_01b_BrT_1_C1b_1_C2a_3_RN0	Ne o, <i>yankesici</>? Çiçekçi kızları mı soyuyorsun, serseri?
+grz01_01b_thief	grz01_01b_BrF_1_RN0	İyi günler.
+grz01_01b_thief	grz01_01b_BrT_1_C1b_1_C2a_3_C3a_2_Finish_RN4	Jahim, ben sana hayatta öyle bir şey yapmam be oğlum. Yürü. O alçakla hesabımızı odasında görelim.
+grz01_01b_thief	grz01_01b_BrT_1_C1b_1_C2a_3_C3a_2_Finish_RN1	Jahim, gerçek acıdır. Ne yazık ki <i>yankesici</> haklı.
+grz01_01b_thief	grz01_01b_BrT_1_C1c_1_RN1	Nasıl isterseniz, beyefendi.
+grz01_01b_thief	grz01_01b_BrT_1_C1b_1_C2a_3_C3a_2_Finish_RN6	Gittim bile.
+grz01_01b_thief	grz01_01b_BrT_1_C1b_1_C2a_3_C3b_1_RN1	Herkes öyle der! Yani, tam bu laflarla değil belki ama…
+grz01_01b_thief	grz01_01b_BrT_1_C1_RN1	Bir çiçek satın al.
+grz01_01b_thief	grz01_01b_BrT_1_C1a_1_RN2	Bir çiçek vereyim mi?
+grz01_01b_thief	grz01_01b_BrT_1_C1b_1_C2a_1_RN0	Daha önce tanıştığımız hissinden bir türlü kurtulamıyorum.
+grz01_01b_thief	grz01_01b_BrT_1_C1b_1_C2a_3_C3c_1_RN0	Bitirelim şu işi.
+grz01_01b_thief	grz01_01b_BrT_1_C1c_1_RN0	Belki başka zaman.
+grz01_01b_thief	grz01_01b_BrT_1_C1b_1_C2a_3_C3a_2_Finish_RN2	Meselenin kim olduğunu bildiğin hâlde küçük bir balıkla ne uğraşıyoruz?
+grz01_01b_thief	grz01_01b_BrT_1_C1b_1_C2_RN1	Önce çiçeğe bir bak.
+grz01_01b_thief	grz01_01b_BrT_1_RN0	Karar verdiniz mi, beyefendi?
+grz01_01b_thief	grz01_01b_BrT_1_C1b_1_C2b_1_RN1	Çiçeklerden bu kadar anladığınızı düşünmemiştim.
+grz01_01b_thief	grz01_01b_BrT_1_C1b_1_C2a_3_C3a_2_Finish_RN3	Ya. Ben sana çoktandır söylemek istiyordum ama korkuyordum ki…
+grz01_01b_thief	grz01_01b_BrT_1_C1_RN2	Ayrıl.
+grz01_01b_thief	grz01_01b_BrT_1_C1b_1_C2a_3_C3b_1_RN0	Beyler, bu düzenbazın beni suçladığı şeylerin hiçbirini yapmadım.
+grz01_01b_thief	grz01_01b_BrT_1_C1b_1_C2a_1_RN5	İmdat! Hırsız var! Yardım edin!
+grz01_01b_thief	grz01_01b_BrT_1_C1b_1_C2_RN0	Ona ne gördüğünü söyle.
+grz01_01b_thief	grz01_01b_BrT_1_C1b_1_C2a_3_C3_RN1	Bunun bir yanlış anlama olduğunu söyle.
+grz01_01b_thief	grz01_01b_BrT_1_C1b_1_C2a_3_C3a_2_Finish_RN0	Siz aslında bana kızgın değilsiniz. Paranızı vermeyen ben değilim. Öfkenizin kaynağı başka. O kaynağa gidin.
+grz01_01b_thief	grz01_01b_BrT_1_C1b_1_C2a_3_C3_RN2	Kavga çıkar.
+grz01_01b_thief	grz01_01b_BrT_1_C1b_1_C2b_1_RN0	Çöl papatyası. En çetin koşullarda bile hayatta kalır.
+grz01_01b_thief	grz01_01b_BrT_1_C1b_1_C2a_3_C3_RN0	Öfkesinin derinine in; öfkesi sana değil, patronuna.
+grz01_01b_thief	grz01_01b_BrT_1_C1b_1_RN0	Bir tane alayım.
+grz01_01b_thief	grz01_01b_BrT_1_C1b_1_C2a_2_RN0	Dur!
+grz01_01b_thief	grz01_01b_BrT_1_C1b_1_C2a_1_RN1	Beyefendi beni biriyle karıştırıyor olmalı.
+grz01_01b_thief	grz01_01b_BrT_1_C1b_1_C2a_1_RN4	Bir taumaturg. Sizi ve numaralarınızı az çok duymuştum. Sana gerçek büyüyü göstereyim mi?
+grz01_01b_thief	grz01_01b_BrT_1_C1a_1_RN1	Burada mı? Beyefendi, burada her gün <i>bin bir tane</> oluyor onlardan.
+grz01_01b_thief	grz01_01b_BrT_1_C1b_1_C2a_1_RN2	Ne dediğimi biliyorum. Bunun aynısı bir çiçeği tezgâhlardan birine bıraktın, pek de keyiflendin. Karşılığında güzel bir porselen tabak aldın.
+grz01_01b_thief	grz01_01b_BrT_1_C1_RN0	Tuhaf bir şey fark edip etmediğini sor.
+grz01_01b_thief	grz01_01b_BrT_1_C1b_1_C2a_3_C3c_1_RN2	Milletin cebini karıştırmak neymiş, öğreteceğiz sana.
+grz01_01b_thief	grz01_01b_BrT_1_C1a_1_RN0	Acaba burada görülmedik birtakım olaylar dikkatinizi çekti mi?
+grz01_01b_thief	grz01_01b_BrF_1_RN1	Çiçek almak ister misiniz? Kalbinizi <i>çalarlar</>.
+grz01_01b_thief	grz01_01b_BrT_1_C1b_1_C2a_3_RN1	Düz burunla nefes almak hoşuna gitmiyor mu?
+grz01_02a_awakening	grz01_02a_1_C1b_1_BrT_2_RN1	Bu Yahudi mahallesinde Ali mi az? Ben beş tanesini bilirim.
+grz01_02a_awakening	grz01_02a_1_C1b_1_BrT_1_RN0	Peki ya güneş? Az önce yakıyordu.
+grz01_02a_awakening	grz01_02a_1_C1b_1_BrT_3_RN0	Alınma ama <i>tahtaları eksik</> biri gibi görünüyorsun, öyle de konuşuyorsun.
+grz01_02a_awakening	grz01_02a_1_RN1	Ne?
+grz01_02a_awakening	grz01_02a_1_C1a_1_RN0	Nasılsa anlamazsın.
+grz01_02a_awakening	grz01_02a_1_C1a_2_Finish_RN0	Sen en iyisi git. Yoluna bak.
+grz01_02a_awakening	grz01_02a_1_RN0	Sana diyorum be adam!
+grz01_02a_awakening	grz01_02a_1_C1a_1_RN1	Gel de insanlık et, karşılığı bu işte.
+grz01_02a_awakening	grz01_02a_1_C1b_1_BrT_1_RN1	Eh, sanki gerçekten öyleymiş gibi terlemişsin.
+grz01_02a_awakening	grz01_02a_1_C1c_1_RN1	Eh, işine yarar. İki çamaşırhane de Mirów'da, Kręta Caddesi'nde. Buranın güneyinde.
+grz01_02a_awakening	grz01_02a_1_C1b_1_RN1	Pompanın orada hep birileri dolanır. Bunda ne tuhaflık var?
+grz01_02a_awakening	grz01_02a_1_RN2	Bu pompaya ne diye öyle bakıyorsun dedim.
+grz01_02a_awakening	grz01_02a_1_C1_RN2	Çamaşırhanenin ne tarafta olduğunu sor.
+grz01_02a_awakening	grz01_02a_1_C1c_1_RN0	Çamaşırhaneyi arıyorum.
+grz01_02a_awakening	grz01_02a_1_C1b_1_RN0	Su başında bir adam gördün mü?
+grz01_02a_awakening	grz01_02a_1_C1_RN1	Seninle aynı şeyi görüp görmediğini sor.
+grz01_02a_awakening	grz01_02a_1_C1_RN0	Onu geçiştir.
+grz01_02a_awakening	grz01_02a_1_C1b_1_BrT_2_RN0	Ali'yi tanıyor musun?
+grz01_02a_desert_warriors	grz01_02a_BrF_1_RN0	...
+grz01_02a_desert_warriors	grz01_02a_BrF_2_C1a_2_C2a_2_C3a_2_C4a_1_BrT_2_BrT_1_RN0	Su başında bana saygı gösterdiğin için de onu nerede bulacağını söyleyeceğim.
+grz01_02a_desert_warriors	grz01_02a_BrF_2_C1a_2_C2a_2_C3a_2_C4a_1_BrT_1_RN0	Anlattığına bakılırsa <i>Cinlerden</> biri sanki.
+grz01_02a_desert_warriors	grz01_02a_BrF_2_C1a_2_C2a_2_C3b_1_RN0	İsterdim. Sıcak dayanılır gibi değil.
+grz01_02a_desert_warriors	grz01_02a_BrF_2_C1a_2_C2a_2_C3a_2_C4b_1_RN1	Bazen çöl ruhlarına rastlarım ama onların yolundan yürümem. Hiçbir ölümlü yürümemeli.
+grz01_02a_desert_warriors	grz01_02a_BrF_2_RN1	Yoksa <i>Cin</> beni aldatıyor mu?
+grz01_02a_desert_warriors	grz01_02a_BrF_2_C1a_2_C2a_2_C3a_2_C4a_1_BrT_2_BrF_1_C5a_2_Finish_RN0	Peki. Kaynağa giden yolu yalnız <i>cüretkârlar</> bulur ve ondan içebilir. Bana gelin, çöl savaşçıları!
+grz01_02a_desert_warriors	grz01_02a_BrF_2_C1b_1_RN0	Yeter. Göster kendini.
+grz01_02a_desert_warriors	grz01_02a_BrF_2_C1a_2_C2a_1_RN0	Merhaba. Benim adım Wiktor.
+grz01_02a_desert_warriors	grz01_02a_BrF_2_C1a_2_C2a_2_C3a_1_RN1	Hımm. Peki burada ne yapıyorsun?
+grz01_02a_desert_warriors	grz01_02a_BrT_1_BrT_2_Finish_RN0	Güneye git, orada iş başındaki çamaşırcı kadınları bul. Hırsızın onların arasında yaşıyor.
+grz01_02a_desert_warriors	grz01_02a_BrF_2_RN0	İlginç. Hırsızım kesinlikle buradaymış…
+grz01_02a_desert_warriors	grz01_02a_BrF_2_C1a_2_C2a_2_C3a_2_C4a_1_BrT_2_BrF_1_C5b_1_RN0	Senden başka var mı?
+grz01_02a_desert_warriors	grz01_02a_BrF_2_C1a_2_C2a_2_C3a_2_C4b_1_RN2	Ben sadece Ali'yim.
+grz01_02a_desert_warriors	grz01_02a_BrF_2_C1a_2_C2a_2_C3a_2_C4a_1_BrT_2_BrF_1_C5b_2_BrT_BrT_1_RN0	Dileğin buysa, Wiktor.
+grz01_02a_desert_warriors	grz01_02a_BrF_2_C1a_2_C2b_1_RN0	Kimsin sen?
+grz01_02a_desert_warriors	grz01_02a_BrF_2_C1a_2_C2a_2_C3c_1_RN0	Bela aramıyorum.
+grz01_02a_desert_warriors	grz01_02a_BrF_2_C1a_2_C2a_2_C3a_2_C4a_1_BrT_2_RN1	Yalnızca görmedim, onu tanıyorum da.
+grz01_02a_desert_warriors	grz01_02a_BrF_2_C1a_2_C2a_2_C3a_1_RN0	Hayır.
+grz01_02a_desert_warriors	grz01_02a_BrF_2_C1a_2_C2a_2_C3a_2_C4a_1_BrT_2_BrF_1_C5a_1_RN0	Peki. Sıcağa bir şekilde dayanırım.
+grz01_02a_desert_warriors	grz01_02a_BrF_2_C1a_2_C2a_2_C3a_2_C4a_1_BrT_2_BrF_1_C5b_2_BrT_BrF_1_RN0	Öyle olsun.
+grz01_02a_desert_warriors	grz01_02a_BrF_2_C1a_2_C2a_2_C3a_2_C4a_1_BrF_1_RN0	Ele geçmez biri, öyle mi? Çöl ruhları gibi?
+grz01_02a_desert_warriors	grz01_02a_BrF_2_C1a_2_C2a_2_C3a_2_C4a_1_BrT_2_RN0	Pek de yanılmadın. Onu gördün mü?
+grz01_02a_desert_warriors	grz01_02a_BrF_2_C1a_2_C2_RN0	Selamına karşılık ver.
+grz01_02a_desert_warriors	grz01_02a_BrF_2_C1a_2_C2a_2_C3a_2_C4a_1_RN0	Bir hırsızın izini sürüyorum ama şimdiye dek hep elimden kaçtı. Buradan geçtiğini biliyorum.
+grz01_02a_desert_warriors	grz01_02a_BrF_2_C1a_2_C2a_2_C3_RN2	Bela istemediğini söyle.
+grz01_02a_desert_warriors	grz01_02a_BrF_2_C1a_2_C2a_2_C3_RN0	Hayır de.
+grz01_02a_desert_warriors	grz01_02a_BrF_2_C1a_2_C2a_2_C3a_2_C4_RN0	Bir hırsızı aradığını söyle.
+grz01_02a_desert_warriors	grz01_02a_BrF_2_C1a_2_C2a_2_C3b_1_RN1	Burada ne yaptığını söylersen izin veririm.
+grz01_02a_desert_warriors	grz01_02a_BrF_2_C1a_2_C2a_2_C3a_2_C4_RN2	Vedalaş.
+grz01_02a_desert_warriors	grz01_02a_BrF_2_C1a_2_C2a_2_C3a_2_C4a_1_BrT_2_BrF_1_C5_RN0	Meydan okumayı kabul et.
+grz01_02a_desert_warriors	grz01_02a_BrF_2_C1a_2_C2a_2_C3_RN1	İstediğini itiraf et.
+grz01_02a_desert_warriors	grz01_02a_BrF_2_C1a_2_C2a_2_C3a_2_C4_RN1	Sana bir <i>Cin'i</> anımsattığını söyle.
+grz01_02a_desert_warriors	grz01_02a_BrF_2_C1a_2_C2a_2_C3a_2_C4b_1_RN0	Bir <i>Cin</> gibi beni yolumdan saptırmaya mı çalışıyorsun?
+grz01_02a_desert_warriors	grz01_02a_BrF_2_C1a_2_C2a_2_C3a_2_RN0	Burada birini arıyordum ama bulamadım.
+grz01_02a_desert_warriors	grz01_02a_BrF_2_C1a_2_C2a_2_C3c_1_RN1	O hâlde soruya cevap ver.
+grz01_02a_desert_warriors	grz01_02a_BrT_1_BrT_2_Finish_RN1	Vahan elini uzatsan tutacağın yerde.
+grz01_02a_desert_warriors	grz01_02a_BrF_2_C1a_2_C2a_2_C3a_2_C4a_1_BrT_2_BrF_1_C5b_2_BrT_BrT_2_Finish_RN0	Kaynaktan yalnız <i>cüretkârlar</> içebilir. Ötekilerin alın yazısı, güneşin altında sonsuza dek dolanmaktır.
+grz01_02a_desert_warriors	grz01_02a_BrF_2_C1a_2_C2a_2_C3a_2_RN1	Güneş tepedeyken çölde yolunu kaybetmek zor değildir.
+grz01_02a_desert_warriors	grz01_02a_BrF_2_C1a_2_RN0	Su başına hoş geldin, ey yolcu. Gereken saygıyı göster.
+grz01_02a_desert_warriors	grz01_02a_BrF_2_C1a_2_C2a_2_C3a_2_C4a_1_BrT_2_BrF_1_C5b_2_RN0	Galiba bana inme iniyor. Aklım başımdan gitti. En iyisi ben gideyim.
+grz01_02a_desert_warriors	grz01_02a_BrF_2_C1a_2_C2a_2_C3a_2_C4a_1_BrT_2_BrF_1_RN0	Beni ve savaşçılarımı yenersen onu nerede arayacağını söylerim.
+grz01_02a_desert_warriors	grz01_02a_BrT_1_BrT_1_RN0	Bu kadar yeter. O hırsızı nerede arayacağımı söyle.
+grz01_02a_desert_warriors	grz01_02a_BrF_2_C1a_2_C2_RN1	Kim olduğunu sor.
+grz01_02a_desert_warriors	grz01_02a_BrF_2_C1_RN1	Bu numaralara son verilmesini iste.
+grz01_02a_desert_warriors	grz01_02a_BrF_2_C1a_1_RN0	Yine bu sıcak. Ne biçim numaralar bunlar?
+grz01_02a_desert_warriors	grz01_02a_BrF_2_C1a_2_C2a_2_C3a_2_C4a_1_BrT_2_BrF_1_C5_RN1	Vazgeç.
+grz01_02a_desert_warriors	grz01_02a_BrF_2_C1_RN0	Sıcağa dikkat çek.
+grz01_02a_desert_warriors	grz01_02a_BrT_1_RN0	Zafer senindir. Bunu ancak cüretkâr biri başarabilirdi.
+grz01_02a_desert_warriors	grz01_02a_BrF_2_C1a_2_C2a_2_RN0	Bana Ali derler, bu da benim kuyum. Ondan su çektin mi?
+grz01_02d_thief_brother_doors	grz01_02d_1_C1a_1_Finish_RN0	...
+grz01_02d_thief_brother_doors	grz01_02d_1_C1b_1_RN0	...
+grz01_02d_thief_brother_doors	grz01_02d_1_C1c_1_RN0	Kimse var mı orada?
+grz01_02d_thief_brother_doors	grz01_02d_1_C1_RN3	Ayrıl.
+grz01_02d_thief_brother_doors	grz01_02d_1_C1a_1_Finish_RN1	<i>Açıl susam açıl</>.
+grz01_02d_thief_brother_doors	grz01_02d_1_C1b_1_RN1	Başka bir şey deneyelim.
+grz01_02d_thief_brother_doors	grz01_02d_1_RN0	Deneyelim.
+grz01_02d_thief_brother_doors	grz01_02d_1_C1c_1_RN1	Bence var.
+grz01_02d_thief_brother_doors	grz01_02d_1_C1_RN0	Kararlaştırılan işareti kullan.
+grz01_02d_thief_brother_doors	grz01_02d_1_C1d_1_Finish_RN0	Bununla başka zaman ilgilenirim.
+grz01_02d_thief_brother_doors	grz01_02d_1_C1_RN1	Kapıyı çal.
+grz01_02d_thief_brother_doors	grz01_02d_1_C1_RN2	İçeride kimse var mı, sor.
+grz01_02e_thief_brother	grz01_02e_BrF_1_C3a_1_RN0	<dl>Topukla bakalım, hırbo</>. Bunun ne demek olduğunu biliyor musun, <dl>bok kadar velet</>?
+grz01_02e_thief_brother	grz01_02e_BrF_1_C3a_1_RN2	Ben <dl>ukala dümbeleğini</> bir kilometreden tanırım. Gerekirse bizimkileri de çağırırım.
+grz01_02e_thief_brother	grz01_02e_BrT_1_C1b_BrT_2_C2a_1_BrT_1_Finish_RN3	<i>Tırnakçı</>.
+grz01_02e_thief_brother	grz01_02e_BrT_1_C1b_BrF_1_RN0	Şimdi sana ablanla tanıştığımızı kanıtlayacağım, sen de onu nasıl bulacağımı bülbül gibi söyleyeceksin.
+grz01_02e_thief_brother	grz01_02e_BrF_1_C3b_1_RN1	Yeter ki <dl>tırnakçıya</> çevirme.
+grz01_02e_thief_brother	grz01_02e_BrT_1_C1b_BrT_2_C2a_1_BrF_BrT_1_BrT_BrF_1_RN2	Seni onun içinde Varşova'nın şehir kapılarından kaçak geçirirken ne kadar korktuğunu hissettim.
+grz01_02e_thief_brother	grz01_02e_BrT_1_C1b_BrT_2_C2a_1_BrT_1_Finish_RN0	Tamam, söyleyeceğim! Yeter ki git buradan.
+grz01_02e_thief_brother	grz01_02e_BrT_1_C1_RN0	Neden bu kadar küfürbaz olduğunu öğren.
+grz01_02e_thief_brother	grz01_02e_BrT_1_C1b_BrT_2_C2a_1_BrT_1_Finish_RN2	Teşekkür ederim.
+grz01_02e_thief_brother	grz01_02e_BrF_1_C3c_1_RN0	Ben ablanın bir arkadaşıyım.
+grz01_02e_thief_brother	grz01_02e_BrT_1_C1c_1_Finish_RN0	Seni yola getirmenin bir yolunu bulurum. Sen bekle.
+grz01_02e_thief_brother	grz01_02e_BrT_1_C1b_BrT_2_C2a_1_BrF_BrT_1_BrT_BrT_1_RN1	Bana nerede olduğunu söylemezsen size yardım edemem.
+grz01_02e_thief_brother	grz01_02e_BrT_1_RN0	Her yeri elledin mi, <dl>odun</>? O zaman <dl>bas git</>.
+grz01_02e_thief_brother	grz01_02e_BrF_1_C3a_1_BrT_BrT_1_Finish_RN1	Sana burada ekmek yok, <i>züppe</>.
+grz01_02e_thief_brother	grz01_02e_BrF_1_C3a_1_RN1	Bana Varşova ağzını bir <dl>dışarlıklı</> öğretecek değil. Buralı olmadığın belli.
+grz01_02e_thief_brother	grz01_02e_BrT_1_C1b_BrT_2_C2a_1_BrF_BrF_1_RN0	Bana yalan atma, <dl>tırnakçı</>!
+grz01_02e_thief_brother	grz01_02e_BrT_1_C1a_1_BrT_2_RN0	Sabuna paramız yetmiyor, burjuva piçi!
+grz01_02e_thief_brother	grz01_02e_BrT_1_C1c_1_Finish_RN1	Ay, çok korktum.
+grz01_02e_thief_brother	grz01_02e_BrF_1_C3a_1_BrT_BrT_1_Finish_RN0	Yoluma çıkma, anladın mı?
+grz01_02e_thief_brother	grz01_02e_BrT_1_C1b_BrT_2_C2a_1_BrF_BrT_1_BrT_BrF_1_RN1	Ee?
+grz01_02e_thief_brother	grz01_02e_BrT_1_C1_RN2	Ayrıl.
+grz01_02e_thief_brother	grz01_02e_BrT_1_C1b_BrT_2_C2a_1_BrT_1_Finish_RN1	Herhalde Harem'dedir. Buraya yakın bir genelev. Aklına bir şey gelmesin, orada çalışmıyor.
+grz01_02e_thief_brother	grz01_02e_BrT_1_C1b_BrT_1_RN0	Ablandan konuşalım. Bir de senden.
+grz01_02e_thief_brother	grz01_02e_BrT_1_C1_RN1	Kendisi ve ablası hakkında konuş.
+grz01_02e_thief_brother	grz01_02e_BrF_1_C3_RN2	Ablasını tanıdığını söyle.
+grz01_02e_thief_brother	grz01_02e_BrF_1_C3_RN1	Sihirbazlık numaraları bildiğini söyle.
+grz01_02e_thief_brother	grz01_02e_BrT_1_C1b_BrT_2_C2a_1_RN1	Sinirimi bozup durma.
+grz01_02e_thief_brother	grz01_02e_BrT_1_C1b_BrT_2_C2a_1_BrF_BrT_1_BrT_BrT_1_RN0	Çatlak pencere hiç hoş değil. Az sonra sonbahar gelecek. Leila daha iyi bir yer bulmanızı istiyor.
+grz01_02e_thief_brother	grz01_02e_BrF_1_RN0	Parolayı nereden biliyordun, <i>tırnakçı</>?
+grz01_02e_thief_brother	grz01_02e_BrT_1_C1b_BrT_2_C2a_1_BrF_BrT_1_RN0	Tabii, tabii.
+grz01_02e_thief_brother	grz01_02e_BrT_1_C1b_BrT_2_C2a_1_BrF_BrT_1_BrT_BrF_1_RN0	Şu ekose battaniye. Ablan babanla kavga ederken altına saklanırdın, değil mi?
+grz01_02e_thief_brother	grz01_02e_BrT_1_C1b_BrT_2_C2a_1_RN0	Patates mantısını ben de severim. Üzerinde soğanı, kızgın tavada kızarmış. Ablanın sana yaptığından.
+grz01_02e_thief_brother	grz01_02e_BrT_1_C1b_BrF_1_BrT_1_RN0	Sözde büyük sihirbazsın, bunu bilmiyor musun?
+grz01_02e_thief_brother	grz01_02e_BrT_1_C1a_1_BrT_1_RN0	Ablan böyle konuşmuyordur, orası kesin.
+grz01_02e_thief_brother	grz01_02e_BrT_1_C1b_BrT_2_RN0	Adının Leila olduğunu biliyorum.
+grz01_02e_thief_brother	grz01_02e_BrT_1_C1b_BrT_2_C2_RN2	Çatlak pencereden söz et.
+grz01_02e_thief_brother	grz01_02e_BrT_1_C1a_1_RN0	Dilini sabunla ovayım mı? Sana bu çirkin lafları kim öğretti?
+grz01_02e_thief_brother	grz01_02e_BrT_1_C1b_BrT_2_RN1	Ben <i>tırnakçılarla</> konuşmam!
+grz01_02e_thief_brother	grz01_02e_BrF_1_C3c_1_RN1	O <i>tırnakçılarla</> düşüp kalkmaz.
+grz01_02e_thief_brother	grz01_02e_BrT_1_C1b_BrT_2_C2_RN0	Patates mantısı konusunu aç.
+grz01_02e_thief_brother	grz01_02e_BrF_1_C3_RN0	Bunun ne demek olduğunu herhalde bilmediğini söyleyip dalga geç.
+grz01_02e_thief_brother	grz01_02e_BrT_1_C1b_BrT_2_C2a_1_RN2	İkinizi de taze yoğrulmuşundan yemeye davet ederim. Tabii bana Leila'nın nerede olduğunu söylersen.
+grz01_02e_thief_brother	grz01_02e_BrT_1_C1b_BrT_2_C2_RN1	Ona battaniyeyi sor.
+grz01_02e_thief_brother	grz01_02e_BrF_1_C3_RN3	Onu duymazdan gel.
+grz01_02e_thief_brother	grz01_02e_BrF_1_C3b_1_RN0	Büyüden biraz anlarım. Uslu durmazsan seni kurbağaya çeviririm.
+grz01_03a_thief	grz01_03a_BrT_BrT_1_C1b_BrT_1_C2b_1_BrT_2_RN0	 Ben elimi kendime, ağzımı kapalı tutarım. Sana da aynısını öneririm.
+grz01_03a_thief	grz01_03a_BrF_BrF_1_C4a_3_RN1	Ne o, ilgini mi çekti? Yoksa ben mi çektim? Gözüne batmış olmalıyım.
+grz01_03a_thief	grz01_03a_BrT_BrT_1_C1b_BrT_1_RN1	Ben de eşyaları elleyip her şeyi öğreniyorsun sanıyordum.
+grz01_03a_thief	grz01_03a_BrT_BrT_1_C1b_BrT_1_C2c_1_RN1	Yoksulluktan kurtulmayı sen nereden bileceksin, Bay <i>Burjuva</>?
+grz01_03a_thief	grz01_03a_BrF_BrF_1_C4a_2_RN1	Sen de uslu dur, yoksa kızlarımı ürkütürsün.
+grz01_03a_thief	grz01_03a_BrT_BrF_1_BrF_1_C3b_1_BrF_1_RN2	Bodek! Aaron! Çöpü atma vakti.
+grz01_03a_thief	grz01_03a_BrT_BrT_1_C1b_BrT_1_C2c_1_RN0	Sonsuza kadar burada kalacak değilsin ya? Cımbız için çalmak seni de kardeşini de yoksulluktan kurtarmaz.
+grz01_03a_thief	grz01_03a_BrF_BrF_1_C4a_1_RN2	Öyle bir şey.
+grz01_03a_thief	grz01_03a_BrF_BrF_1_C4a_1_RN1	Geneleve felsefi bir tartışma için gelmediğini tahmin ediyorum. Tanışıyor musunuz?
+grz01_03a_thief	grz01_03a_BrT_BrT_1_C1b_BrT_1_C2_RN0	Cımbız'la yaptığı anlaşma hakkında daha fazla şey öğren.
+grz01_03a_thief	grz01_03a_BrF_BrF_1_C4a_3_C5a_2_RN0	Hey, sen, oradaki.
+grz01_03a_thief	grz01_03a_BrT_BrT_1_C1a_1_RN2	Onu sana çeken de işte bu küstah cüret
+grz01_03a_thief	grz01_03a_BrF_BrF_1_RN0	Bu <dl>mallar</> için ne kadar alırım?
+grz01_03a_thief	grz01_03a_BrT_BrT_1_C1b_BrT_1_C2a_1_RN1	İş işte. Ama itiraf edeyim, burada rahatım gayet yerinde. Onun için de çok kârlı.
+grz01_03a_thief	grz01_03a_BrF_BrF_1_C4a_2_RN0	Seni rahatsız ederse ne yapacağını biliyorsun.
+grz01_03a_thief	grz01_03a_BrT_BrF_1_BrF_1_RN0	Beni nasıl buldun?
+grz01_03a_thief	grz01_03a_BrT_BrF_1_RN1	Kötü rüya gibi inatçısın. Hakkını yemeyeyim.
+grz01_03a_thief	grz01_03a_BrT_BrF_1_BrF_1_C3c_1_RN0	Ne de olsa taumaturgum. İzlerini silmeye ne kadar uğraşırsa uğraşsın, herkesi bulabilirim.
+grz01_03a_thief	grz01_03a_BrT_BrT_1_RN0	Hâlâ burada mısın?
+grz01_03a_thief	grz01_03a_BrT_BrF_1_BrF_1_C3b_1_BrT_1_RN0	Saçının teline zarar geldiyse gözlerini oyarım.
+grz01_03a_thief	grz01_03a_BrT_BrF_1_BrT_1_RN0	Senden kurtulmamı sağlayacaksa söyle ne diyeceksen.
+grz01_03a_thief	grz01_03a_BrF_BrF_1_C4b_1_RN1	Canım, burada her şey <i>beni ilgilendirir</>. <i>Bu hanımefendiyle</> ilgili her şey de.
+grz01_03a_thief	grz01_03a_BrF_BrF_1_C4b_1_RN0	Hanımefendiyle bir işim var. Seni ilgilendirmeyen bir iş.
+grz01_03a_thief	grz01_03a_BrT_BrF_1_BrF_1_C3b_1_BrF_1_RN0	Umarım en azından canını sıkmıştır.
+grz01_03a_thief	grz01_03a_BrT_BrT_1_C1b_BrT_1_C2a_1_RN0	Cımbız'la aran iyi, işiniz yolunda, yanılıyor muyum?
+grz01_03a_thief	grz01_03a_BrF_BrF_1_C4a_3_C5a_4_RN0	Cesur yardımcılarım sana kapıyı gösterecek. Fazla direnmemeye çalış, bundan hoşlanmazlar.
+grz01_03a_thief	grz01_03a_BrF_BrF_1_C4a_3_C5a_1_RN0	Öyle de denebilir. Sende istediğim bir şey var.
+grz01_03a_thief	grz01_03a_BrT_BrT_1_C1b_BrT_1_RN0	Sana bir şey sormam gerek.
+grz01_03a_thief	grz01_03a_BrT_BrF_1_BrF_1_C3_RN0	Önce kendini tanıt.
+grz01_03a_thief	grz01_03a_BrT_BrF_1_BrF_1_C3a_1_RN0	Ali'nin diyeceği gibi, önce tanışmak gerekir. Duyduğuma göre siz tanışıyormuşsunuz. Benim adım Wiktor.
+grz01_03a_thief	grz01_03a_BrT_BrF_1_BrF_1_C3b_1_BrT_1_RN1	Sadece konuştuk. Bir şeyi yok, tam bir cevher. Ailede var herhalde.
+grz01_03a_thief	grz01_03a_BrT_BrT_1_C1a_1_RN1	Kardeşimin masallarında okuduklarından fazlasını bilmem.
+grz01_03a_thief	grz01_03a_BrF_BrF_1_C4a_3_C5a_1_RN1	Senin dileklerini yerine getirmek için burada değilim.
+grz01_03a_thief	grz01_03a_BrT_BrT_1_C1b_BrT_1_C2a_1_RN3	Aklına bir şey gelmesin. Sadece ayaklarımın üzerinde durmama yardım etti.
+grz01_03a_thief	grz01_03a_BrT_BrT_1_C1b_BrF_1_RN1	Sana içimi dökmeye niyetim yok.
+grz01_03a_thief	grz01_03a_BrT_BrF_1_BrF_1_C3a_1_RN1	Ali falan tanımıyorum. Beni. Nasıl. Buldun?
+grz01_03a_thief	grz01_03a_BrF_BrF_1_C4a_3_C5c_1_RN0	Hayır.
+grz01_03a_thief	grz01_03a_BrF_BrF_1_C4c_1_RN1	Kimse <i>Harem</>'in eşiğinden tesadüfen geçmez.
+grz01_03a_thief	grz01_03a_BrF_BrF_1_C4a_3_C5a_3_RN0	Evet? Bir sorun mu var?
+grz01_03a_thief	grz01_03a_BrT_BrT_1_C1a_1_RN3	Korkarım bende bu doğuştan.
+grz01_03a_thief	grz01_03a_BrT_BrT_1_C1_RN2	Ayrıl.
+grz01_03a_thief	grz01_03a_BrT_BrT_1_C1b_BrT_1_C2_RN3	Ayrıl.
+grz01_03a_thief	grz01_03a_BrF_BrF_1_C4_RN1	Onu ilgilendirmediğini söyleyip tersle.
+grz01_03a_thief	grz01_03a_BrT_BrT_1_C1_RN1	Onun hakkında konuş.
+grz01_03a_thief	grz01_03a_BrT_BrF_1_BrF_1_C3_RN2	Yalnızca bir taumaturg olduğunu söyle.
+grz01_03a_thief	grz01_03a_BrT_BrF_1_BrF_1_C3_RN1	Kardeşiyle tanıştığını söyle.
+grz01_03a_thief	grz01_03a_BrF_BrF_1_C4_RN0	Bu kızı aradığını söyle.
+grz01_03a_thief	grz01_03a_BrT_BrT_1_C1a_1_RN0	Peşinde yalnızca ben yokum, bir şey daha var. Yabani bir salutor. Sende en çok ilgimi çeken de o. <i>Cin</> nedir, bilir misin?
+grz01_03a_thief	grz01_03a_BrT_BrF_1_BrF_1_C3b_1_RN0	Küçük kardeşinle tanıştım.
+grz01_03a_thief	grz01_03a_BrT_BrT_1_C1b_BrT_1_C2a_1_RN2	Şehre ilk geldiğinde sana o mu kucak açtı?
+grz01_03a_thief	grz01_03a_BrT_BrF_1_BrF_1_C3b_1_BrF_1_RN1	Yemin ederim, o küçük, huysuz başının tek teline bile zarar gelmedi.
+grz01_03a_thief	grz01_03a_BrT_BrT_1_C1_RN0	Yabani bir salutorun onu takip ettiğini itiraf et.
+grz01_03a_thief	grz01_03a_BrF_BrF_1_C4_RN2	Buraya tesadüfen geldiğini itiraf et.
+grz01_03a_thief	grz01_03a_BrF_BrF_1_C4a_3_C5_RN0	Bir bakıma doğru olduğunu itiraf et.
+grz01_03a_thief	grz01_03a_BrF_BrF_1_C4c_1_RN2	Cımbız, ben bunu tanıyorum. Daha önce Dwór'da bana sataşmıştı.
+grz01_03a_thief	grz01_03a_BrT_BrT_1_C1b_BrT_1_C2d_1_RN0	Buralara biraz daha bakınacağım.
+grz01_03a_thief	grz01_03a_BrF_BrF_1_C4a_3_C5a_4_RN1	Onların hakkından hemen burada gelirim. Sen de bir yere ayrılma.
+grz01_03a_thief	grz01_03a_BrF_BrF_1_C4a_3_C5b_1_RN0	Gerçekten de gözüme kıymık gibi battın.
+grz01_03a_thief	grz01_03a_BrT_BrT_1_C1b_BrT_1_C2d_1_RN1	Ne istersen yap.
+grz01_03a_thief	grz01_03a_BrT_BrT_1_C1b_BrT_1_C2b_1_RN0	Anlaşmanız bu kadar iyi işliyorsa neden ondan çalıyorsun?
+grz01_03a_thief	grz01_03a_BrT_BrT_1_C1b_BrT_1_C2_RN2	Gelecek için planlarını sor.
+grz01_03a_thief	grz01_03a_BrF_BrF_1_C4a_1_RN0	Onu arıyordum. Konuşacaklarımız var.
+grz01_03a_thief	grz01_03a_BrT_BrF_1_BrF_1_C3b_1_BrT_1_RN2	Tam ona öğrettiğim gibi.
+grz01_03a_thief	grz01_03a_BrF_BrF_1_C4a_3_RN0	Çaldıklarını bu mu satıyor?
+grz01_03a_thief	grz01_03a_BrF_BrF_1_C4a_3_C5b_1_RN1	Bu his, işe bak ki karşılıklı.
+grz01_03a_thief	grz01_03a_BrT_BrF_1_BrF_1_C3c_1_RN1	Biliyorum, biliyorum. Beni de buldun. Eee, ne istiyorsun?
+grz01_03a_thief	grz01_03a_BrT_BrT_1_C1b_BrT_1_C2b_1_BrT_1_RN0	Cımbız'ın kasasının şifresini bildiğini biliyorum.
+grz01_03a_thief	grz01_03a_BrT_BrF_1_RN0	Geri geldim.
+grz01_03a_thief	grz01_03a_BrF_BrF_1_C4c_1_RN0	Görünüşe göre yolumu kaybetmişim.
+grz01_03a_thief	grz01_03a_BrT_BrT_1_C1b_BrF_1_RN0	Ne umudun ne de imkânın varken kardeşinle kendini oradan çekip çıkararak az buz cüret göstermedin.
+grz01_03a_thief	grz01_03a_BrF_BrF_1_C4a_3_C5_RN1	Sözleriyle dalga geç.
+grz01_03a_thief	grz01_03a_BrF_BrF_1_C4a_3_C5_RN2	İnkâr et.
+grz01_03a_thief	grz01_03a_BrT_BrT_1_C1b_BrT_1_C2_RN1	Cımbız'dan neden çaldığını sor.
+grz01_03a_thief	grz01_03a_BrF_BrF_1_C4a_3_C5c_1_RN1	Dolayısıyla varlığınla bana neden eziyet ettiğini bilmediğim gibi, öğrenme isteğimi de yitirmeye başlıyorum.
+grz01_03a_thief	grz01_03a_BrT_BrT_1_C1b_BrT_1_C2b_1_BrT_1_RN1	Demek artık iki kişiyiz, ha?
+grz01_03a_thief	grz01_03a_BrF_BrF_1_RN1	Şşş, misafirimiz var. Böyle kapı dinlemek hoş mu?
+grz01_03b_pimp	grz01_03b_BrF_BrF_BrT_BrT_2_C4a_2_C5a_1_BrF_1_RN0	 Başka bir şey var mı, büyüleyici bey?
+grz01_03b_pimp	grz01_03b_BrT_1_BrT_1_RN1	Peki ya <i>Cin</>?
+grz01_03b_pimp	grz01_03b_BrF_BrF_BrF_BrT_2_RN1	Peki taumaturg neden soru sormayı bırakıp sorulara cevap vermiyor?
+grz01_03b_pimp	grz01_03b_BrF_BrF_BrT_BrT_2_C4c_1_C7a_1_RN2	Ya yarın o nefret dolu kalabalık bütün sihirbazları hedef alırsa? Sen ve dostların için tek kurtuluş da Ohrana'yla anlaşmak olursa?
+grz01_03b_pimp	grz01_03b_BrF_BrF_BrT_BrT_2_C4c_1_C7c_1_RN2	Ama sor bakalım.
+grz01_03b_pimp	grz01_03b_BrF_BrF_BrT_BrT_2_C4b_1_RN2	Ama birkaç yaratıcı uyarlamasını da duydum. En çok “Cambaz” hoşuma gitti. Çaktın mı?
+grz01_03b_pimp	grz01_03b_BrF_BrF_BrF_BrT_2_C9a_2_RN0	Ama ilgimi çektin, büyücü.
+grz01_03b_pimp	grz01_03b_BrF_BrF_BrT_BrT_2_C4b_1_RN1	Çünkü hayal gücünü harekete geçiriyor.
+grz01_03b_pimp	grz01_03b_BrF_BrF_BrT_BrT_2_C4c_1_RN1	Buradaydım, buradaydım. Hâlâ da buradayım. Ne yazık ki herkes o kadar şanslı değildi
+grz01_03b_pimp	grz01_03b_BrF_BrF_BrT_BrT_2_C4c_1_RN0	Mayıstaki pezevenk linçi sırasında burada mıydın?
+grz01_03b_pimp	grz01_03b_BrT_1_BrT_1_C1a_2_BrF_1_RN0	<i>Cin</> neredeyse ben de orada olacağım.
+grz01_03b_pimp	grz01_03b_BrF_BrT_1_RN1	Onu mu istiyorsun? Al senin olsun. İkiniz de defolun buradan.
+grz01_03b_pimp	grz01_03b_BrF_BrF_BrT_BrT_2_C4a_2_C5a_1_BrT_BrT_1_C6a_1_RN2	Yanıma gel.
+grz01_03b_pimp	grz01_03b_BrF_BrF_BrF_BrT_2_RN2	Merak ediyorum, sizin takımın yatakta hâli nicedir? O <i>iblisleriniz</> o sırada ne yapar?
+grz01_03b_pimp	grz01_03b_BrF_BrT_2_C2a_BrF_1_RN1	Ne?
+grz01_03b_pimp	grz01_03b_BrT_1_BrT_1_RN4	Ne? Nereye?
+grz01_03b_pimp	grz01_03b_BrF_BrF_BrT_BrT_2_C4a_2_C5a_1_BrT_BrT_1_C6b_1_RN1	Ne o? Büyük sihirbaz zavallı kıza acıyıp fikrini mi değiştirdi? Ben başımın çaresine bakarım. Hep baktım.
+grz01_03b_pimp	grz01_03b_BrF_BrF_BrT_BrT_2_C4c_1_C7b_1_RN3	Bazen ayaktakımı yatışsın diye biraz <i>pis kan</> akıtmak gerekir.
+grz01_03b_pimp	grz01_03b_BrF_BrF_BrT_BrT_2_C4b_1_RN0	Neden Cımbız?
+grz01_03b_pimp	grz01_03b_BrT_1_BrT_1_RN5	Ne önemi var?
+grz01_03b_pimp	grz01_03b_BrF_BrT_2_C2a_BrT_2_RN2	Beni baştan çıkarmaya mı çalışıyorsun?
+grz01_03b_pimp	grz01_03b_BrF_BrF_BrT_BrT_2_C4a_2_C5a_1_BrT_BrT_1_RN1	Yapma. <i>1891</> önemli bir tarih mi?
+grz01_03b_pimp	grz01_03b_BrF_BrF_BrT_BrT_2_C4a_2_RN1	Kasama girmekle mi?
+grz01_03b_pimp	grz01_03b_BrF_BrT_2_C2a_BrT_2_C3c_1_RN1	Sahi mi.
+grz01_03b_pimp	grz01_03b_BrF_BrF_BrT_BrT_2_C4a_1_RN0	Burada çok şey dönüyor. Sıradan bir genelev gibi görünüyor ama epey yaratıcı biçimde yönetiliyor.
+grz01_03b_pimp	grz01_03b_BrF_BrF_BrF_BrT_2_C9d_1_RN1	O zaman genelevde tanışmamız ne garip.
+grz01_03b_pimp	grz01_03b_BrT_1_BrT_1_C1_RN1	Kibarca geri çevir.
+grz01_03b_pimp	grz01_03b_BrF_BrF_BrF_BrT_2_C9c_1_BrF_1_RN0	Aptalca bir kural.
+grz01_03b_pimp	grz01_03b_BrF_BrF_BrT_BrT_2_RN0	İşte o meraklı gözcükler yine bana bakıyor.
+grz01_03b_pimp	grz01_03b_BrF_BrF_BrT_BrT_2_C4d_1_RN1	Git. Bir edepsizlik yap.
+grz01_03b_pimp	grz01_03b_BrF_BrF_BrT_BrT_2_C4c_1_C7b_1_RN0	Linçe ne yol açtı?
+grz01_03b_pimp	grz01_03b_BrF_BrT_2_C2a_BrT_2_RN0	Şu an burada mı? Onu görebiliyor musun?
+grz01_03b_pimp	grz01_03b_BrF_BrF_BrT_BrT_2_C4c_1_C7c_1_RN1	O ağızla burada yapabileceğin çok daha hoş şeyler var.
+grz01_03b_pimp	grz01_03b_BrF_BrF_BrF_BrT_2_C9a_1_RN0	Ben <i>bütün</> ihtimallere açığım.
+grz01_03b_pimp	grz01_03b_BrF_BrT_2_C2a_BrF_1_RN0	Buraya bir salutor yüzünden geldim. Adı <i>Cin</> ve seni takip ediyor.
+grz01_03b_pimp	grz01_03b_BrF_BrF_BrT_BrT_2_C4a_2_RN0	Meşgulüm.
+grz01_03b_pimp	grz01_03b_BrF_BrF_BrT_BrT_2_C4c_1_C7a_1_C8b_1_RN0	Bu yolla birini kurtaracak olsam herhalde böyle bir anlaşmaya razı olurdum.
+grz01_03b_pimp	grz01_03b_BrT_1_BrT_1_C1a_2_RN0	Fikrini değiştirirsen gel, beni bul.
+grz01_03b_pimp	grz01_03b_BrF_BrF_BrT_BrT_2_C4a_2_C5a_1_BrT_BrT_1_RN2	Ceplerin.
+grz01_03b_pimp	grz01_03b_BrF_BrF_BrT_BrT_2_C4a_2_RN2	Kim diyor bunu?
+grz01_03b_pimp	grz01_03b_BrF_BrF_BrT_BrT_2_C4a_2_C5a_1_BrT_BrT_1_RN0	Leila, ceplerin.
+grz01_03b_pimp	grz01_03b_BrT_1_BrT_1_C1a_1_RN0	Leila, biz birbirimizi tanımıyoruz. Hem kaç yaşındasın sen?
+grz01_03b_pimp	grz01_03b_BrF_BrF_BrT_BrT_2_C4c_1_C7c_1_RN0	Başka sorularım var.
+grz01_03b_pimp	grz01_03b_BrT_1_BrT_1_C1b_1_RN0	Beni bağışlaman gerekecek ama bu şehirle işim daha bitmedi.
+grz01_03b_pimp	grz01_03b_BrF_BrT_2_C2a_BrT_2_C3b_1_RN0	Bilmelisin ki <i>Cin</> yakalanır yakalanmaz senin o Cüret'ini de alacağım.
+grz01_03b_pimp	grz01_03b_BrF_BrF_BrT_BrT_2_C4c_1_C7a_1_RN1	Şans, başının çaresine bakanlara gülermiş derler. Ben hayattayım, kızların da çalışacak bir yeri var. Herkes memnun.
+grz01_03b_pimp	grz01_03b_BrF_BrF_BrF_BrT_1_RN2	Sana uslu dur da demiştim.
+grz01_03b_pimp	grz01_03b_BrF_BrF_BrT_BrT_2_C4b_1_RN4	Fena sayılmaz.
+grz01_03b_pimp	grz01_03b_BrF_BrT_2_C2b_1_RN0	Lafı bile olmaz.
+grz01_03b_pimp	grz01_03b_BrF_BrF_BrF_BrT_2_C9d_1_RN0	Hiçbir fikrim yok. Bekâretimi sunabileceğim doğru kişiyi hâlâ bekliyorum.
+grz01_03b_pimp	grz01_03b_BrF_BrF_BrT_BrT_2_C4a_2_C5a_1_BrT_BrT_1_C6_RN0	Karışma.
+grz01_03b_pimp	grz01_03b_BrT_1_BrT_1_RN0	Cüret'ini senden alamazdım. Sanırım böylesi daha iyi.
+grz01_03b_pimp	grz01_03b_BrF_BrT_2_C2a_BrT_2_RN1	Gerek yok. Seni görüyorum ve yakında bir yerde olduğunu biliyorum.
+grz01_03b_pimp	grz01_03b_BrT_1_BrT_1_C1a_2_BrT_1_Finish_RN0	“Elveda” demiyorum. “Görüşmek üzere, Wiktor” diyorum.
+grz01_03b_pimp	grz01_03b_BrF_BrT_2_RN0	Birinin bana arka çıkmasına alışık değilim. Teşekkür ederim.
+grz01_03b_pimp	grz01_03b_BrF_BrT_2_C2a_BrT_2_C3b_1_RN1	Neden bahsettiğini tam bilmiyorum ama sanırım sana borçlandım.
+grz01_03b_pimp	grz01_03b_BrF_BrF_BrF_BrT_2_C9a_1_RN1	Burası böyle beyanlar için uygun bir yer mi, bilemedim.
+grz01_03b_pimp	grz01_03b_BrF_BrF_BrT_BrT_2_C4a_1_RN2	Birine dokununca Leila'nın kasandan para tırtıkladığını öğrenir miydim, bilmem.
+grz01_03b_pimp	grz01_03b_BrF_BrF_BrT_BrT_2_C4c_1_C7a_1_C8c_1_RN0	Bilmiyorum. Benzer bir durumda değilim.
+grz01_03b_pimp	grz01_03b_BrF_BrF_BrT_BrT_2_C4a_2_C5c_1_RN1	Saçmalıklarınla başımı ağrıtma.
+grz01_03b_pimp	grz01_03b_BrF_BrF_BrF_BrT_2_C9c_1_RN0	Mahrem meselelerimi pezevenklere açmak âdetim değildir.
+grz01_03b_pimp	grz01_03b_BrF_BrF_BrT_BrT_2_C4a_2_C5a_1_BrT_BrT_1_C6a_1_RN0	Hayır! Bana elini sürersen Ohrana'daki dostlarına gider, müşterilerini soyduğunu anlatırım. Aralarında onların adamları da var.
+grz01_03b_pimp	grz01_03b_BrF_BrF_BrT_BrT_2_C4c_1_C7b_1_RN1	Yok, yok, kedicik. Doğru soru, <i>neden</>.
+grz01_03b_pimp	grz01_03b_BrF_BrF_BrT_BrT_2_C4c_1_C7a_1_C8a_1_RN0	Çarlık servisleriyle asla anlaşma yapmam.
+grz01_03b_pimp	grz01_03b_BrF_BrF_BrT_BrT_2_C4c_1_C7a_1_C8a_1_RN1	<i>Asla asla deme</>.
+grz01_03b_pimp	grz01_03b_BrF_BrF_BrT_BrT_2_C4a_2_C5c_1_RN0	Kimse bir şey demiyor. Hepsi bu.
+grz01_03b_pimp	grz01_03b_BrF_BrT_2_C2a_BrT_1_RN1	Ha, evet. Şu senin <i>Cin</>.
+grz01_03b_pimp	grz01_03b_BrF_BrF_BrF_BrT_2_C9c_1_BrT_1_RN0	Amma sıkıcısın.
+grz01_03b_pimp	grz01_03b_BrF_BrF_BrT_BrT_2_C4_RN3	Ayrıl.
+grz01_03b_pimp	grz01_03b_BrF_BrF_BrT_BrT_2_C4a_2_C5_RN2	Üstelemeden bırak.
+grz01_03b_pimp	grz01_03b_BrF_BrF_BrT_BrT_1_RN0	Bay Erdemli geri döndü.
+grz01_03b_pimp	grz01_03b_BrF_BrF_BrT_BrT_2_C4c_1_C7a_1_C8c_1_RN1	Sokakta duyulanlara bakılırsa, yerinde olsam böyle meseleler üzerine düşünmeye başlardım.
+grz01_03b_pimp	grz01_03b_BrF_BrF_BrT_BrT_2_C4c_1_C7a_1_RN3	O zaman şansına yardım eder misin, yoksa mızmızlanır mısın?
+grz01_03b_pimp	grz01_03b_BrT_1_BrF_1_RN1	İyi olacak mısınız?
+grz01_03b_pimp	grz01_03b_BrF_BrF_BrT_BrT_2_C4c_1_C7_RN0	Ohrana konusunu aç.
+grz01_03b_pimp	grz01_03b_BrF_BrF_BrF_BrT_1_RN0	Söyle bakalım, bundan sonra adamlarımdan hayır gelir mi?
+grz01_03b_pimp	grz01_03b_BrF_BrF_BrF_BrT_2_C9_RN0	Her şeye açık olduğunu söyle.
+grz01_03b_pimp	grz01_03b_BrF_BrF_BrF_BrT_2_C9_RN3	Bakir olduğunu söyle.
+grz01_03b_pimp	grz01_03b_BrF_BrT_2_C2a_BrT_2_C3_RN2	Bir geleceğinizin olmayacağını söyle.
+grz01_03b_pimp	grz01_03b_BrF_BrF_BrT_BrT_2_C4c_1_C7a_1_C8_RN0	Asla anlaşma yapmayacağını söyle.
+grz01_03b_pimp	grz01_03b_BrF_BrT_2_C2_RN1	Önemli bir şey olmadığını söyle.
+grz01_03b_pimp	grz01_03b_BrT_1_BrF_1_RN3	Bol şans.
+grz01_03b_pimp	grz01_03b_BrF_BrF_BrT_BrT_2_C4a_2_C5a_1_BrT_BrT_1_C6_RN1	Cımbız'ı durdur.
+grz01_03b_pimp	grz01_03b_BrT_1_BrF_1_RN0	Bir de artık burada kalmak istemiyorum. Kardeşime dönmem gerek.
+grz01_03b_pimp	grz01_03b_BrF_BrT_2_C2_RN0	Sadede gel.
+grz01_03b_pimp	grz01_03b_BrF_BrF_BrF_BrT_1_RN1	Yaşarlar.
+grz01_03b_pimp	grz01_03b_BrF_BrT_2_C2a_BrT_2_C3_RN1	Cüret'ini almak zorunda olduğunu itiraf et.
+grz01_03b_pimp	grz01_03b_BrF_BrF_BrT_BrT_2_C4c_1_C7a_1_C8_RN2	Bilmediğini itiraf et.
+grz01_03b_pimp	grz01_03b_BrF_BrF_BrT_BrT_2_C4c_1_C7a_1_C8_RN1	Anlaşma yapacağını itiraf et.
+grz01_03b_pimp	grz01_03b_BrF_BrT_2_C2b_1_RN1	İtiraf edeyim, beni etkiledin.
+grz01_03b_pimp	grz01_03b_BrF_BrF_BrT_BrT_2_C4d_1_RN0	Ben gideyim artık.
+grz01_03b_pimp	grz01_03b_BrF_BrF_BrT_BrT_2_C4a_2_C5a_1_BrT_BrF_2_RN1	Sen saatlerle mi konuşuyorsun? Belki yılan da oynatıyorsundur?
+grz01_03b_pimp	grz01_03b_BrF_BrF_BrT_BrT_2_C4b_1_RN3	Anlıyorum.
+grz01_03b_pimp	grz01_03b_BrF_BrT_2_C2a_BrT_2_C3_RN0	Kusuruna uzan.
+grz01_03b_pimp	grz01_03b_BrF_BrF_BrT_BrT_2_C4a_2_C5a_1_BrT_BrT_1_C6b_1_BrF_1_RN0	Sakin olun. İkinize de yetecek adamım var.
+grz01_03b_pimp	grz01_03b_BrF_BrT_1_RN0	Yeter artık… Bu savları kabul ediyorum.
+grz01_03b_pimp	grz01_03b_BrF_BrT_2_C2a_BrT_2_C3a_1_RN0	Kıpırdama. Birazdan hepsi bitecek.
+grz01_03b_pimp	grz01_03b_BrF_BrF_BrT_BrT_2_C4c_1_C7a_1_RN0	Şansa yardım da edilebilir, değil mi? Diyelim ki insanın Ohrana'nın provokatörleriyle bir anlaşması varsa, bu pek çok şeyi kolaylaştırabilir.
+grz01_03b_pimp	grz01_03b_BrF_BrF_BrT_BrT_2_C4a_2_C5a_1_RN1	Duydun mu? Bunun yanında düşüncelerine sahip çık, yoksa nasıl bir sapık olduğunu ortaya döker.
+grz01_03b_pimp	grz01_03b_BrF_BrF_BrT_BrT_2_C4a_2_C5a_1_BrT_BrF_2_RN2	Evet.
+grz01_03b_pimp	grz01_03b_BrT_1_BrF_1_RN2	Evet. Bundan neredeyse eminim. Sen dinlen, berbat görünüyorsun.
+grz01_03b_pimp	grz01_03b_BrF_BrF_BrT_BrT_2_C4c_1_C7b_1_RN2	Ama bunu kimse tam olarak bilmiyor. Kimi Yahudi düşmanı işçilerdi diyor. Kimi de Ohrana'nın provokasyonuydu diyor, çünkü <ru>soldaty</> buranın müdavimi.
+grz01_03b_pimp	grz01_03b_BrF_BrF_BrT_BrT_2_C4a_2_C5a_1_BrT_BrF_1_RN0	Bu sır falan değil.
+grz01_03b_pimp	grz01_03b_BrT_1_RN0	Bitti… bitti mi? Kendimi pek <i>farklı</> hissetmiyorum.
+grz01_03b_pimp	grz01_03b_BrF_BrF_BrT_BrT_2_C4a_2_C5a_1_BrT_BrT_1_C6a_1_RN1	Seni küçük nankör…
+grz01_03b_pimp	grz01_03b_BrF_BrF_BrT_BrT_2_C4a_2_C5a_1_BrT_BrT_1_C6b_1_RN2	Bu sefer her şeyle tek başına uğraşmak zorunda kalmayacaksın.
+grz01_03b_pimp	grz01_03b_BrT_1_BrT_1_RN2	Onu yeni yol arkadaşın say. Seni takip edecek, sana zarar vermek isteyenleri aldatacak.
+grz01_03b_pimp	grz01_03b_BrF_BrF_BrF_BrT_2_C9b_1_RN0	Bütün <i>temperomanserler</> adına belirtmeliyim ki bu, sıkı sıkıya korunan bir bilgidir.
+grz01_03b_pimp	grz01_03b_BrF_BrT_2_C2a_BrT_1_RN0	Neden burada olduğumu biliyorsun.
+grz01_03b_pimp	grz01_03b_BrF_BrF_BrT_BrT_2_C4a_2_C5_RN1	Altın saatten söz et.
+grz01_03b_pimp	grz01_03b_BrF_BrT_2_C2a_BrT_2_C3c_1_RN0	Bağışla ama <i>temperomanserler</> genellikle yalnız bir ömür sürer. Doğamız böyle.
+grz01_03b_pimp	grz01_03b_BrT_1_BrT_1_C1_RN0	Bunun saçma bir fikir olduğunu açıkla.
+grz01_03b_pimp	grz01_03b_BrF_BrF_BrT_BrT_2_C4a_2_C5a_1_BrT_BrT_1_C6b_1_BrT_1_RN0	İkiniz de defolun buradan. Bir daha da görünmeyin!
+grz01_03b_pimp	grz01_03b_BrT_1_BrT_1_C1a_1_RN1	Kendi kararımı verecek yaştayım.
+grz01_03b_pimp	grz01_03b_BrF_BrF_BrT_BrT_2_C4a_2_C5a_1_BrT_BrT_1_C6b_1_RN0	Yeter. Pişman olacağın bir şey yapmadan dur.
+grz01_03b_pimp	grz01_03b_BrF_BrF_BrT_BrT_2_C4_RN0	Ona Leila'nın kendisinden çaldığını söyle.
+grz01_03b_pimp	grz01_03b_BrT_1_BrT_1_RN3	Gabryś'i buradan götüreceğim, burası küçük oğlanlara göre bir yer değil. Belki sen de bizimle gelirsin? Benimle.
+grz01_03b_pimp	grz01_03b_BrF_BrF_BrT_BrT_2_C4a_1_RN1	Ellerini eşyaların üzerine koyacağına güzel hanımların üzerine koysan? Ya da beylerin, seçim senin.
+grz01_03b_pimp	grz01_03b_BrF_BrF_BrT_BrT_2_C4_RN2	Pezevenk linçini sor.
+grz01_03b_pimp	grz01_03b_BrF_BrF_BrT_BrT_2_C4_RN1	İnsanların ona neden Cımbız dediğini sor.
+grz01_03b_pimp	grz01_03b_BrF_BrF_BrT_BrT_2_C4c_1_C7_RN1	Linçe neyin yol açtığını sor.
+grz01_03b_pimp	grz01_03b_BrF_BrF_BrT_BrT_2_C4c_1_C7a_1_C8b_1_RN1	O hâlde anlaşıyoruz.
+grz01_03b_pimp	grz01_03b_BrF_BrF_BrF_BrT_2_C9_RN2	Bunun onu ilgilendirmediğini belirt.
+grz01_03b_pimp	grz01_03b_BrF_BrF_BrF_BrT_2_C9_RN1	Bunun meslek sırrı olduğunu vurgula.
+grz01_03b_pimp	grz01_03b_BrF_BrF_BrT_BrT_2_C4a_2_C5_RN0	Leila'nın kasanın şifresini bildiğini açıkla.
+grz01_03b_pimp	grz01_03b_BrF_BrF_BrT_BrT_2_C4c_1_C7_RN2	Konuyu değiştir.
+grz01_03b_pimp	grz01_03b_BrF_BrF_BrT_BrT_2_C4a_2_C5a_1_RN0	Şifreyi biliyorsun. Canın sıkıldıkça onu içinden tekrarladığını biliyorum.
+grz01_03b_pimp	grz01_03b_BrF_BrF_BrT_BrT_2_C4a_2_C5a_1_BrT_BrF_2_RN0	Dwór'dan yürüttüğün altın saat, kasadan banknot yürütürken de aynı ihtiyatı gösterdiğini kulağıma fısıldadı. Kimse uyanmasın diye, kararında.
+grz01_03b_pimp	grz01_03b_BrF_BrF_BrF_BrT_2_RN0	Güzel yer. Neden Harem?
+grz01_03c_djinn	grz01_03c_BrF_1_RN0	“Harem”. Elbette.
+grz01_03c_djinn	grz01_03c_BrT_BrF_1_RN1	Ama seni suç yoluna da o sürükledi.
+grz01_03c_djinn	grz01_03c_BrT_BrF_1_BrT_1_Finish_RN0	O olmayınca <i>Cin'in</> kuklası olmaktan çıkacaksın.
+grz01_03c_djinn	grz01_03c_BrF_1_BrT_2_Finish_RN0	Benim olacaksın.
+grz01_03c_djinn	grz01_03c_BrT_BrF_1_BrF_C1_RN0	Kusuru yakala ve <i>Cin</> ile yüzleş.
+grz01_03c_djinn	grz01_03c_BrT_BrT_1_Finish_RN0	Benimsin. Neredeyse.
+grz01_03c_djinn	grz01_03c_BrT_BrF_1_BrF_C1b_1_RN1	Gözün üzerinde olsun. Nereye giderse gitsin.
+grz01_03c_djinn	grz01_03c_BrT_BrF_1_BrF_C1b_1_RN0	Bunu sana yapamam. Bu Kusur olmazsa ya ölürsün ya da kardeşini kaybedersin.
+grz01_03c_djinn	grz01_03c_BrT_BrF_1_BrF_C1_RN1	Kusuru ve <i>Cin'i</> Leila'ya bırak.
+grz01_03c_djinn	grz01_03c_BrF_1_BrT_1_RN0	Beni aldatmaya çalıştın ama avucunu yalarsın.
+grz01_03c_djinn	grz01_03c_BrF_1_BrF_1_RN0	Ağzı bozuk çocuk doğru söylemiş. Cüretkâr ablası burada, sen de onun peşinde sürünüyorsun.
+grz01_03c_djinn	grz01_03c_BrT_BrF_1_RN0	Cüret'i, Leila'nın ve kardeşinin kaderle baş etmesine kuşkusuz yardım etti.
