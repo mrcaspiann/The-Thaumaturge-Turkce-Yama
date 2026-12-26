@@ -2,7 +2,7 @@
 
 The Thaumaturge için Türkçe yama. Diyaloglar, menüler, görevler, günlük, mektuplar ve ipuçları Türkçe. Tek tıkla kurulum ve kaldırma.
 
-**Hazırlayan:** [Mr. Caspian](https://steamcommunity.com/id/MrCaspian/)
+**Hazırlayan:** [Mr. Caspian](https://steamcommunity.com/id/MrCaspian/) · **Steam rehberi:** [aç](https://steamcommunity.com/sharedfiles/filedetails/?id=3863766376)
 
 ## Yama Hakkında
 
@@ -74,7 +74,7 @@ Hayır. Yama kayıt dosyalarına dokunmaz.
 Hayır, her bölüm baştan sona denetlenmedi. Gördüğünüz hataları bildirin.
 
 **Çeviri hatası buldum.**  
-GitHub'da [Issues](https://github.com/mrcaspiann/The-Thaumaturge-Turkce-Yama/issues) bölümüne yazın. Ekran görüntüsü ve oyunun neresinde olduğunu eklerseniz çok yardımcı olur.
+Steam rehberinin yorumlarına veya GitHub'da [Issues](https://github.com/mrcaspiann/The-Thaumaturge-Turkce-Yama/issues) bölümüne yazın. Ekran görüntüsü ve oyunun neresinde olduğunu eklerseniz çok yardımcı olur.
 
 ## Yamayı kaynaktan derlemek (geliştiriciler için)
 
@@ -102,7 +102,7 @@ py -I tools\derle.py "C:\...\steamapps\common\The Thaumaturge" "C:\...\oo2core_9
 
 ## Teşekkürler
 
-Yamayı beğendiyseniz GitHub sayfasına **yıldız** vermeyi unutmayın.
+Yamayı beğendiyseniz Steam rehberine **puan vermeyi** ve **favorilere eklemeyi** unutmayın.
 
 **Diğer Türkçe yamalarım:**
 
