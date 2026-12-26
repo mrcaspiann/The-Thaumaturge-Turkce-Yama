@@ -1,0 +1,462 @@
+AbilityDescription_ST	Weles_03	%50 ihtimalle düşmanın planladığı hamleyi keser.
+AbilityDescription_ST	Weles_01	%50 ihtimalle [DAMAGE] üçe katlanır.
+AbilityDescription_ST	Krampus_H	Ayrıca bütün düşmanların eksik [FOCUS] değerini 1:5 oranında [DAMAGE] olarak onlara verir.
+AbilityDescription_ST	CoopFocus	Hedef <Tag_Neg>İşaretli</> ise [FOCUS] değerini ayrıca 2 azaltır.
+AbilityDescription_ST	Golem_02	Düşmanın [FOCUS] değeri tam değilse yetenek iki kat [DAMAGE] verir.
+AbilityDescription_ST	Golem_03	Düşman <Tag_Neg>Istırap</> durumundaysa yetenek iki kat [DAMAGE] verir.
+AbilityDescription_ST	Salutor_Sacrifice	Salutorla bağı kalıcı olarak koparır ve seni onun <tag>Yükünden</> kurtarır. [FOCUS] ve [HP] değerlerini tamamen yeniler.
+AbilityDescription_ST	Player_D_03	Bütün düşmanlardaki <Tag_Neg>Istırap</> durumu sayısını ikiye katlar.
+AbilityDescription_ST	Lelek_02	Üzerindeki bütün olumsuz durumları kaldırır ve bir düşmana aktarır.
+AbilityDescription_ST	Lelek_Ritual_02	Müttefiklerindeki bütün olumsuz durumları kaldırır ve bir düşmana aktarır.
+AbilityDescription_ST	Engage	Hedefe doğru ilerler.
+AbilityDescription_ST	Lelek_03	Düşman <Tag_Neg>Istırap</> durumundaysa planladığı hamleyi keser.
+AbilityDescription_ST	Morana_03	Düşmanın planladığı hamleyi keser.
+AbilityDescription_ST	Heal_One_Ally_Focus_2	Bir müttefike [GameplayEffect.Instant.Heal.Focus.Enemy_2][FOCUS] yeniler.
+AbilityDescription_ST	Heal_One_Ally_Hp_10	Bir müttefike [GameplayEffect.Instant.Heal.Hp.Enemy_10][HP] yeniler.
+AbilityDescription_ST	Krampus_01	[FOCUS] değerini tamamen yeniler ama yenilenen her puan sana 1 [HP] kaybettirir.
+AbilityDescription_ST	Djinn_03	[HP] değerini şu kadar yeniler: [GameplayEffect.Instant.Heal.Hp.Djinn].
+AbilityDescription_ST	Upyr_H	[HP] değerini kaybettiğinin yarısı kadar yeniler: [GameplayEffect.Instant.Heal.Hp.Upyr].
+AbilityDescription_ST	Upyr_01	[HP] değerini kaybettiğinin yarısı kadar yeniler: [GameplayEffect.Instant.Heal.Hp.Upyr].
+AbilityDescription_ST	Weles_02	[HP] değerini şu kadar yeniler: [GameplayEffect.Instant.Heal.Hp.Weles]. %50 ihtimalle bu miktar üçe katlanır.
+AbilityDescription_ST	Morana_Ritual_01	Hedefin sonraki hamlesini 1 tur hızlandırır.
+AbilityDescription_ST	Morana_H	Bütün düşmanların planladığı hamleleri yavaşlatır.
+AbilityDescription_ST	Golem_01	Düşmanın planladığı hamleyi en fazla 2 tur yavaşlatır.
+AbilityDescription_ST	Bukavac_01	Düşmanın [HP] değeri ne kadar düşükse yetenek o kadar hızlanır.
+AbilityDescription_ST	Adrenaline	Saldıranın [HP] değeri yarının altına düşünce yetenek hızı 1 artar.
+AbilityDescription_ST	Player_D_02	Yetenek, bu durumu rastgele bir düşmana daha uygular.
+AbilityDescription_ST	Upyr_03	Üzerindeki bütün olumsuz durumları kaldırır.
+AbilityDescription_ST	Weles_Ritual_H	Dövüşteki rastgele birine saldırır.
+AbilityDescription_ST	Weles_H	Rastgele bir düşmana saldırır.
+AbilityDescription_ST	Buff_All_Ally_Speed	Müttefiklerine 5 tur boyunca şu durumu uygular: [Status.Buff.Speed_1_5R]
+AbilityDescription_ST	Bukavac_03	Düşmana <Tag_Neg>Istırap</> durumu uygular. Düşmanın [HP] değeri %50 ya da altındaysa durum rastgele bir düşmana daha uygulanır.
+AbilityDescription_ST	Buff_All_Ally_Dmg	Bütün müttefiklere 3 tur boyunca şu durumu uygular: [Status.Buff.Dmg_50_3R]
+AbilityDescription_ST	Djinn_H	Bütün düşmanlara şu durumu uygular: [Status.Offensive.Dmg_Debt]
+AbilityDescription_ST	Bukavac_H	Bütün düşmanlara şu durumu uygular: [Status.Offensive.Dmg_Suffer]
+AbilityDescription_ST	Skip	Hamle engellendi.
+AbilityDescription_ST	Morana_02	Düşmanın eksik [FOCUS] değerinin 8 katı kadar [DAMAGE] verir. Düşmanın [FOCUS] değerini tamamen yeniler.
+AbilityDescription_ST	Krampus_03	Bütün düşmanların eksik [FOCUS] toplamının 5 katı kadar [DAMAGE] verir.
+AbilityDescription_ST	Bukavac_02	<Tag_Neg>Istırap</> durumundaki her düşman için 8 [DAMAGE] verir.
+AbilityDescription_ST	Heal_All_Ally_Focus_2	Müttefiklerin [FOCUS] değerini 2 azaltır.
+AbilityDescription_ST	Lelek_H	Bütün düşmanların [FOCUS] değerini 1 azaltır.
+AbilityDescription_ST	CoopHP	Hedef <Tag_Neg>İşaretli</> ise verilen [DAMAGE] 5 artar.
+AbilityDescription_ST	Upyr_02	Yeteneğin vereceği [DAMAGE] miktarını hedefin [HP] değeri belirler. [HP] ne kadar çoksa [DAMAGE] o kadar yüksek olur.
+AbilityName_ST	Player_A2	Etki-Tepki
+AbilityName_ST	Rifle_Medium_01	Acemi Atışı
+AbilityName_ST	Derringer_H	Yere Seren Mermi
+AbilityName_ST	Pistol_H	Özel Mermi
+AbilityName_ST	Player_A3	Yıldırım Kombo
+AbilityName_ST	Fist_Head_02_Fast_02	Şimşek Darbe
+AbilityName_ST	Weles_01	Şans Öpücüğü
+AbilityName_ST	Fist_Body_02_Medium_02	Tüm Gücüyle
+AbilityName_ST	Firearms_Medium_01	İsabetli Atış
+AbilityName_ST	Morana_02	Huzurun Bedeli
+AbilityName_ST	Fist_Body_02_Fast_02	Aralıksız Baskı
+AbilityName_ST	Fist_Head_02_Medium_01	Ağır Yumruk
+AbilityName_ST	Blunt_Medium_05	Ağır Sersemletici
+AbilityName_ST	Firearms_Slow_01	Hesaplı Atış
+AbilityName_ST	Krampus_02	Şeytanla Anlaşma
+AbilityName_ST	Counter_02	Takım Savunması
+AbilityName_ST	Guard_01	Savunmaya Geçiş
+AbilityName_ST	Player_C2	Dikkat Dağıtma
+AbilityName_ST	Krampus_03	Şeytanın Cezası
+AbilityName_ST	Buff_Heal_HP_02	İlk Yardım
+AbilityName_ST	Bukavac_01	Kör Talih
+AbilityName_ST	Weles_H	Talihin Dönüşü
+AbilityName_ST	Fist_Head_01_Medium_02	Okkalı Yumruk
+AbilityName_ST	Knife_01_Slow_01	Derin Kesik
+AbilityName_ST	Knife_02_Slow_01	Derin Saplama
+AbilityName_ST	Fist_Head_01_Fast_02	Kroşe
+AbilityName_ST	Weles_03	Zehirli Gülüş
+AbilityName_ST	Upyr_H	Bu Dünyadan Değil
+AbilityName_ST	Buff_Dmg_02	Yoldaşlar!
+AbilityName_ST	Rasputin_01	Günahların Cezası
+AbilityName_ST	Player_D2	Can Çekişme
+AbilityName_ST	Fist_Kick_01_Medium_01	Tekme
+AbilityName_ST	Djinn_02	Dervişin Kâbusu
+AbilityName_ST	Player_B3	Son Söz
+AbilityName_ST	Upyr_02	Kanlı Kefaret
+AbilityName_ST	Bukavac_02	Kanlı Düğün
+AbilityName_ST	Lelek_H	Ölünün Ağıdı
+AbilityName_ST	Fist_Head_02_Slow_01	Parçalayıcı Yumruk
+AbilityName_ST	Firearms_Slow_02	Ölçülü Atış
+AbilityName_ST	Morana_03	Vebalı Nefes
+AbilityName_ST	Knife_H	Kesik Yağmuru
+AbilityName_ST	Blunt_Slow_01	Yok Edici
+AbilityName_ST	Fist_Kick_01_Slow_01	Deviren Tekme
+AbilityName_ST	Blunt_Fast_01	Pataklama
+AbilityName_ST	Blunt_Fast_05	Sersemletici
+AbilityName_ST	Blunt_Medium_01	Caydırıcı
+AbilityName_ST	Fist_Head_02_Medium_02	Cesur Darbe
+AbilityName_ST	Blunt_H	Sersemletici Kombo
+AbilityName_ST	Blunt_Fast_03	Sersemletici Vuruş
+AbilityName_ST	Djinn_H	Son Dilek
+AbilityName_ST	Debuff_Mark_01	Düşmanı İşaretle
+AbilityName_ST	Derringer_Medium_01	Delici Kurşun
+AbilityName_ST	Blunt_Slow_03	Planlı Vuruş
+AbilityName_ST	Player_B1	Planlı Saldırı
+AbilityName_ST	Djinn_01	Karin'in Fısıltısı
+AbilityName_ST	Buff_Dmg_01	Kışkırtma
+AbilityName_ST	Blunt_Medium_02	Ezici Saldırı
+AbilityName_ST	Rasputin_H	Kefaret
+AbilityName_ST	Buff_Def_01	Polis Kalkanı
+AbilityName_ST	Skip	Turu Geç
+AbilityName_ST	Fist_Body_02_Slow_01	Vuruş Dizisi
+AbilityName_ST	Fist_Body_01_Fast_01	Morartıcı Vuruş
+AbilityName_ST	Lelek_03	Kasvetli Şakıma
+AbilityName_ST	Fist_Body_01_Slow_01	Ezici Yumruk
+AbilityName_ST	Fist_Head_02_Slow_02	Güçlü Darbe
+AbilityName_ST	Fist_Head_01_Slow_01	Güçlü Savuruş
+AbilityName_ST	Fist_Body_01_Medium_01	Hırpalayıcı Vuruş
+AbilityName_ST	Sabre_02_Slow_01	Ağır Kılıç
+AbilityName_ST	Blunt_Slow_02	Kemik Kırma
+AbilityName_ST	Fist_Ally_02	Sağ Kroşe
+AbilityName_ST	Firearms_Medium_02	Keskin Nişan
+AbilityName_ST	Sabre_01_Medium_01	Hassas Kesik
+AbilityName_ST	Knife_01_Medium_01	Hassas Kesik
+AbilityName_ST	Sabre_02_Medium_01	Delip Geçen Kılıç
+AbilityName_ST	Player_B2	Düşünülmüş Hamle
+AbilityName_ST	Fist_Body_02_Fast_01	Sopa Çekme
+AbilityName_ST	Rifle_Slow_01	Ölçülü Atış
+AbilityName_ST	Buff_Heal_Focus_01	Psikoterapi
+AbilityName_ST	Knife_01_Fast_01	Yüzeysel Kesik
+AbilityName_ST	Sabre_02_Fast_01	Yaralayan Kılıç
+AbilityName_ST	Derringer_Fast_01	Yaralayıcı Kurşun
+AbilityName_ST	Player_C1	Şaşırtma
+AbilityName_ST	Sabre_01_Slow_02	Yarma
+AbilityName_ST	Derringer_Slow_01	Patlayıcı Mermi
+AbilityName_ST	Blunt_Medium_04	Kafatası Çatlatma
+AbilityName_ST	Fist_Head_01_Slow_02	Surat Dağıtma
+AbilityName_ST	Fist_Throw_01	Fırlatma
+AbilityName_ST	Sabre_01_Fast_02	Doğrama
+AbilityName_ST	Bukavac_03	Uluma
+AbilityName_ST	Rifle_H	Keskin Nişancı Atışı
+AbilityName_ST	Buff_Heal_Focus_02	Sakin Olun Beyler
+AbilityName_ST	Blunt_Slow_05	Azılı Sersemletici
+AbilityName_ST	Rifle_Fast_01	Körlemesine Atış
+AbilityName_ST	Firearms_Fast_02	Şık Atış
+AbilityName_ST	Bukavac_H	Srem Darbesi
+AbilityName_ST	Blunt_Fast_02	Çabucak
+AbilityName_ST	Krampus_01	Şeytani Muziplik
+AbilityName_ST	Buff_Speed_01	Daha Hızlı!
+AbilityName_ST	Fist_Head_02_Fast_01	Hızlı Yumruk
+AbilityName_ST	Player_A1	Hızlı Saldırı
+AbilityName_ST	Fist_Kick_01_Fast_01	Hızlı Tekme
+AbilityName_ST	Fist_Ally_01	Hızlı Direkt
+AbilityName_ST	Firearms_Fast_01	Hızlı Atış
+AbilityName_ST	Fist_Head_01_Fast_01	Hızlı Savuruş
+AbilityName_ST	Sabre_01_Fast_01	Hızlı Kesik
+AbilityName_ST	Counter_01	Karşı Saldırı Hazırlığı
+AbilityName_ST	Player_C3	İşkence
+AbilityName_ST	Fist_Body_02_Medium_01	Gövdeye Vuruş
+AbilityName_ST	Player_D3	Eziyet
+AbilityName_ST	Upyr_01	Ürpertici Sarhoşluk
+AbilityName_ST	Blunt_Fast_04	Kafatası Yaralanması
+AbilityName_ST	Buff_Heal_HP_01	İyileştirme
+AbilityName_ST	Morana_01	Ölümün Kucağında
+AbilityName_ST	Fist_Head_01_Medium_01	Yavaş Savuruş
+AbilityName_ST	Player_H	Beyin Sarsıntısı
+AbilityName_ST	Sabre_01_Medium_02	Boydan Boya
+AbilityName_ST	Knife_02_Fast_01	Cılız Saplama
+AbilityName_ST	Blunt_Medium_03	Öfkeli Vuruş
+AbilityName_ST	Sabre_H	Ölümcül Kombinasyon
+AbilityName_ST	Player_D1	Eski Yara
+AbilityName_ST	Rasputin_02	Bukavac'la Bağı Zehirleme
+AbilityName_ST	Rasputin_06	Cin'le Bağı Zehirleme
+AbilityName_ST	Rasputin_05	Golem'le Bağı Zehirleme
+AbilityName_ST	Rasputin_08	Krampus'la Bağı Zehirleme
+AbilityName_ST	Rasputin_03	Lelek'le Bağı Zehirleme
+AbilityName_ST	Rasputin_07	Morana'yla Bağı Zehirleme
+AbilityName_ST	Rasputin_04	Veles'le Bağı Zehirleme
+AbilityName_ST	Engage	Dövüşe Gir
+AbilityName_ST	Knife_02_Medium_01	Kalleş Saplama
+AbilityName_ST	Blunt_Slow_04	Kafatası Ezme
+AbilityName_ST	Salutor_Sacrifice	Bağı Koparma
+AbilityName_ST	Morana_H	Kış Uykusu
+AbilityName_ST	Fist_Body_02_Slow_02	Katliam
+AbilityName_ST	Lelek_01	Aldatıcı Şarkı
+AbilityName_ST	Fist_H	Kemik Kıran
+AbilityName_ST	Weles_02	Kaygan Bahis
+AbilityName_ST	Krampus_H	Ölümcül Şnaps
+AbilityName_ST	Lelek_02	Yaslı Ezgiler
+AbilityName_ST	Sabre_01_Slow_01	Şişleme
+AbilityName_ST	Djinn_03	Ömürlük Borç
+Flaw_CombatDescription_ST	Flaw.Progression.Mind.2	{name} Kusuru verdiğin hasarı ikiye katladı.
+Flaw_CombatDescription_ST	Flaw.Progression.Word.2	{name} Kusuru azalttığın odağı ikiye katladı.
+Flaw_CombatDescription_ST	Flaw.Progression.Deed.2	{name} Kusuru [HP] yeniledi.
+Flaw_CombatDescription_ST	Flaw.Progression.Heart.2	{name} Kusuru seni ölümden kurtardı.
+Flaw_Name_ST	Flaw.Progression.Deed.2	Hırs
+Flaw_Name_ST	Flaw.Progression.Word.2	Demagoji
+Flaw_Name_ST	Flaw.Progression.Heart.1	Kibir
+Flaw_Name_ST	Flaw.Progression.Mind.3	Bencillik
+Flaw_Name_ST	Flaw.Progression.Word.3	Bağnazlık
+Flaw_Name_ST	Flaw.Progression.Word.1	Entrikacılık
+Flaw_Name_ST	Flaw.Progression.Mind.1	Pervasızlık
+Flaw_Name_ST	Flaw.Progression.Deed.1	Hiddet
+Flaw_Name_ST	Flaw.Progression.Heart.3	Korku
+Flaw_Name_ST	Flaw.Progression.Mind.2	İhmalkârlık
+Flaw_Name_ST	Flaw.Progression.Deed.3	Kötücüllük
+Flaw_Name_ST	Flaw.Progression.Heart.2	Cüret
+Flaw_PanelDescription_ST	Flaw.Progression.Word.2	[HP] değerin 9'u aşmıyorsa düşmanın [FOCUS] değerini iki kat fazla azaltır.
+Flaw_PanelDescription_ST	Flaw.Progression.Mind.2	[HP] değerin 9'u aşmıyorsa verdiğin hasarı ikiye katlar.
+Flaw_PanelDescription_ST	Flaw.Progression.Heart.2	Her dövüşte bir kez ölümden kurtulmanı sağlar. Ölmek yerine 1 [HP] ile kalırsın.
+Flaw_PanelDescription_ST	Flaw.Progression.Deed.2	[HP] değerin 9'un altındaysa yendiğin her düşman için 5 [HP] yeniler.
+Flaw_PanelDescription_ST	Flaw.Progression.Mind.1	[MIND] Boyutunun gücünü 1 artırır.
+Flaw_PanelDescription_ST	Flaw.Progression.Deed.1	[DEED] Boyutunun gücünü 1 artırır.
+Flaw_PanelDescription_ST	Flaw.Progression.Deed.3	[DEED] Boyutunun gücünü 1 artırır.
+Flaw_PanelDescription_ST	Flaw.Progression.Heart.1	[HEART] Boyutunun gücünü 1 artırır.
+Flaw_PanelDescription_ST	Flaw.Progression.Heart.3	[HEART] Boyutunun gücünü 1 artırır.
+Flaw_PanelDescription_ST	Flaw.Progression.Mind.3	[MIND] Boyutunun gücünü 1 artırır.
+Flaw_PanelDescription_ST	Flaw.Progression.Word.1	[WORD] Boyutunun gücünü 1 artırır.
+Flaw_PanelDescription_ST	Flaw.Progression.Word.3	[WORD] Boyutunun gücünü 1 artırır.
+Progression_EffectDescription_ST	Progression.Unlocked.Effect.Word.1	%50 ihtimalle düşmanın planladığı hamleyi keser.
+Progression_EffectDescription_ST	Progression.Unlocked.Effect.Word.3	%50 ihtimalle hedefin [FOCUS] değerini ayrıca 2 azaltır.
+Progression_EffectDescription_ST	Progression.Unlocked.Effect.Mind.2	%60 ihtimalle düşmanın hamlelerini yavaşlatır.
+Progression_EffectDescription_ST	Progression.Unlocked.Effect.Heart.1	%60 ihtimalle iki kat hasar verir.
+Progression_EffectDescription_ST	Progression.Unlocked.Effect.Deed.1	Düşman Istırap durumundaysa [FOCUS] değerini ayrıca 1 azaltır.
+Progression_EffectDescription_ST	Progression.Unlocked.Effect.Word.5	[FOCUS] değerin 6'dan düşükse verilen [DAMAGE] ya da azaltılan [FOCUS] iki katına çıkar.
+Progression_EffectDescription_ST	Progression.Unlocked.Effect.Mind.8	Düşmanın planladığı hamleyi kesmeni sağlar.
+Progression_EffectDescription_ST	Progression.Unlocked.Effect.Deed.5	Düşman <Tag_Neg>Istırap</> durumundaysa planladığı hamleyi keser.
+Progression_EffectDescription_ST	Progression.Unlocked.Effect.Mind.1	[FOCUS] yeniler (3).
+Progression_EffectDescription_ST	Progression.Unlocked.Effect.Deed.3	<Tag_Neg>Istırap</> durumundaki her düşman için [GameplayEffect.Instant.Heal.Hp.DeedProgression] [HP] yeniler.
+Progression_EffectDescription_ST	Progression.Unlocked.Effect.Deed.8	[HP] değerini şu kadar yeniler: [GameplayEffect.Instant.Heal.Hp.HeartProgression].
+Progression_EffectDescription_ST	Progression.Unlocked.Effect.Mind.6	Düşmanın planladığı hamleyi yavaşlatır.
+Progression_EffectDescription_ST	Progression.Unlocked.Effect.Mind.7	Düşmana yapılan saldırının rastgele bir hedef seçmesini sağlar.
+Progression_EffectDescription_ST	Progression.Unlocked.Effect.Mind.5	Düşman <Tag_Neg>Istırap</> durumundaysa hasarı ayrıca %100 artırır.
+Progression_EffectName_ST	Progression.Unlocked.Effect.Deed.2	Vahşet
+Progression_EffectName_ST	Progression.Unlocked.Effect.Mind.2	Şans Eseri
+Progression_EffectName_ST	Progression.Unlocked.Effect.Word.1	Talih
+Progression_EffectName_ST	Progression.Unlocked.Effect.Mind.7	Öfke
+Progression_EffectName_ST	Progression.Unlocked.Effect.Heart.1	Kumar
+Progression_EffectName_ST	Progression.Unlocked.Effect.Mind.5	Hasar Katalizörü
+Progression_EffectName_ST	Progression.Unlocked.Effect.Deed.3	Kanlı Yenilenme
+Progression_EffectName_ST	Progression.Unlocked.Effect.Heart.6	Birikim
+Progression_EffectName_ST	Progression.Unlocked.Effect.Deed.8	Şifalı Meditasyon
+Progression_EffectName_ST	Progression.Unlocked.Effect.Mind.3	Buz Zırhı
+Progression_EffectName_ST	Progression.Unlocked.Effect.Deed.6	Yatırım
+Progression_EffectName_ST	Progression.Unlocked.Effect.Mind.6	Buz
+Progression_EffectName_ST	Progression.Unlocked.Effect.Word.8	Kışın Gelişi
+Progression_EffectName_ST	Progression.Unlocked.Effect.Word.5	Gergin Katlama
+Progression_EffectName_ST	Progression.Unlocked.Effect.Heart.4	Açık Hedef
+Progression_EffectName_ST	Progression.Unlocked.Effect.Deed.4	Güçten Düşüren Yara
+Progression_EffectName_ST	Progression.Unlocked.Effect.Heart.2	Kusursuz Verim
+Progression_EffectName_ST	Progression.Unlocked.Effect.Word.4	Kusursuz Planlama
+Progression_EffectName_ST	Progression.Unlocked.Effect.Heart.8	İkiye Katlama
+Progression_EffectName_ST	Progression.Unlocked.Effect.Word.2	Güçlü Zihin
+Progression_EffectName_ST	Progression.Unlocked.Effect.Word.3	Kazara Hasar
+Progression_EffectName_ST	Progression.Unlocked.Effect.Word.7	Şaşırtma
+Progression_EffectName_ST	Progression.Unlocked.Effect.Deed.5	Sabotaj
+Progression_EffectName_ST	Progression.Unlocked.Effect.Word.6	Zayıf Zihin
+Progression_EffectName_ST	Progression.Unlocked.Effect.Heart.5	Üçüncü İlke
+Progression_EffectName_ST	Progression.Unlocked.Effect.Mind.1	Sakinleşme
+Progression_EffectName_ST	Progression.Unlocked.Effect.Mind.4	Beden Katılaşması
+Progression_EffectName_ST	Progression.Unlocked.Effect.Mind.8	Denge Bozma
+Progression_EffectName_ST	Progression.Unlocked.Effect.Heart.3	Adrenalin Patlaması
+Progression_EffectName_ST	Progression.Unlocked.Effect.Deed.1	Düşünce Hırsızı
+Progression_EffectName_ST	Progression.Unlocked.Effect.Deed.7	Demir Deri
+StatusDescription_ST	Description_Resist_NegativeStates	O tur boyunca durum uygulanmasına karşı korur.
+StatusDescription_ST	Description_Inborn_BlockFocus_Konieczkin	İki turda bir Özelliğini değiştirir. Şu anki Özelliği, hedefin [FOCUS] değerine etkiyi azaltır.
+StatusDescription_ST	Description_Inborn_ResistDmg_Konieczkin	İki turda bir Özelliğini değiştirir. Şu anki Özelliğiyle alınan [DAMAGE] %80 azalır.
+StatusDescription_ST	Description_Inborn_ResistStatus_Konieczkin	İki turda bir Özelliğini değiştirir. Şu anki Özelliği yeni durumlara karşı bağışıklık sağlar.
+StatusDescription_ST	Description_Rasputin_Bukavac	Üzerindeki geçici olumsuz durumlar iki kat [DAMAGE] verir.
+StatusDescription_ST	Description_Buff_Dmg_Chance	%50 ihtimalle iki kat hasar verir.
+StatusDescription_ST	Description_Rasputin_Krampus	Her tur sonunda eksik [FOCUS] değerin kadar [DAMAGE] verir.
+StatusDescription_ST	Description_Buff_Speed_Salutor	Salutorun sonraki hamlesi 1 tur daha hızlı olur.
+StatusDescription_ST	Description_Debuff_Mark	Seni işaretler. Diğer düşmanlar bundan yararlanır.
+StatusDescription_ST	Description_Debuff_Stun	Hamle yapmayı engeller.
+StatusDescription_ST	Description_Debuff_Dmg	Verilen [DAMAGE] %50 azalır.
+StatusDescription_ST	Description_Offensive_FocPerRound	Her tur sonunda [FOCUS][V.FOC] eksiltir.
+StatusDescription_ST	Description_Inborn_BlockFocusAndResistActionManipulation	[FOCUS] değerine etkiyi azaltır, hamlelerin yavaşlatılmasını ve kesilmesini önler.
+StatusDescription_ST	Description_Inborn_BlockFocus	Sahibinin [FOCUS] değerine etkiyi 1 azaltır.
+StatusDescription_ST	Description_Debuff_NewSalutor	Rasputin'i ziyaret edene kadar bütün Boyutları zayıflatır.
+StatusDescription_ST	Description_Offensive_HpPerRound	Her tur sonunda [DAMAGE][V.DMG] alır.
+StatusDescription_ST	Description_Offensive_HpLastRound	Durumun son turunda [DAMAGE][V.DMG] alır.
+StatusDescription_ST	Description_Rasputin_Golem	[HP] değerin 27'den azsa %50 daha fazla [DAMAGE] alırsın.
+StatusDescription_ST	Description_Trap_Hit	Bu hedefe yapılan ilk saldırı, saldırana gizli bir olumsuz durum uygular.
+StatusDescription_ST	Description_Counter_Team	Bu hedefe yapılan ilk saldırı bütün düşmanların karşı saldırısına yol açar.
+StatusDescription_ST	Description_Counter_Self	Bu hedefe yapılan ilk saldırı karşı saldırıya yol açar.
+StatusDescription_ST	Description_Inborn_Restore_18	Her tur 18 [HP] yeniler.
+StatusDescription_ST	Description_Inborn_Restore_5	Her tur 4 [HP] yeniler.
+StatusDescription_ST	Description_Inborn_Restore_9	Her tur 7 [HP] yeniler.
+StatusDescription_ST	Description_Buff_Speed_Next	Sonraki hamleni 1 tur hızlandırır.
+StatusDescription_ST	Description_Buff_Speed_Temp	Sıradaki yeteneği 1 tur hızlandırır.
+StatusDescription_ST	Description_Inborn_ResistDmg_40	Alınan [DAMAGE] %40 azalır.
+StatusDescription_ST	Description_Inborn_ResistDmg_80	Alınan [DAMAGE] %80 azalır.
+StatusDescription_ST	Description_Debuff_Speed	Sıradaki yeteneği 1 tur yavaşlatır.
+StatusDescription_ST	Description_Buff_Dmg_Max	Düşmana yapılan her saldırının mümkün olan en yüksek hasarı vermesini sağlar.
+StatusDescription_ST	Description_Convert_DmgToFocus	[DAMAGE] almak yerine 4:1 oranında [FOCUS] kaybetmeni sağlar.
+StatusDescription_ST	Description_Rasputin_Morana	[HP] değerin 27'den fazlaysa yetenek hızı 1 azalır.
+StatusDescription_ST	Description_Debuff_Vulnerable	Artık Güçlü Saldırıya açık.
+StatusDescription_ST	Description_Rasputin_Weles	Saldırıların rastgele bir düşmana isabet eder.
+StatusDescription_ST	Description_Rasputin_Djinn	Saldırıların sana <Tag_Neg>Misilleme</> uygular.
+StatusDescription_ST	Description_Buff_Hide_Action	Düşmanın planladığı hamleleri öngörmeyi zorlaştırır.
+StatusDescription_ST	Description_Rasputin_Lelek	Düşman saldırıları [FOCUS] değerini iki kat hızlı azaltır.
+StatusDescription_ST	Description_Trap_Vulnerable	Hedefi <Tag_Neg>Çöküş</> durumuna sokmak, saldırana gizli bir olumsuz durum uygular.
+StatusDescription_ST	Description_Inborn_ResistStatus	Yeni olumsuz durumlara karşı bağışıklık sağlar.
+StatusDescription_ST	Description_Resist_ActionManipulation	Hamlelerin yavaşlatılmasına ve kesilmesine karşı bağışıklık sağlar.
+StatusDescription_ST	Description_Block_4	Her saldırıdan alınan [DAMAGE] 4 azalır.
+StatusDescription_ST	Description_Defensive_40	Alınan [DAMAGE] %40 azalır.
+StatusDescription_ST	Description_Defensive_60	Alınan [DAMAGE] %60 azalır.
+StatusDescription_ST	Description_Defensive_80	Alınan [DAMAGE] %80 azalır.
+StatusDescription_ST	Description_Debuff_Heal	Yenilenen [HP] %40 azalır.
+StatusDescription_ST	Description_Buff_Dmg_Salutor_2	Salutorun sonraki saldırısının verdiği [DAMAGE] %50 artar.
+StatusDescription_ST	Description_Buff_Dmg_Salutor_1	Salutorun sonraki saldırısının verdiği [DAMAGE] 8 artar.
+StatusDescription_ST	Description_Debuff_Def	Alınan [DAMAGE] %50 artar.
+StatusDescription_ST	Description_Buff_Dmg_Basic	Verilen [DAMAGE] %50 artar.
+StatusName_ST	Name_Buff_Dmg_Basic	Adrenalin
+StatusName_ST	Name_Buff_Dmg_Prog	Adrenalin
+StatusName_ST	Name_Offensive_Suffer	Istırap
+StatusName_ST	Name_Block_4	Ek Zırh
+StatusName_ST	Name_Defensive_60	Kalın Deri
+StatusName_ST	Name_Defensive_80	Metanet
+StatusName_ST	Name_Rasputin_Bukavac	Bukavac'ın Yükü
+StatusName_ST	Name_Rasputin_Djinn	Cin'in Yükü
+StatusName_ST	Name_Rasputin_Golem	Golem'in Yükü
+StatusName_ST	Name_Rasputin_Krampus	Krampus'un Yükü
+StatusName_ST	Name_Rasputin_Lelek	Lelek'in Yükü
+StatusName_ST	Name_Rasputin_Morana	Morana'nın Yükü
+StatusName_ST	Name_Rasputin_Weles	Veles'in Yükü
+StatusName_ST	Name_Counter_Self	Karşı Saldırı
+StatusName_ST	Name_Offensive_Bleed	Kanama
+StatusName_ST	Name_Offensive_Debt	Kan Borcu
+StatusName_ST	Name_Buff_Dmg_Chance	Piyango
+StatusName_ST	Name_Buff_Hide_Action	Öngörülemezlik
+StatusName_ST	Name_Inborn_BlockStatus	Etkilenmezlik
+StatusName_ST	Name_Resist_NegativeStates	Durumlardan Etkilenmezlik
+StatusName_ST	Name_Resist_ActionManipulation	Sarsılmaz
+StatusName_ST	Name_Inborn_ResistDmg	Direnç
+StatusName_ST	Name_Debuff_Def	Savunmasızlık
+StatusName_ST	Name_Debuff_Stun	Sersemleme
+StatusName_ST	Name_Debuff_Dmg	Zayıflama
+StatusName_ST	Name_Debuff_NewSalutor	Boyutların Zayıflaması
+StatusName_ST	Name_Debuff_Mark	Düşmanı İşaretle
+StatusName_ST	Name_Buff_Dmg_Max	Mükemmeliyetçilik
+StatusName_ST	Name_Inborn_Konieczkin	Müdürün Emrinde
+StatusName_ST	Name_Buff_Speed_Temp	Acele
+StatusName_ST	Name_Defensive_40	Savunma Duruşu
+StatusName_ST	Name_Debuff_Heal	Komplikasyon
+StatusName_ST	Name_Offensive_Focus	Dehşet
+StatusName_ST	Name_Convert_DmgToFocus	Zihinsel Savunma
+StatusName_ST	Name_Inborn_Restore	Toparlanma
+StatusName_ST	Name_Debuff_Vulnerable	Çöküş
+StatusName_ST	Name_Trap_Vulnerable	Sekme
+StatusName_ST	Name_Trap_Hit	Risk
+StatusName_ST	Name_Inborn_Focus	Odak
+StatusName_ST	Name_Debuff_Speed	Yavaşlama
+StatusName_ST	Name_Buff_Speed_Next	Hız
+StatusName_ST	Name_Buff_Dmg_Salutor_2	Vahşet Bağı
+StatusName_ST	Name_Buff_Dmg_Salutor_1	Güç Bağı
+StatusName_ST	Name_Buff_Speed_Salutor	Hız Bağı
+StatusName_ST	Name_Offensive_Pay	Misilleme
+StatusName_ST	Name_Counter_Team	Takım Karşı Saldırısı
+Tutorial_ST	Statuses	<i>Bukavac</> seni <tag>Istırap durumuna</> soktu. <tag>Durumlar</> yararlı da olabilir, ölümcül de. Açıklamalarını dikkatle oku ve gafil avlanma.
+Tutorial_ST	Timeline	<tag>Sezgi</>, düşmanların hamlelerini öngörmeni sağlar. Ne planladıklarını öğrenmek için ekranın üstündeki <tag>Hamle Sırasını</> aç.
+Tutorial_ST	Insights	<tag>Gözlemler</>, insanlarla ve eşyalarla etkileşime girerek edindiğin bilgilerdir. <tag>Gözlemler</> birleşip <tag>Çıkarımları</> oluşturur; bunlar dünya ve olaylar hakkında, çeşitli durumlarda işine yarayacak değerli bilgi kaynaklarıdır.
+Tutorial_ST	DeclaringSalutorAction	<tag>Senin ve salutorunun</> ayrı ayrı yetenekleri vardır. Hangisini kullanacağını planla ve salutora uygun emri ver.
+Tutorial_ST	ManipulationSmall	Arabacıyı <tag>manipüle et</>.
+Tutorial_ST	InbornStates2	Bir düşmanın <tag>Özelliğini</> <tag>devre dışı bırakmak</> için ona, <tag>Özellikle</> aynı <tag>Boyuttan</> gelen bir salutorla saldır. Unutma: Gereken Boyut gücün yoksa rakibin [FOCUS] değerini sıfırlayıp <tag>Güçlü Saldırı</> yapabilirsin.
+Tutorial_ST	RitualFight	Yabani bir salutoru yenmek için onu koruyan Gölgelerden kurtulmalısın. Gölgeleri yenmek onu zayıflatır ama zayıfladıkça daha azgınca karşı koyar. Çubuk, yabani salutorun üzerine ne zaman yeni düşmanlar salacağını gösterir.
+Tutorial_ST	InventoryPanel	Eşyalar, Koleksiyondakiler dahil sahip olduğun her şeyi kapsar.
+Tutorial_ST	Manipulation	Taumaturjiyle başka insanları <tag>Manipüle</> edebilirsin. Önce o kişinin sırlarını bilmelisin; bunları <tag>Çıkarımlar</> yaparak öğrenirsin. <tag>Manipülasyon</> mümkünse karakterle etkileşim simgesi değişir ve yanında <tag>Upyr</> belirir.
+Tutorial_ST	PerceptionGeneral	Bir taumaturg olarak olağanüstü bir <tag>Sezgiye</> sahipsin. Gözden saklı olanı görür, düşmanların hamlelerini öngörür, duygu, düşünce, eylem ve sözlerin izini sürer, hedefine daha kolay ulaşırsın.
+Tutorial_ST	Wardrobe	Kıyafetlerini değiştirmek istersen gardırobu kullan. Terziye giderek kıyafet koleksiyonunu genişletebilirsin.
+Tutorial_ST	WinCondition	Düşmanların bütün [HP] değerini kaybedince dövüşü kazanırsın. Düşmanların [HP] değeri ayaklarının altındaki çubuklarda, senin [HP] değerin ise ekranın sol alt köşesindeki çubukta görünür.
+Tutorial_ST	Timeline2	Her <tag>yeteneğin</> kendi <tag>hızı</> vardır.<br><br>Yavaş yetenekler daha güçlüdür ama hazırlık ister; bu da düşmanın önce saldırması riskini doğurur.
+Tutorial_ST	UpgradeChains	Her <tag>yetenek</> <tag>geliştirilebilir</>. <tag>Geliştirmeyi</> <tag>yetenek</> simgesinde ayrılan yere yerleştir. Her geliştirme belli bir yer kaplar. Akıllıca seç.
+Tutorial_ST	UpyrVisions	Bir bölgeyi kızıl sis kaplarsa <tag>Upyr</> sana bir şey göstermek istiyor demektir. Sisin seyreldiği yöne git, koyulaştığı yerlerden uzak dur ve unutma: <tag>Upyr</> görmezden gelinmekten hoşlanmaz. Sise girersen vizyon kaybolur.
+Tutorial_ST	MapPanel	Harita ilgi çekici nesneleri ve yerleri gösterir, görevleri takip etmeni sağlar.
+Tutorial_ST	ChangeActiveUnit	Hem kendi yeteneklerini hem de salutorunkileri inceleyebilirsin. Bu, saldırını planlamana yardım eder.
+Tutorial_ST	MovementSmall	Bütün mekânlarda serbestçe dolaşabilirsin.
+Tutorial_ST	Imprint	Bazı eşyalarda birinin kişiliğinden kalan bir <tag>İz</> bulursun. Üç biçimden birini alır:<br><tag>Bilinmiyor</> – ilk kez görüyorsun.<br><tag>Tanıdık</> – daha önce gördün ama kime ait olduğundan emin değilsin.<br><tag>Kesin</> – kimin bıraktığını tam olarak biliyorsun.<br><tag>İzler</> ancak eşyadaki <tag>Sezgi</> sınamasını geçince ortaya çıkar.
+Tutorial_ST	ProgressionTree	Grimuarın kapağında, ağaçta harcayabileceğin <tag>Taumaturji Puanları</> görünür. <tag>Yetenek Geliştirmeleri</> al, dilediğin <tag>Boyutta</> güçlerini ilerlet ve gelişmeye devam etmek için salutor avla.
+Tutorial_ST	ChangingPosition	Uzaktaki düşmanların sana yaklaşması bir tur sürer. Saldırmadan önce onları zayıflatmaya çalış.
+Tutorial_ST	NewSalutor	<tag>Eylem</> Boyutunun salutoru <tag>Bukavac'ı</> yendin ama onu tek başına ehlileştiremezsin. Rasputin yardımına koştu.<br>Ehlileşmemiş salutor emirlerini dinlemez, gelişmeni engeller ve <tag>Sezgini</> zayıflatır. Neyse ki <tag>Rasputin onun öfkesini yatıştırdı</>. Başarılamaz olanı başardın.
+Tutorial_ST	RasputinBossFight	Rasputin, Bukavac'la bağını sana karşı kullanıyor ve üzerine bitmek bilmeyen <tag>Bukavac'ın Yükü</> durumunu salıyor. Bu yükü taşımak da, salutorla <tag>bağını koparıp</> onu üzerinden atmak da sana kalmış. Bağı koparırsan Yükten kurtulursun ama <tag>Bukavac'ı sonsuza dek kaybedersin</>.<br><br>Rasputin diğer salutorlarla bağlarını da mutlaka aynı şekilde kullanacaktır.
+Tutorial_ST	ManipulationsDialogues	<tag>Manipülasyon</> mümkün olduğunda salutorlar sana haber verir.
+Tutorial_ST	SalutorDistanceAbility	Salutorlar, senden uzaktaki rakiplere serbestçe saldırabilir.
+Tutorial_ST	NewSalutorSmall	Yakalanmış ama ehlileşmemiş salutorlar emirlerini dinlemez. Onları ehlileştirmek için Rasputin'e git.
+Tutorial_ST	FourDimensions	Taumaturglar dört Boyutla çalışır: <tag>Kalp, Eylem, Zihin ve Söz.</> Bunlar taumaturjinin temelini oluşturur, salutorları sınıflandırır; dövüşte, <tag>Manipülasyonda ve Sezgide</> kullanılır. Onları akıllıca geliştir. Gücün onlara bağlı.
+Tutorial_ST	Insights2	Taumaturglar <tag>Sezgiye</> sahiptir; bu sayede başkalarının eşyalarda kalan duygularını, eylemlerini, sözlerini ve düşüncelerini okurlar. Bunları tanımak için <tag>Kalp, Eylem, Söz ve Zihin Boyutlarını</> yeterince geliştirmelisin.
+Tutorial_ST	ProgressionPanel	Taumaturji Puanlarını harcayabileceğin, Geliştirmeler edinebileceğin ve salutorlarının yeteneklerine bakabileceğin yer burasıdır.
+Tutorial_ST	GlossaryPanel	Topladığın Gözlemler ve Çıkarımlar ile dünya hakkında değerli bilgi kaynağı olan diğer bilgiler burada yer alır.
+Tutorial_ST	PositionDescription	Düşmanların mesafesini koruyup ateşli silahla saldırabilir. Aynı şekilde karşılık verebilir ya da salutoruna saldırmasını emredebilirsin.
+Tutorial_ST	DeclaringFastAction	<tag>Hızlı</> yetenek. Hemen bir sonraki turda kullanabilirsin.
+Tutorial_ST	DeclaringMediumAction	<tag>Yavaş</> yetenek. Kullanmadan önce bir tur beklemen gerekir. 
+Tutorial_ST	ChainsDescription	Yetenek bir <tag>Dizinin</> parçasıdır: peş peşe yapıldığında düşmanlara daha çok hasar veren bir saldırı zincirinin. <tag>Dizilerin</> parçalarını gelişim ağacından satın alabilirsin.
+Tutorial_ST	InsightsSmall	Gizli olanı ortaya çıkarmak için <tag>Sezgiyi</> kullan.
+Tutorial_ST	PerceptionTrackingSmall	Hedefine giden yolu izlemek için <tag>Sezgiyi</> kullan.
+Tutorial_ST	SelectSalutor	Dilediğin an başka bir salutoru çağırabilirsin. Salutorun resminin çevresindeki yeşil çerçeve, o düşmana karşı son derece etkili olduğunu gösterir. Şu anda neden işine yarayacağını öğrenmek için salutorun üzerindeki açıklamayı oku.
+Tutorial_ST	TimeSkipBench	Varşova'nın çeşitli yerlerinde, günün başka bir vaktini bekleyebileceğin banklar bulursun. Bazı olaylar yalnızca belirli vakitlerde gerçekleşir, o yüzden bunları kullanmakta fayda var.
+Tutorial_ST	PlayerFlawPride	Pek çok insanın <tag>Kusurları</> vardır ama varlıklarının farkında olan yalnızca taumaturglardır. Bunlar, çalkantılı deneyimlerin kişilikte bıraktığı çatlaklardır. Salutorları çeker, genç taumaturgların ilk salutorlarıyla anlaşma yapmasını sağlarlar. Senin Kusurun <tag>Kibir</>. Doğru seçimlerle onu beslersen zamanla olayların gidişatını etkiler.
+Tutorial_ST	InbornStates1	Düşmanların, onları saldırılarına bağışık kılan bir <tag>Özelliği</> olabilir. <tag>Özellikler</> farklı <tag>Boyutlara</> bağlıdır ve <tag>devre dışı bırakılabilir</>.
+Tutorial_ST	SpecialActionAvailable	Düşman bütün [FOCUS] değerini kaybetti ve <tag>Çöküş durumuna</> girdi.<br><br><tag>Güçlü Saldırı</> için harika bir fırsat.
+Tutorial_ST	ChooseFocusAttack	Düşmanın [FOCUS] değerini azaltmak için <tag>Şaşırtma</> yeteneğini seç.
+Tutorial_ST	Targeting	Saldırılacak düşmanı seç.
+Tutorial_ST	TrackingObjectives	Görevlerin <tag>birden çok hedefi</> olabilir; takip etmek istediğine serbestçe geç. Geçtiğinde hedef sana izleyeceğin yolu gösterir.<br>Bazen bu yol öyle gizemlidir ki deneyimli bir taumaturgun bile gözünden kaçar. Merak etme. Kalan hedefler görevi çözmenin bir yolunu sunar.
+Tutorial_ST	ChoosingAbility	Saldırını planla. Rakibinin üzerindeki <tag>yetenek</> simgesini seç.
+Tutorial_ST	JournalPanel	Görevlerinin açıklamalarını ve hedeflerini içerir. İncelemenin yanı sıra hangilerini takip edeceğini de dilediğince değiştirebilirsin.
+Tutorial_ST	Conclusions	Bütün Gözlemleri toplamak bir <tag>Çıkarım</> yapmanı sağlar; bu, paha biçilmez bir bilgi kaynağıdır. Bu bilgiler bazen gücünü kullanarak insanları <tag>Manipüle</> etmene de imkân verir.
+Tutorial_ST	StresDescription	Bir düşmana <tag>Güçlü Saldırı</> yapmak için bütün [FOCUS] değerini elinden alıp onu <tag>Çöküş durumuna</> sokmalısın. Güçlü Saldırılar diğer yeteneklerden çok daha kuvvetlidir ve dövüşü daha çabuk bitirmeni sağlar. 
+TutorialName_ST	InbornStates1	Özellikler
+TutorialName_ST	FourDimensions	Dört Boyut
+TutorialName_ST	InventoryPanel	Eşyalar
+TutorialName_ST	PositionDescription	Dövüşte Mesafe
+TutorialName_ST	JournalPanel	Günlük
+TutorialName_ST	Wardrobe	Gardırop
+TutorialName_ST	RasputinBossFight	Salutorun Yükü
+TutorialName_ST	Timeline	Hamle Sırası
+TutorialName_ST	Manipulation	Manipülasyon
+TutorialName_ST	ManipulationsDialogues	Konuşmada Manipülasyon
+TutorialName_ST	ManipulationSmall	Arabacıyı manipüle etme
+TutorialName_ST	MapPanel	Harita
+TutorialName_ST	SpecialActionAvailable	Güçlü Saldırı Fırsatı
+TutorialName_ST	InsightsSmall	Sezgi
+TutorialName_ST	PerceptionGeneral	Sezgi
+TutorialName_ST	PerceptionTrackingSmall	Sezgi
+TutorialName_ST	Insights2	Sezgi ve Eşyalar
+TutorialName_ST	MovementSmall	Hareket
+TutorialName_ST	NewSalutor	Salutoru Ehlileştirme
+TutorialName_ST	NewSalutorSmall	Salutoru Ehlileştirme
+TutorialName_ST	ChooseFocusAttack	Odak düşürme
+TutorialName_ST	SelectSalutor	Başka bir salutoru çağırma
+TutorialName_ST	ProgressionTree	Taumaturji Puanı
+TutorialName_ST	ChainsDescription	Diziler
+TutorialName_ST	StresDescription	Güçlü Saldırılar ve Odak
+TutorialName_ST	PlayerFlawPride	Kusur
+TutorialName_ST	ChangingPosition	Mesafeyi Kapatma
+TutorialName_ST	Insights	Gözlemler
+TutorialName_ST	Statuses	Durumlar
+TutorialName_ST	DeclaringFastAction	Hızlı Yetenekler
+TutorialName_ST	Timeline2	Yetenek Hızları
+TutorialName_ST	ProgressionPanel	Taumaturji
+TutorialName_ST	UpgradeChains	Yetenek Geliştirmeleri
+TutorialName_ST	SalutorDistanceAbility	Salutor Yetenekleri
+TutorialName_ST	InbornStates2	Özellikleri Devre Dışı Bırakma
+TutorialName_ST	RitualFight	Yabani Salutorlarla Dövüş
+TutorialName_ST	WinCondition	Zafer koşulları
+TutorialName_ST	TrackingObjectives	Birden çok hedef
+TutorialName_ST	UpyrVisions	Vizyonlar
+TutorialName_ST	DeclaringMediumAction	Yavaş Yetenekler
+TutorialName_ST	GlossaryPanel	Kayıtlar
+TutorialName_ST	ChangeActiveUnit	Kendini ya da Salutoru Seçme
+TutorialName_ST	Targeting	Hedef Seçimi
+TutorialName_ST	ChoosingAbility	Yetenek Seçimi
+TutorialName_ST	Conclusions	Çıkarım Yapma
+TutorialName_ST	DeclaringSalutorAction	Emir Verme
+TutorialName_ST	TimeSkipBench	Günün vaktini değiştirme
+TutorialName_ST	Imprint	İzler
+UnitDataLoreDescription_ST	PG_Morana	Kışın ve yeniden doğuşun tanrıçası.
+UnitDataLoreDescription_ST	PG_Shurale	Kıkırdayan bir orman ruhu.
+UnitDataLoreDescription_ST	PG_Golem	Kilden bir canavar.
+UnitDataLoreDescription_ST	PG_Baalberith	Sineklerin iğrenç efendisi.
+UnitDataLoreDescription_ST	PG_Weles	Zenginliğin ve vurgunculuğun gömülmüş tanrısı.
+UnitDataLoreDescription_ST	PG_Djinn	Kadim ve aldatıcı bir varlık.
+UnitDataLoreDescription_ST	PG_Lelek	İnsan ahmaklığını ya da ölümün eşiğindeki bir ruhu sezdiği yerde beliren yaramaz bir cüce.
+UnitDataLoreDescription_ST	PG_Bukavac	Tüyler ürpertici suçların cezasının vücut bulmuş hâli olan korkunç bir ucube.
+UnitDataLoreDescription_ST	PG_Paimon	Düşmüş bir melek, Lucifer'in hizmetkârı.
+UnitDataLoreDescription_ST	PG_Upyr	Ürkütücü bir hayalet. Kindar bir soylunun hortlağı.
+UnitDataLoreDescription_ST	PG_Erlik	Yeraltı dünyasının efendisi. Taumaturga yapılan her saldırının öcünü alır.
+UnitDataLoreDescription_ST	PG_Hashihime	İhanete uğramış bir kadının hayaleti. Uzun bir duanın ardından düşmanlarından öç almaya başlar.
+UnitDataLoreDescription_ST	PG_Chocholk	Uyuşukluğun ve bezginliğin vücut bulduğu bir hayalet.
+UnitDataLoreDescription_ST	PG_Sirin	Aldatıcı bir güzelliği var; ele avuca sığmaz ve yırtıcı.
+UnitDataLoreDescription_ST	PG_Krampus	Kötü niyetli bir iblis.
+UnitDataLoreDescription_ST	PG_Dybbuk	Açgözlü arzularla beslenen kasvetli bir hayalet.
