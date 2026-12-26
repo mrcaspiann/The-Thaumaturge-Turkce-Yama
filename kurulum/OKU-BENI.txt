@@ -1,0 +1,22 @@
+﻿THE THAUMATURGE - TÜRKÇE YAMA v1.0
+==================================
+
+KURULUM
+1. Oyunu kapatın.
+2. Zip'i tamamen çıkarın ve Kur.bat dosyasını çalıştırın.
+   Oyun klasörü otomatik bulunur.
+3. Oyunda metin dili "English" olarak kalmalıdır
+   (yama İngilizcenin yerine geçer).
+
+KALDIRMA
+Kaldir.bat dosyasını çalıştırın.
+
+ELLE KURULUM (Kur.bat çalışmazsa)
+dosyalar\Turkce_Yama_P.pak dosyasını oyun klasöründeki
+TheThaumaturge\Content\Paks\~mods klasörüne kopyalayın.
+~mods klasörü yoksa oluşturun. Kaldırmak için dosyayı silin.
+
+Yama oyunun kendi dosyalarını ve kayıt dosyalarını değiştirmez.
+Gayriresmî hayran çalışmasıdır. Fool's Theory / 11 bit studios ile
+bağlantısı yoktur.
+Kaynak ve hata bildirimi: https://github.com/mrcaspiann/The-Thaumaturge-Turkce-Yama
