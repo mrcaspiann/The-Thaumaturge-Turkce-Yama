@@ -110,5 +110,6 @@ Yamayı beğendiyseniz Steam rehberine **puan vermeyi** ve **favorilere eklemeyi
 - [SteamWorld Quest](https://steamcommunity.com/sharedfiles/filedetails/?id=3862697489)
 - [Mafia: Definitive Edition](https://steamcommunity.com/sharedfiles/filedetails/?id=3852054131)
 - [Red Dead Redemption 2](https://steamcommunity.com/sharedfiles/filedetails/?id=3862503227)
+- [Thronebreaker: The Witcher Tales](https://steamcommunity.com/sharedfiles/filedetails/?id=3864418139)
 
 *Bu yama gayriresmî ve ücretsiz bir hayran çalışmasıdır. Fool's Theory / 11 bit studios ile bağlantısı yoktur. Bütün haklar sahiplerine aittir. Oyunun yasal bir kopyası gerekir.*
